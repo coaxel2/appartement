@@ -505,7 +505,7 @@
     "incomplete": 17
    }
   },
-  "mise_a_jour": "2026-11-28T14:24"
+  "mise_a_jour": "2026-11-28T18:24"
  },
  "annonces": [
   {
@@ -709,7 +709,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -750,7 +750,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -796,7 +796,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -878,7 +878,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -1059,7 +1059,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1145,7 +1145,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1237,7 +1237,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1280,7 +1280,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1507,7 +1507,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-27T18:21",
-   "vue_le": "2026-11-28T14:24",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2353,18 +2353,13 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
    "id": "74c7cc7c481c",
    "photos_urls": [
-    "https://img.locservice.fr/rmGP3A2wf8nSUKqlLXmKdbxxxylsbpl02o-o_sk9HUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg",
-    "https://img.locservice.fr/VedodbQ72D20KW-pFUjXQIEuMf9UZ3LFBcHRA5xZDoo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNiYzg3ZWEyZTdh/OTZmNzQ4OTg3MDhk/ZmY1NGM2NTU1NzU5/MDIzODAuanBn.jpg",
-    "https://img.locservice.fr/AGCBbgnyqJi8FTyPQBeC1aMc9MkIHpp32g9QX6YRHz4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNlM2Q5Mzk3Y2I1/YzU5Yzg3YzQ5NGFk/YmY3NGViOWE5ZGU0/NDI5NDkuanBn.jpg",
-    "https://img.locservice.fr/ClTplIWllVfqsrihcEzEzKhi1rABqCeXt2ZK-l1EiDI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTBjNGM2MTM4MjIx/NTAzNDNmMGZmODJj/MjRkMjVlOWRmMTBh/ODgwODAuanBn.jpg",
-    "https://img.locservice.fr/l2KscXvJVzWkl5Wt1ZokunKAAh7zWcPP489GHkXYUlU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWEzNzllMWJjNzYw/MWQ3ZDAzOWI0YjVk/Y2M2MmVkOGQ3Zjk2/NDQxOWEuanBn.jpg",
-    "https://img.locservice.fr/OFvIQE7aWbp7Wk5RlX_LKOB6vw6t5VtAIyUkfgoFzd8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTRmMGNmMGE3NmMw/YWUzYmUzOTM4MjM4/YzBmNjlhNDZlMmE3/NDJlZmIuanBn.jpg"
+    "https://img.locservice.fr/8S7rTDOIyXUrCxcw_fxAImG2hWl8aggnMmkCDfv8c4c/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg"
    ],
    "description": "T1 bis en duplex à La Bastide, séjour avec cuisine équipée, coin nuit à l'étage avec terrasse tropézienne. Pas de parking mentionné. Disponible immédiatement."
   },
@@ -2446,7 +2441,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-17T07:20",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:24",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2587,7 +2582,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:36",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2761,7 +2756,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -2807,7 +2802,7 @@
     "loyer 750.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2893,7 +2888,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3154,7 +3149,7 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3501,7 +3496,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -3585,7 +3580,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3812,7 +3807,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4076,7 +4071,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4107,7 +4102,7 @@
    "zone": "Talence (proche tram B)",
    "trajet_estime_min": 38,
    "trajet_verifie_min": null,
-   "exterieur": null,
+   "exterieur": "Les + de cette location Balcon ou terrasse Jardin Découvrez votre quartier Talence (33400) Dia",
    "trajet_omnes_min": 32,
    "trajet_omnes_itineraire": "tram B direct",
    "trajet_omnes_verifie": false,
@@ -4122,20 +4117,24 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 750.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé",
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "e3319bb12f62",
    "photos_urls": [
-    "https://img.locservice.fr/aQEbSrHfmfgV6K5C8905bd_ak5g0SGvYYhWIY7oAGrw/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg"
+    "https://img.locservice.fr/PTmjVIjZ7ZnQYyQXec_MsjPVTVt483_8uBTQCzwbvEQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg",
+    "https://img.locservice.fr/4HbPhhmS9mD3XTQOlGJAHEWBhi3PozymtsOsMc8WG0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTY4ODQ4M2Q1Yjdi/ZjE5NzI0ZTU3NzQz/ZjdlZGNmMGQ0YjU5/ODFlNzkuanBn.jpg",
+    "https://img.locservice.fr/occ4mJNZpIxNIUJz6J8-xCc6jdMpjNMzket6heomOJQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTFlNGI0MjcwMjBm/MTZjYjdmOTY4NmIz/NjdjMzBjZGExNmE1/YmI3NzEuanBn.jpg",
+    "https://img.locservice.fr/ZiMs65GZxccJVe7BdCLAALSlnHFI-2XnBKRLSxBYvqg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTIyNDE5MDRjYTgx/MzE3Y2QyOTU1Mjlj/ZDkyZWY3ZmYwOWRj/MDgwOGYuanBn.jpg",
+    "https://img.locservice.fr/u6QMgAPg0T7cZzO5Rh-3LOFPMfGQHY_7boBagxGigwU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LWZmOWU3YWQ4NjJj/NjZjNTEzYzUwMTQ2/OTQ3MWU2N2Y2YjZm/NDE1ZjQuanBn.jpg",
+    "https://img.locservice.fr/x2rhofs9AvnGMYpDsyWrqIv4o-Ly8nQaRlL6ysgT_zw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTdhNzg2NGNkZmQw/YmZjYTM5MTc2YTFj/MWQwNGQ2NjJjODRj/YWU5YjkuanBn.jpg"
    ],
-   "description": ""
+   "description": "Location appartement meublé à Talence - 750 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Talence Location Talence Location appartement Talence Location appartement 2 pièces Talence Location appartement 44 m² 750 € Appartement T2 meublé avec jardin à louer à Talence 750 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552"
   },
   {
    "titre": null,
@@ -4213,7 +4212,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:36",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4298,7 +4297,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -4649,7 +4648,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-11-28T14:20",
+   "vue_le": "2026-11-28T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
