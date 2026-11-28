@@ -7,7 +7,25 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (21)
+## Annonces qui cochent tous les critères (22)
+
+### T2 40 m² avec balcon et parking, Eysines (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/78/78/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAyLTQzNDM2MDkxNTc4NjIwMjM1OTUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/85/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk3LTcwMjYyMTU5OTk5OTQwODgzMDUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/9c/4e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk5LTE0MjM2NzI0MDI0ODYyMDc1MzI3LmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/da/ab/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAwLTE2MjY1NDI2MTAxOTk4MzI5NjczLmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto)
+
+- Loyer total : **546 €** (CC, parking inclus si en supplément)
+- Surface : 39.64 m², 2 pièce(s)
+- Localisation : Eysines 33320
+- Trajet Omnes (quai des Chartrons) : 35 min, tram D puis tram C
+- Trajet Link (rue de Turenne) : 25 min, tram D direct
+- Extérieur : balcon
+- Parking : parking
+- Disponible : ?, publiée le ?
+- A vérifier : trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
+- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019072A1KILHAP000)
 
 ### T2 40,5 m² au 4e étage avec balcon et parking intérieur, Lormont (tram A Gravières)
 
@@ -586,7 +604,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (15)
+## Annonces incomplètes (plusieurs informations manquantes) (13)
 
 ### Appartement T2 à louer
 
@@ -728,21 +746,6 @@
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, trajet à vérifier
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297966217A1KILHAP000)
 
-### Annonce
-
-![photo](https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/64/9d/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS0wMDk0LTIwXzEuanBnPzIwMjYxMTI0MTQxODEz_rct?func=crop&w=1000&gravity=auto)
-
-- Loyer total : **725 €** (CC, parking inclus si en supplément)
-- Surface : 40 m², 2 pièce(s)
-- Localisation : Bègles 33130
-- Trajet Omnes (quai des Chartrons) : 35 min, tram C direct (Cours du Médoc)
-- Trajet Link (rue de Turenne) : 40 min, tram C puis tram D
-- Extérieur : terrasse de 28 m²
-- Parking : ?
-- Disponible : ?, publiée le 2026-11-24
-- A vérifier : loyer 725 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
-- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297829580A1KILHAP000)
-
 ### Appartement T2 48 m² Bordeaux 33200
 
 ![photo](https://storage.fonciamillenium.net/thumbnail/64850e800af14d4c3de65442/1/1920/1024)
@@ -761,27 +764,9 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
-### Annonce
-
-![photo](https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/28/1d/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS05MDY4LTI2XzEuanBnPzIwMjYxMTI1MDUxNTA3_rct?func=crop&w=1000&gravity=auto)
-
-- Loyer total : **740 €** (CC, parking inclus si en supplément)
-- Surface : 36 m², 2 pièce(s)
-- Localisation : Lormont 33310
-- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
-- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
-- Extérieur : terrasse et jardin
-- Parking : ?
-- Disponible : ?, publiée le 2026-11-25
-- A vérifier : loyer 740 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
-- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297829519A1KILHAP000)
-
 ### Appartement T2 meublé à louer (nouvelle)
 
-![photo](https://img.locservice.fr/PTmjVIjZ7ZnQYyQXec_MsjPVTVt483_8uBTQCzwbvEQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg)
-![photo](https://img.locservice.fr/4HbPhhmS9mD3XTQOlGJAHEWBhi3PozymtsOsMc8WG0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTY4ODQ4M2Q1Yjdi/ZjE5NzI0ZTU3NzQz/ZjdlZGNmMGQ0YjU5/ODFlNzkuanBn.jpg)
-![photo](https://img.locservice.fr/occ4mJNZpIxNIUJz6J8-xCc6jdMpjNMzket6heomOJQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTFlNGI0MjcwMjBm/MTZjYjdmOTY4NmIz/NjdjMzBjZGExNmE1/YmI3NzEuanBn.jpg)
-![photo](https://img.locservice.fr/ZiMs65GZxccJVe7BdCLAALSlnHFI-2XnBKRLSxBYvqg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTIyNDE5MDRjYTgx/MzE3Y2QyOTU1Mjlj/ZDkyZWY3ZmYwOWRj/MDgwOGYuanBn.jpg)
+![photo](https://img.locservice.fr/aQEbSrHfmfgV6K5C8905bd_ak5g0SGvYYhWIY7oAGrw/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg)
 
 - Loyer total : **750 €** (CC, parking inclus si en supplément)
 - Surface : 44 m², 2 pièce(s)
