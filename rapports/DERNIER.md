@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-11-28
+# Rapport de recherche du 2026-11-29
 
 ## Critères
 
@@ -7,9 +7,9 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (22)
+## Annonces qui cochent tous les critères (23)
 
-### T2 40 m² avec balcon et parking, Eysines (nouvelle)
+### T2 40 m² avec balcon et parking, Eysines
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/78/78/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAyLTQzNDM2MDkxNTc4NjIwMjM1OTUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto)
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/85/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk3LTcwMjYyMTU5OTk5OTQwODgzMDUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto)
@@ -56,7 +56,7 @@
 - Disponible : ?, publiée le 2026-11-25
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1296806741A1KILHAP000)
 
-### T2 43 m² résidence récente, balcon et parking, Lormont (nouvelle)
+### T2 43 m² résidence récente, balcon et parking, Lormont
 
 ![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/98/79/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRjLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto)
 ![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/af/80/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRhLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto)
@@ -304,6 +304,20 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617)
 
+### T2 55 m² avec balcon et garage, Chartrons (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/3d/48/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWFhYWEtNjM4NTI0NjUyMTYwMzI5ODQzMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
+
+- Loyer total : **685 €** (CC, parking inclus si en supplément)
+- Surface : 55.4 m², 2 pièce(s)
+- Localisation : Bordeaux 33300 (Chartrons)
+- Trajet Omnes (quai des Chartrons) : 15 min, quartier Chartrons, à pied ou tram B, 15 min environ
+- Trajet Link (rue de Turenne) : 20 min, tram B puis tram D ou à pied, 20 min environ
+- Extérieur : balcon
+- Parking : garage
+- Disponible : ?, publiée le ?
+- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000)
+
 ### T2 45 m² au 2e étage avec balcon et parking, Lormont
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/43/3e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUJBTENPTi02Nzc4OTkxNDY1OTI0NjUyMzMwLmpwZz8yMDI2MTExNTIwMTU1NA_rct?func=crop&w=1000&gravity=auto)
@@ -354,6 +368,24 @@
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
 ## Annonces à vérifier (un seul point incertain) (17)
+
+### T2 37 m² avec parking, Nansouty (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/49/ff/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MjYtNDg1OTE0NTQ2MDk4MzEwMDEwLmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/6a/2a/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMDktMjI3MDk5MTU3NTk4NDI1Njk0NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/7b/5f/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1NDQtMjAwMDM2OTY3Njc4OTkxMDkzOC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/8e/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MTUtNDQ2MTM1ODA1MjI4OTkzMzYxMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
+
+- Loyer total : **584 €** (CC, parking inclus si en supplément)
+- Surface : 36.51 m², 2 pièce(s)
+- Localisation : Bordeaux 33800 (Nansouty)
+- Trajet Omnes (quai des Chartrons) : 30 min, tram C direct (Cours du Médoc)
+- Trajet Link (rue de Turenne) : 33 min, tram C puis tram D
+- Extérieur : ?
+- Parking : parking
+- Disponible : ?, publiée le ?
+- A vérifier : extérieur non précisé, trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
+- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019080A1KILHAP000)
 
 ### T2 avec parking, Mérignac
 
@@ -474,19 +506,6 @@
 
 ### Appartement T2 à louer
 
-- Loyer total : **705 €** (CC, parking inclus si en supplément)
-- Surface : 43 m², 2 pièce(s)
-- Localisation : Bordeaux 33000
-- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
-- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
-- Extérieur : Un balcon et une terrasse de 6,24 m² de surface sont aussi présents pour
-- Parking : votre véhicule, l'appartement est mis en location avec une place de parking
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 705.0 € légèrement au dessus de 700 €
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-113993073600)
-
-### Appartement T2 à louer
-
 - Loyer total : **706 €** (CC, parking inclus si en supplément)
 - Surface : 37 m², 2 pièce(s)
 - Localisation : Bordeaux 33000
@@ -604,7 +623,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (13)
+## Annonces incomplètes (plusieurs informations manquantes) (14)
 
 ### Appartement T2 à louer
 
@@ -714,7 +733,10 @@
 
 ### Appartement T2 à louer
 
-![photo](https://img.locservice.fr/8S7rTDOIyXUrCxcw_fxAImG2hWl8aggnMmkCDfv8c4c/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg)
+![photo](https://img.locservice.fr/rmGP3A2wf8nSUKqlLXmKdbxxxylsbpl02o-o_sk9HUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg)
+![photo](https://img.locservice.fr/VedodbQ72D20KW-pFUjXQIEuMf9UZ3LFBcHRA5xZDoo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNiYzg3ZWEyZTdh/OTZmNzQ4OTg3MDhk/ZmY1NGM2NTU1NzU5/MDIzODAuanBn.jpg)
+![photo](https://img.locservice.fr/AGCBbgnyqJi8FTyPQBeC1aMc9MkIHpp32g9QX6YRHz4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNlM2Q5Mzk3Y2I1/YzU5Yzg3YzQ5NGFk/YmY3NGViOWE5ZGU0/NDI5NDkuanBn.jpg)
+![photo](https://img.locservice.fr/ClTplIWllVfqsrihcEzEzKhi1rABqCeXt2ZK-l1EiDI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTBjNGM2MTM4MjIx/NTAzNDNmMGZmODJj/MjRkMjVlOWRmMTBh/ODgwODAuanBn.jpg)
 
 - Loyer total : **720 €** (CC, parking inclus si en supplément)
 - Surface : 41 m², 2 pièce(s)
@@ -743,6 +765,24 @@
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, trajet à vérifier
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297966217A1KILHAP000)
 
+### T2 meublé 42 m² avec terrasse, Nansouty (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/2f/da/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg3LTc2MTcyMzQ4NTA2NTMyOTU1MjMuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/45/e4/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg2LTY2NTkxNjk0Nzk1MjU1MDk4MTEuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/4d/14/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTgzLTM4MDM3NzMwODUwNTkwMTA5NzAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/59/17/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTkxLTY3NzYyMTQ5MjE3Nzk3NDExOTkuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
+
+- Loyer total : **723 €** (CC, parking inclus si en supplément)
+- Surface : 42.39 m², 2 pièce(s)
+- Localisation : Bordeaux 33800 (Nansouty)
+- Trajet Omnes (quai des Chartrons) : 30 min, tram C direct (Cours du Médoc)
+- Trajet Link (rue de Turenne) : 33 min, tram C puis tram D
+- Extérieur : terrasse
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 723 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
+- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000)
+
 ### Appartement T2 48 m² Bordeaux 33200
 
 ![photo](https://storage.fonciamillenium.net/thumbnail/64850e800af14d4c3de65442/1/1920/1024)
@@ -761,7 +801,7 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
-### Appartement T2 meublé à louer (nouvelle)
+### Appartement T2 meublé à louer
 
 ![photo](https://img.locservice.fr/PTmjVIjZ7ZnQYyQXec_MsjPVTVt483_8uBTQCzwbvEQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg)
 ![photo](https://img.locservice.fr/4HbPhhmS9mD3XTQOlGJAHEWBhi3PozymtsOsMc8WG0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTY4ODQ4M2Q1Yjdi/ZjE5NzI0ZTU3NzQz/ZjdlZGNmMGQ0YjU5/ODFlNzkuanBn.jpg)

@@ -497,15 +497,15 @@
    "Pessac"
   ],
   "stats": {
-   "total": 94,
+   "total": 97,
    "par_statut": {
-    "correspond": 31,
-    "a_verifier": 23,
+    "correspond": 32,
+    "a_verifier": 24,
     "rejetee": 23,
-    "incomplete": 17
+    "incomplete": 18
    }
   },
-  "mise_a_jour": "2026-11-28T18:24"
+  "mise_a_jour": "2026-11-29T07:24"
  },
  "annonces": [
   {
@@ -709,7 +709,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -750,7 +750,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -764,6 +764,55 @@
     "https://storage.fonciamillenium.net/thumbnail/6ae3079211be9181e8d67277/1/1920/1024"
    ],
    "description": "2e et dernier étage d'une résidence récente et sécurisée, près de Caudéran : séjour sur balcon de 9 m², cuisine équipée, chambre, salle d'eau avec WC, cellier, parking en sous-sol."
+  },
+  {
+   "titre": "T2 37 m² avec parking, Nansouty",
+   "site": "ParuVendu",
+   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019080A1KILHAP000",
+   "autres_urls": null,
+   "loyer_total": 584,
+   "loyer_cc": 584,
+   "charges": null,
+   "surface_m2": 36.51,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33800",
+   "quartier": "Nansouty",
+   "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
+   "trajet_estime_min": 33,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 30,
+   "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 33,
+   "trajet_link_itineraire": "tram C puis tram D",
+   "trajet_link_verifie": false,
+   "parking": "parking",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "a_verifier",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "extérieur non précisé",
+    "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+   ],
+   "trouvee_le": "2026-11-29T07:22",
+   "vue_le": "2026-11-29T07:22",
+   "expiree": null,
+   "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+   "signalee": null,
+   "id": "0d56999e2845",
+   "photos_urls": [
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/49/ff/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MjYtNDg1OTE0NTQ2MDk4MzEwMDEwLmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/6a/2a/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMDktMjI3MDk5MTU3NTk4NDI1Njk0NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/7b/5f/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1NDQtMjAwMDM2OTY3Njc4OTkxMDkzOC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/8e/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MTUtNDQ2MTM1ODA1MjI4OTkzMzYxMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/c3/ae/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMjAtNjIzMzUwNTEzMDIzMzEzNTA4NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/c4/00/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM2MzMtNzg0OTAwNDI1ODQxMTQyOTkwMS5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+   ],
+   "description": "T2 non meublé de 36,51 m² à Nansouty avec parking, ascenseur. Aucun extérieur mentionné. Citya Immobilier Atlantis."
   },
   {
    "titre": "Appartement T2 à louer",
@@ -796,7 +845,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -878,7 +927,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -1059,7 +1108,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1145,7 +1194,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1237,7 +1286,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1280,7 +1329,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1507,7 +1556,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-27T18:21",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2353,13 +2402,18 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
    "id": "74c7cc7c481c",
    "photos_urls": [
-    "https://img.locservice.fr/8S7rTDOIyXUrCxcw_fxAImG2hWl8aggnMmkCDfv8c4c/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg"
+    "https://img.locservice.fr/rmGP3A2wf8nSUKqlLXmKdbxxxylsbpl02o-o_sk9HUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg",
+    "https://img.locservice.fr/VedodbQ72D20KW-pFUjXQIEuMf9UZ3LFBcHRA5xZDoo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNiYzg3ZWEyZTdh/OTZmNzQ4OTg3MDhk/ZmY1NGM2NTU1NzU5/MDIzODAuanBn.jpg",
+    "https://img.locservice.fr/AGCBbgnyqJi8FTyPQBeC1aMc9MkIHpp32g9QX6YRHz4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNlM2Q5Mzk3Y2I1/YzU5Yzg3YzQ5NGFk/YmY3NGViOWE5ZGU0/NDI5NDkuanBn.jpg",
+    "https://img.locservice.fr/ClTplIWllVfqsrihcEzEzKhi1rABqCeXt2ZK-l1EiDI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTBjNGM2MTM4MjIx/NTAzNDNmMGZmODJj/MjRkMjVlOWRmMTBh/ODgwODAuanBn.jpg",
+    "https://img.locservice.fr/l2KscXvJVzWkl5Wt1ZokunKAAh7zWcPP489GHkXYUlU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWEzNzllMWJjNzYw/MWQ3ZDAzOWI0YjVk/Y2M2MmVkOGQ3Zjk2/NDQxOWEuanBn.jpg",
+    "https://img.locservice.fr/OFvIQE7aWbp7Wk5RlX_LKOB6vw6t5VtAIyUkfgoFzd8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTRmMGNmMGE3NmMw/YWUzYmUzOTM4MjM4/YzBmNjlhNDZlMmE3/NDJlZmIuanBn.jpg"
    ],
    "description": "T1 bis en duplex à La Bastide, séjour avec cuisine équipée, coin nuit à l'étage avec terrasse tropézienne. Pas de parking mentionné. Disponible immédiatement."
   },
@@ -2441,7 +2495,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-17T07:20",
-   "vue_le": "2026-11-28T18:24",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2547,6 +2601,56 @@
     "https://img.locservice.fr/IfPhMcai7jORzLI9Y4SSFnodiKQVmstF1QKNqVBUU0s/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE5MWMtZTgz/Zi03MzUyLWI2ZmYt/MDM1OTA1MzQwYjZj/LTQxYmRhMzhiOWM1/YjlhNDNjNjhmMjZk/MGQzMjZlZDEzYTE4/NWNmYTcuanBn.jpg"
    ],
    "description": "Location appartement à Bordeaux - 706 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 41 m² 706 € Location appartement T2 à Bordeaux 706 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px"
+  },
+  {
+   "titre": "T2 meublé 42 m² avec terrasse, Nansouty",
+   "site": "ParuVendu",
+   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000",
+   "autres_urls": null,
+   "loyer_total": 723,
+   "loyer_cc": 723,
+   "charges": null,
+   "surface_m2": 42.39,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33800",
+   "quartier": "Nansouty",
+   "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
+   "trajet_estime_min": 33,
+   "trajet_verifie_min": null,
+   "exterieur": "terrasse",
+   "trajet_omnes_min": 30,
+   "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 33,
+   "trajet_link_itineraire": "tram C puis tram D",
+   "trajet_link_verifie": false,
+   "parking": null,
+   "meuble": true,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 723 € légèrement au dessus de 700 €",
+    "parking non précisé",
+    "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+   ],
+   "trouvee_le": "2026-11-29T07:22",
+   "vue_le": "2026-11-29T07:22",
+   "expiree": null,
+   "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+   "signalee": null,
+   "id": "8e1d215f1300",
+   "photos_urls": [
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/2f/da/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg3LTc2MTcyMzQ4NTA2NTMyOTU1MjMuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/45/e4/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg2LTY2NTkxNjk0Nzk1MjU1MDk4MTEuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/4d/14/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTgzLTM4MDM3NzMwODUwNTkwMTA5NzAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/59/17/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTkxLTY3NzYyMTQ5MjE3Nzk3NDExOTkuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/e5/1d/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg1LTEyNTk4NjU1NTUzMjM2NzY5OTAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/fe/5b/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg0LTc4MzQ4MTEyNDM3OTY2MzYwMy5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+   ],
+   "description": "T2 meublé de 42,39 m² à Nansouty avec terrasse et cuisine équipée. Aucun parking mentionné. Citya Immobilier Atlantis."
   },
   {
    "titre": "Appartement T2 meublé à louer",
@@ -2756,7 +2860,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -2802,7 +2906,7 @@
     "loyer 750.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3149,7 +3253,7 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3580,7 +3684,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3807,7 +3911,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3898,8 +4002,8 @@
     "loyer 705.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-15T17:36",
-   "vue_le": "2026-11-28T10:21",
-   "expiree": null,
+   "vue_le": "2026-11-29T07:24",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "d6674ab60027",
@@ -3948,6 +4052,47 @@
     "https://img.paruvendu.fr/media_ext/box.ics.fr/d9/c8/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUVYVF8yMDE5LTcyNTA0MzQyNzQyMjk0MzI1MTEuanBnPzIwMjYxMTA2MjAxNjEz_rct?func=crop&w=1000&gravity=auto"
    ],
    "description": "Agence Citya Burdigala (Citya Belvia Bordeaux). 1er étage sans ascenseur : séjour de 20 m², chambre, cuisine avec cellier, salle de bains, balcon de 4,4 m², place de stationnement réservée. Chauffage électrique. Dossier soumis à assurance loyers impayés."
+  },
+  {
+   "titre": "T2 55 m² avec balcon et garage, Chartrons",
+   "site": "ParuVendu",
+   "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000",
+   "autres_urls": null,
+   "loyer_total": 685,
+   "loyer_cc": 685,
+   "charges": null,
+   "surface_m2": 55.4,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33300",
+   "quartier": "Chartrons",
+   "zone": "Bordeaux Chartrons / Jardin Public",
+   "trajet_estime_min": 20,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon",
+   "trajet_omnes_min": 15,
+   "trajet_omnes_itineraire": "quartier Chartrons, à pied ou tram B, 15 min environ",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": 20,
+   "trajet_link_itineraire": "tram B puis tram D ou à pied, 20 min environ",
+   "trajet_link_verifie": true,
+   "parking": "garage",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "correspond",
+   "raisons_rejet": [],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-11-29T07:22",
+   "vue_le": "2026-11-29T07:22",
+   "expiree": null,
+   "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+   "signalee": null,
+   "id": "dcceccae7aa6",
+   "photos_urls": [
+    "https://img.paruvendu.fr/media_ext/box.ics.fr/3d/48/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWFhYWEtNjM4NTI0NjUyMTYwMzI5ODQzMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+   ],
+   "description": "T2 de 55,40 m² aux Chartrons : salon lumineux, cuisine équipée, chambre, balcon, cellier et garage. Proche commodités et transports. Loyer charges comprises. Citya Immobilier Atlantis."
   },
   {
    "titre": null,
@@ -4071,7 +4216,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4121,7 +4266,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4297,7 +4442,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -4648,7 +4793,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-11-28T18:21",
+   "vue_le": "2026-11-29T07:21",
    "expiree": null,
    "contact": null,
    "signalee": null,

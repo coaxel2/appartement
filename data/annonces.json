@@ -175,7 +175,7 @@
       "trouvee_le": "2026-11-21T07:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": null
     },
     "0c654dd493f2": {
@@ -222,8 +222,51 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331725901.htm",
       "ville": "Eysines",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Caudéran"
+    },
+    "0d56999e2845": {
+      "charges": null,
+      "code_postal": "33800",
+      "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+      "date_publication": "2026-11-28",
+      "description": "T2 non meublé de 36,51 m² à Nansouty avec parking, ascenseur. Aucun extérieur mentionné. Citya Immobilier Atlantis.",
+      "exterieur": null,
+      "loyer_cc": 584,
+      "loyer_total": 584,
+      "meuble": false,
+      "parking": "parking",
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/49/ff/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MjYtNDg1OTE0NTQ2MDk4MzEwMDEwLmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/6a/2a/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMDktMjI3MDk5MTU3NTk4NDI1Njk0NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/7b/5f/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1NDQtMjAwMDM2OTY3Njc4OTkxMDkzOC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/8e/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MTUtNDQ2MTM1ODA1MjI4OTkzMzYxMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/c3/ae/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMjAtNjIzMzUwNTEzMDIzMzEzNTA4NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/c4/00/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM2MzMtNzg0OTAwNDI1ODQxMTQyOTkwMS5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "extérieur non précisé",
+        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+      ],
+      "quartier": "Nansouty",
+      "raisons_rejet": [],
+      "site": "ParuVendu",
+      "statut": "a_verifier",
+      "surface_m2": 36.51,
+      "titre": "T2 37 m² avec parking, Nansouty",
+      "trajet_estime_min": 33,
+      "trajet_link_itineraire": "tram C puis tram D",
+      "trajet_link_min": 33,
+      "trajet_link_verifie": false,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 30,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-11-29T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019080A1KILHAP000",
+      "ville": "Bordeaux",
+      "vue_le": "2026-11-29T07:22",
+      "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "0d65e36897b8": {
       "code_postal": "33520",
@@ -254,7 +297,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-115205253671",
       "ville": "Bruges",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bruges"
     },
     "0e66079cf53b": {
@@ -336,7 +379,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/le-bouscat-33110/appartement/331696191.htm",
       "ville": "Le Bouscat",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Le Bouscat"
     },
     "0f57c9ee1fba": {
@@ -478,7 +521,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115513143605",
       "ville": "Pessac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Pessac centre (tram B)"
     },
     "180b861d7131": {
@@ -558,7 +601,7 @@
       "trouvee_le": "2026-11-21T07:19",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-114760653629",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "1bf6d2893167": {
@@ -627,7 +670,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314",
       "ville": "Fronsac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": null
     },
     "24cd94f04db6": {
@@ -669,7 +712,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803",
       "ville": "Saint-Loubès",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "2576eb1fc90c": {
@@ -861,7 +904,7 @@
       "trouvee_le": "2026-11-27T18:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-115446633618",
       "ville": "Villenave-d'Ornon",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Villenave-d'Ornon / Gradignan"
     },
     "3331658056fe": {
@@ -1575,7 +1618,12 @@
       "meuble": false,
       "parking": null,
       "photos": [
-        "https://img.locservice.fr/8S7rTDOIyXUrCxcw_fxAImG2hWl8aggnMmkCDfv8c4c/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg"
+        "https://img.locservice.fr/rmGP3A2wf8nSUKqlLXmKdbxxxylsbpl02o-o_sk9HUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg",
+        "https://img.locservice.fr/VedodbQ72D20KW-pFUjXQIEuMf9UZ3LFBcHRA5xZDoo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNiYzg3ZWEyZTdh/OTZmNzQ4OTg3MDhk/ZmY1NGM2NTU1NzU5/MDIzODAuanBn.jpg",
+        "https://img.locservice.fr/AGCBbgnyqJi8FTyPQBeC1aMc9MkIHpp32g9QX6YRHz4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNlM2Q5Mzk3Y2I1/YzU5Yzg3YzQ5NGFk/YmY3NGViOWE5ZGU0/NDI5NDkuanBn.jpg",
+        "https://img.locservice.fr/ClTplIWllVfqsrihcEzEzKhi1rABqCeXt2ZK-l1EiDI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTBjNGM2MTM4MjIx/NTAzNDNmMGZmODJj/MjRkMjVlOWRmMTBh/ODgwODAuanBn.jpg",
+        "https://img.locservice.fr/l2KscXvJVzWkl5Wt1ZokunKAAh7zWcPP489GHkXYUlU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWEzNzllMWJjNzYw/MWQ3ZDAzOWI0YjVk/Y2M2MmVkOGQ3Zjk2/NDQxOWEuanBn.jpg",
+        "https://img.locservice.fr/OFvIQE7aWbp7Wk5RlX_LKOB6vw6t5VtAIyUkfgoFzd8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTRmMGNmMGE3NmMw/YWUzYmUzOTM4MjM4/YzBmNjlhNDZlMmE3/NDJlZmIuanBn.jpg"
       ],
       "pieces": 2,
       "points_a_verifier": [
@@ -1598,7 +1646,7 @@
       "trouvee_le": "2026-11-26T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Bastide (rive droite)"
     },
     "7513ebee7cd1": {
@@ -1675,7 +1723,7 @@
       "trouvee_le": "2026-11-17T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-114321573598",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T18:24",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "7a90aa69b983": {
@@ -1752,6 +1800,50 @@
       "ville": "Bordeaux",
       "vue_le": "2026-11-18T18:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "8e1d215f1300": {
+      "charges": null,
+      "code_postal": "33800",
+      "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+      "date_publication": "2026-11-28",
+      "description": "T2 meublé de 42,39 m² à Nansouty avec terrasse et cuisine équipée. Aucun parking mentionné. Citya Immobilier Atlantis.",
+      "exterieur": "terrasse",
+      "loyer_cc": 723,
+      "loyer_total": 723,
+      "meuble": true,
+      "parking": null,
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/2f/da/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg3LTc2MTcyMzQ4NTA2NTMyOTU1MjMuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/45/e4/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg2LTY2NTkxNjk0Nzk1MjU1MDk4MTEuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/4d/14/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTgzLTM4MDM3NzMwODUwNTkwMTA5NzAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/59/17/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTkxLTY3NzYyMTQ5MjE3Nzk3NDExOTkuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/e5/1d/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg1LTEyNTk4NjU1NTUzMjM2NzY5OTAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/fe/5b/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg0LTc4MzQ4MTEyNDM3OTY2MzYwMy5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "loyer 723 € légèrement au dessus de 700 €",
+        "parking non précisé",
+        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+      ],
+      "quartier": "Nansouty",
+      "raisons_rejet": [],
+      "site": "ParuVendu",
+      "statut": "incomplete",
+      "surface_m2": 42.39,
+      "titre": "T2 meublé 42 m² avec terrasse, Nansouty",
+      "trajet_estime_min": 33,
+      "trajet_link_itineraire": "tram C puis tram D",
+      "trajet_link_min": 33,
+      "trajet_link_verifie": false,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 30,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-11-29T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000",
+      "ville": "Bordeaux",
+      "vue_le": "2026-11-29T07:22",
+      "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "8f0e184a0859": {
       "code_postal": "33320",
@@ -1929,7 +2021,7 @@
       "trouvee_le": "2026-11-15T18:23",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331722224.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "929d82297814": {
@@ -1962,7 +2054,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656",
       "ville": "Pessac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Pessac centre (tram B)"
     },
     "9443142b572a": {
@@ -2252,7 +2344,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115205253701",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "a74520b4567a": {
@@ -2622,7 +2714,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331715795.htm",
       "ville": "Eysines",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Eysines (proche tram D)"
     },
     "c1907a17f3bc": {
@@ -2829,7 +2921,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -2876,6 +2968,7 @@
     "d6674ab60027": {
       "code_postal": "33000",
       "description": "Location appartement à Bordeaux - 705 € - 43 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 43 m² 705 € Location appartement T2 à Bordeaux 705 € / mois charges comprises Récent Bordeaux (33000) 43 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-113993073600 Description de l'appartement Tout savoir sur ce bien EXCLUSIVITÉ - APPARTEMENT 2 PIÈCES AVEC TERRASSE À louer : Citya Burdigala vous propose cet appartement de 2 pièces de 43,9 m² à Bordeaux (33300). Il se situe dans un immeuble avec ascenseur. Voir plus Cet appartement compte un séjour de 22 m², une chambre, une cuisine kitchenette et une salle d'eau. Le chauffage est collectif. Un balcon et une terrasse de 6,24 m² de surface sont aussi présents pour un supplément d'espace bienvenu. Pour votre véhicule, l'appartement est mis en location avec une place de parking. Loi PINEL. Location soumise à étude de dossier par assurance loyers impayés. Plusieurs établissements scolaires (primaire et collège) sont implantés à quelques pas de l'appartement : l'École Primaire Publique Achard et le Collège Edouard Vaillant. Côté transports en commun, il y a cinq lignes de bus ainsi que la ligne de tramway B (rue Achard) à moins de 10 minutes. Les autoroutes A630 et A10 et les nationales N230 et N89 sont accessibles à moins de 5 km. Vous trouverez deux théâtres et un port de plaisance dans les environs. Il y a également de nombreux restaurants et deux bureaux de poste. Découvrez toutes les originalités de cet appartement en location en prenant RDV avec votre agence Citya Burdigala. 05.57.14.30.73. Le bien est soumis au statut de la copropriété. Loyer de 705,00 euros par mois charges comprises dont 90,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 727,42 euros. Les honoraires charge locataire sont de 575,97 euros ( soit 13,12 euros/m² ) dont 133,02 euros pour état des lieux ( soit 3,03 euros/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : https://www.citya.com/agences-immobilieres/bordeaux-33063/414#bareme-location Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 380 et 560 euros. Prix moyens des énergies indexés en 2021. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr. *Service facultatif. Contribution annuelle \"attentats\" non comprise. Voir conditions en agence. Voir la suite À propos du",
+      "expiree": true,
       "exterieur": "Un balcon et une terrasse de 6,24 m² de surface sont aussi présents pour",
       "loyer_cc": 705.0,
       "loyer_total": 705.0,
@@ -2901,7 +2994,7 @@
       "trouvee_le": "2026-11-15T17:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-113993073600",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-28T10:21",
+      "vue_le": "2026-11-29T07:24",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "d6ee6182fc45": {
@@ -2941,6 +3034,45 @@
       "ville": "Bordeaux",
       "vue_le": "2026-11-16T14:28",
       "zone": "Bordeaux Bassins à flot / Bacalan"
+    },
+    "dcceccae7aa6": {
+      "charges": null,
+      "code_postal": "33300",
+      "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+      "date_publication": "2026-11-28",
+      "description": "T2 de 55,40 m² aux Chartrons : salon lumineux, cuisine équipée, chambre, balcon, cellier et garage. Proche commodités et transports. Loyer charges comprises. Citya Immobilier Atlantis.",
+      "exterieur": "balcon",
+      "loyer_cc": 685,
+      "loyer_total": 685,
+      "meuble": false,
+      "parking": "garage",
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/3d/48/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWFhYWEtNjM4NTI0NjUyMTYwMzI5ODQzMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "quartier": "Chartrons",
+      "raisons_rejet": [],
+      "site": "ParuVendu",
+      "statut": "correspond",
+      "surface_m2": 55.4,
+      "titre": "T2 55 m² avec balcon et garage, Chartrons",
+      "trajet_estime_min": 20,
+      "trajet_link_itineraire": "tram B puis tram D ou à pied, 20 min environ",
+      "trajet_link_itineraire_verifie": "tram B puis tram D ou à pied, 20 min environ",
+      "trajet_link_min": 20,
+      "trajet_link_verifie": true,
+      "trajet_link_verifie_min": 20,
+      "trajet_omnes_itineraire": "quartier Chartrons, à pied ou tram B, 15 min environ",
+      "trajet_omnes_itineraire_verifie": "quartier Chartrons, à pied ou tram B, 15 min environ",
+      "trajet_omnes_min": 15,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 15,
+      "trouvee_le": "2026-11-29T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000",
+      "ville": "Bordeaux",
+      "vue_le": "2026-11-29T07:22",
+      "zone": "Bordeaux Chartrons / Jardin Public"
     },
     "dee2489d3579": {
       "code_postal": "33130",
@@ -3056,7 +3188,7 @@
       "trouvee_le": "2026-11-17T14:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617",
       "ville": "Floirac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "e3319bb12f62": {
@@ -3098,7 +3230,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-115516563707",
       "ville": "Talence",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Talence (proche tram B)"
     },
     "e39fcd231ab9": {
@@ -3242,7 +3374,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331720465.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "ee5a7555d98f": {
@@ -3542,7 +3674,7 @@
       "trouvee_le": "2026-11-20T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-113863563853",
       "ville": "Cenon",
-      "vue_le": "2026-11-28T18:21",
+      "vue_le": "2026-11-29T07:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     }
   }
