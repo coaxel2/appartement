@@ -7,7 +7,7 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (23)
+## Annonces qui cochent tous les critères (22)
 
 ### T2 40 m² avec balcon et parking, Eysines
 
@@ -121,19 +121,6 @@
 - Disponible : ?, publiée le 2026-11-18
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297596311A1KILHAP000)
-
-### Appartement T2 à louer
-
-- Loyer total : **631 €** (CC, parking inclus si en supplément)
-- Surface : 42 m², 2 pièce(s)
-- Localisation : Lormont 33310
-- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
-- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
-- Extérieur : 6,9 m² de balcon offrent à cet appartement de l'espace supplémentaire bienvenu
-- Parking : s : parmi les emplacements disponibles dans l'immeuble, une place de parking est réservée pour l'appartement
-- Disponible : ?, publiée le ?
-- A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-113993073659)
 
 ### Annonce
 
@@ -367,7 +354,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (17)
+## Annonces à vérifier (un seul point incertain) (16)
 
 ### T2 37 m² avec parking, Nansouty (nouvelle)
 
@@ -463,19 +450,6 @@
 - A vérifier : trajet à vérifier
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000)
 
-### Appartement T2 meublé à louer
-
-- Loyer total : **690 €** (CC, parking inclus si en supplément)
-- Surface : 40 m², 2 pièce(s)
-- Localisation : Eysines 33320
-- Trajet Omnes (quai des Chartrons) : 35 min, tram D puis tram C
-- Trajet Link (rue de Turenne) : 25 min, tram D direct
-- Extérieur : ?
-- Parking : Une place de parking aérienne
-- Disponible : ?, publiée le ?
-- A vérifier : extérieur non précisé, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-113999253604)
-
 ### T2 avec balcon et parking, résidence sécurisée, Mérignac Capeyron
 
 - Loyer total : **700 €** (CC, parking inclus si en supplément)
@@ -519,7 +493,7 @@
 
 ### Appartement T2 à louer
 
-![photo](https://img.locservice.fr/T0xkyq8ZYN3LH7Vn_nL_itekgVHERNsmBj4-2mrrVQ0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWZiZjAtOTYw/Zi03NzE2LWI0YzUt/ZmQ5NmRhZGVjODYx/LWQxMDhjOTRmODdj/MDUxZmU5OWU1OGFh/NTYxMDZjZGY0MDU1/MDc4MWYuanBn.jpg)
+![photo](https://img.locservice.fr/U7oib1cLxzjZ_H6KkPLH4pChwmU4EFpkspA3xS-uPyQ/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWZiZjAtOTYw/Zi03NzE2LWI0YzUt/ZmQ5NmRhZGVjODYx/LWQxMDhjOTRmODdj/MDUxZmU5OWU1OGFh/NTYxMDZjZGY0MDU1/MDc4MWYuanBn.jpg)
 
 - Loyer total : **707 €** (CC, parking inclus si en supplément)
 - Surface : 43 m², 2 pièce(s)
