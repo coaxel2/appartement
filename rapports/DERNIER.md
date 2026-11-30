@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-11-29
+# Rapport de recherche du 2026-11-30
 
 ## Critères
 
@@ -291,7 +291,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617)
 
-### T2 55 m² avec balcon et garage, Chartrons (nouvelle)
+### T2 55 m² avec balcon et garage, Chartrons
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/3d/48/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWFhYWEtNjM4NTI0NjUyMTYwMzI5ODQzMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
 
@@ -356,7 +356,7 @@
 
 ## Annonces à vérifier (un seul point incertain) (16)
 
-### T2 37 m² avec parking, Nansouty (nouvelle)
+### T2 37 m² avec parking, Nansouty
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/49/ff/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTM1MjYtNDg1OTE0NTQ2MDk4MzEwMDEwLmpwZz8yMDI2MTEyODIwMTgwMg_rct?func=crop&w=1000&gravity=auto)
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/6a/2a/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIzMDcwM18xOTMyMDktMjI3MDk5MTU3NTk4NDI1Njk0NC5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
@@ -707,10 +707,7 @@
 
 ### Appartement T2 à louer
 
-![photo](https://img.locservice.fr/rmGP3A2wf8nSUKqlLXmKdbxxxylsbpl02o-o_sk9HUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg)
-![photo](https://img.locservice.fr/VedodbQ72D20KW-pFUjXQIEuMf9UZ3LFBcHRA5xZDoo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNiYzg3ZWEyZTdh/OTZmNzQ4OTg3MDhk/ZmY1NGM2NTU1NzU5/MDIzODAuanBn.jpg)
-![photo](https://img.locservice.fr/AGCBbgnyqJi8FTyPQBeC1aMc9MkIHpp32g9QX6YRHz4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LWNlM2Q5Mzk3Y2I1/YzU5Yzg3YzQ5NGFk/YmY3NGViOWE5ZGU0/NDI5NDkuanBn.jpg)
-![photo](https://img.locservice.fr/ClTplIWllVfqsrihcEzEzKhi1rABqCeXt2ZK-l1EiDI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTBjNGM2MTM4MjIx/NTAzNDNmMGZmODJj/MjRkMjVlOWRmMTBh/ODgwODAuanBn.jpg)
+![photo](https://img.locservice.fr/8S7rTDOIyXUrCxcw_fxAImG2hWl8aggnMmkCDfv8c4c/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjE1NDItN2Jh/Zi03OWRmLTg1N2Ut/Y2IzNjNlZDMxOGFh/LTg3MDIzY2JjNjEz/Mjc1MWYxNTVlNTc0/N2E5NTdhNDk4MDM2/NTM3ZDEuanBn.jpg)
 
 - Loyer total : **720 €** (CC, parking inclus si en supplément)
 - Surface : 41 m², 2 pièce(s)
@@ -739,7 +736,7 @@
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, trajet à vérifier
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297966217A1KILHAP000)
 
-### T2 meublé 42 m² avec terrasse, Nansouty (nouvelle)
+### T2 meublé 42 m² avec terrasse, Nansouty
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/2f/da/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg3LTc2MTcyMzQ4NTA2NTMyOTU1MjMuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/45/e4/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg2LTY2NTkxNjk0Nzk1MjU1MDk4MTEuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
