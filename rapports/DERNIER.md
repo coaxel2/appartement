@@ -92,21 +92,6 @@
 - A vérifier : trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [Foncia](https://fr.foncia.com/location/merignac-33700/appartement/331714833.htm)
 
-### T2 39,85 m² récent (2022) avec balcon et stationnement, Cenon gare
-
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e804c339c4d44b41ef6/1/1920/1024)
-
-- Loyer total : **628.91 €** (CC, parking inclus si en supplément)
-- Surface : 39.85 m², 2 pièce(s)
-- Localisation : Cenon 33150 (Gare de Cenon / Pont Rouge)
-- Trajet Omnes (quai des Chartrons) : 30 min, tram C direct (Cours du Médoc)
-- Trajet Link (rue de Turenne) : 33 min, tram C puis tram D
-- Extérieur : balcon
-- Parking : place de stationnement
-- Disponible : 2026-11-30, publiée le 2026-10-29
-- A vérifier : trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
-- Source : [Foncia](https://fr.foncia.com/location/cenon-33150/appartement/331726522.htm)
-
 ### Annonce
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/0f/2c/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjIwNTA1XzE2MzUyMS04NDI1MDIxMTY1NTY2NDAyMTE3LmpwZz8yMDI2MTExODIwMTY1MQ_rct?func=crop&w=1000&gravity=auto)
@@ -197,6 +182,23 @@
 - Disponible : ?, publiée le ?
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-cenon/200813)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/daKjr8rW5htH-V9PnXKHZuwYr1z1KTvr_KfwcbIKWvs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWFmN2Q4NzQ3ZmY1/MTExNGNiN2E0MmE0/OTk5MDU4MzhiZGI3/NmQyYWQuanBn.jpg)
+![photo](https://img.locservice.fr/MiHOTvHf_9sBOa7ZvOavBqVKrw_aSfYuTy-p3A2UFgg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTRkZDQ1OGExYzg0/NGNjYzVjMTkxZmZk/MjM0ODg5NTI2ZWFi/ZTZmODcuanBn.jpg)
+![photo](https://img.locservice.fr/1SoZzQRHO08_85Tv1uFNQceJBszS9HJZWnZhEMrTlk8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWUyYjI3ZmUwYmI3/MTliNTI3MmFhMDBk/YTI0ZTEwNjBlNzY0/NmI2YTMuanBn.jpg)
+![photo](https://img.locservice.fr/cL9c3emZTWDnyCIQ-7A5WkHM4YDEZolNkliDi0CnZYM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTUyYjdhMTU4ZWZi/ODM2MTA4Y2JiOGIz/Y2ZkZWVlYTVkODNh/ZTEyNjYuanBn.jpg)
+
+- Loyer total : **653 €** (CC, parking inclus si en supplément)
+- Surface : 41 m², 2 pièce(s)
+- Localisation : Bordeaux 33000 (Pellegrin (proche CHU))
+- Trajet Omnes (quai des Chartrons) : 33 min, estimation : tram A Hôpital Pellegrin vers Hôtel de Ville, puis tram B jusqu'à Chartrons, environ 5 min à pied
+- Trajet Link (rue de Turenne) : 30 min, estimation : bus ou vélo vers Croix de Seguey (environ 2,5 km), puis 5 min à pied
+- Extérieur : terrasse et jardin privatif (rez de chaussée)
+- Parking : deux emplacements de stationnement
+- Disponible : ?, publiée le ?
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115782333633)
 
 ### Annonce
 

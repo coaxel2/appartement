@@ -175,7 +175,7 @@
       "trouvee_le": "2026-11-21T07:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": null
     },
     "0c654dd493f2": {
@@ -222,7 +222,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331725901.htm",
       "ville": "Eysines",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bordeaux Caudéran"
     },
     "0d56999e2845": {
@@ -297,7 +297,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-115205253671",
       "ville": "Bruges",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bruges"
     },
     "0e66079cf53b": {
@@ -379,7 +379,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/le-bouscat-33110/appartement/331696191.htm",
       "ville": "Le Bouscat",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Le Bouscat"
     },
     "0f57c9ee1fba": {
@@ -388,6 +388,7 @@
       "contact": "Foncia, dossier sur foncia.com",
       "description": "Près de la gare TER et du tram A, 3e étage avec ascenseur d'une résidence de 2022, chambre séparée de 13 m², balcon et place de stationnement. Disponible fin novembre (Loi Pinel).",
       "disponible": "2026-11-30",
+      "expiree": true,
       "exterieur": "balcon",
       "loyer_cc": 628.91,
       "loyer_total": 628.91,
@@ -417,7 +418,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/cenon-33150/appartement/331726522.htm",
       "ville": "Cenon",
-      "vue_le": "2026-11-15T17:56",
+      "vue_le": "2026-11-30T18:24",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "11fdfe1e09fb": {
@@ -521,7 +522,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115513143605",
       "ville": "Pessac",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Pessac centre (tram B)"
     },
     "180b861d7131": {
@@ -670,7 +671,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314",
       "ville": "Fronsac",
-      "vue_le": "2026-11-30T10:21",
+      "vue_le": "2026-11-30T18:21",
       "zone": null
     },
     "24cd94f04db6": {
@@ -712,7 +713,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803",
       "ville": "Saint-Loubès",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "2576eb1fc90c": {
@@ -904,7 +905,7 @@
       "trouvee_le": "2026-11-27T18:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-115446633618",
       "ville": "Villenave-d'Ornon",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Villenave-d'Ornon / Gradignan"
     },
     "3331658056fe": {
@@ -1646,7 +1647,7 @@
       "trouvee_le": "2026-11-26T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-30T14:25",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bordeaux Bastide (rive droite)"
     },
     "7513ebee7cd1": {
@@ -2022,7 +2023,7 @@
       "trouvee_le": "2026-11-15T18:23",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331722224.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "929d82297814": {
@@ -2055,7 +2056,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656",
       "ville": "Pessac",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Pessac centre (tram B)"
     },
     "9443142b572a": {
@@ -2128,7 +2129,7 @@
       "trouvee_le": "2026-11-21T07:19",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-114749523619",
       "ville": "Eysines",
-      "vue_le": "2026-11-30T10:21",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Eysines (proche tram D)"
     },
     "98f5ca50382b": {
@@ -2345,7 +2346,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115205253701",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "a74520b4567a": {
@@ -2637,7 +2638,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-ij-1670471",
       "ville": "Talence",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Talence (proche tram B)"
     },
     "b2eab699b18c": {
@@ -2672,6 +2673,51 @@
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-113103398032",
       "ville": "Bordeaux",
       "vue_le": "2026-11-20T07:23",
+      "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "b397802b5100": {
+      "code_postal": "33000",
+      "contact": "Foncia via LocService, location 100 % en ligne",
+      "description": "Location appartement à Bordeaux - 653 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 41 m² 653 € Appartement T2 avec jardin à louer à Bordeaux 653 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 10 photos 🔥 Moins de 7 jours Bordeaux (33000) 41 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-115782333633 Description de l'appartement LOCATION 100% EN LIGNE ! A LOUER - BORDEAUX PROCHE CHUAppartement 2 pièces situé en rez de chaussée avec terrasse et jardin privatif, comprenant un séjour/cuisine, uen chambre, une salle de bains et wc. Deux emplacement de stationnement complète le tout. Eau non comprise dans les charges, chauffage individuel électrique.Cete location s",
+      "disponibilite": "immédiate",
+      "exterieur": "terrasse et jardin privatif (rez de chaussée)",
+      "loyer_cc": 653,
+      "loyer_total": 653,
+      "meuble": false,
+      "parking": "deux emplacements de stationnement",
+      "photos": [
+        "https://img.locservice.fr/daKjr8rW5htH-V9PnXKHZuwYr1z1KTvr_KfwcbIKWvs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWFmN2Q4NzQ3ZmY1/MTExNGNiN2E0MmE0/OTk5MDU4MzhiZGI3/NmQyYWQuanBn.jpg",
+        "https://img.locservice.fr/MiHOTvHf_9sBOa7ZvOavBqVKrw_aSfYuTy-p3A2UFgg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTRkZDQ1OGExYzg0/NGNjYzVjMTkxZmZk/MjM0ODg5NTI2ZWFi/ZTZmODcuanBn.jpg",
+        "https://img.locservice.fr/1SoZzQRHO08_85Tv1uFNQceJBszS9HJZWnZhEMrTlk8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWUyYjI3ZmUwYmI3/MTliNTI3MmFhMDBk/YTI0ZTEwNjBlNzY0/NmI2YTMuanBn.jpg",
+        "https://img.locservice.fr/cL9c3emZTWDnyCIQ-7A5WkHM4YDEZolNkliDi0CnZYM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTUyYjdhMTU4ZWZi/ODM2MTA4Y2JiOGIz/Y2ZkZWVlYTVkODNh/ZTEyNjYuanBn.jpg",
+        "https://img.locservice.fr/4uGDTthqJ0xJ2ryauDNOWX08zoscp2QEOgxQAIUJkPA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTVjZWNmNGYyMjk4/ZjQ1N2UwNWM0Nzcz/Y2NlNzQxZmJmZTBl/Yjg0NDcuanBn.jpg",
+        "https://img.locservice.fr/Uk8spzRA9-lRvcClA0JXHldVzqpelVSwlPMeint3qIE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTE5NmE1Mzg3Zjhk/NDZkZjhhZDRjOGVk/Yzc0NzY5YzhkZWM5/MGMzODguanBn.jpg",
+        "https://img.locservice.fr/6esS7uziZ2RV1JoNrOBO6Qj5CY6ZcXbrhLmsMysUwec/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTIxMzZiN2I1MmY2/NTgxZWQwMTE3NjAz/OTYwNDZmNWMzZWZh/NjA3NmYuanBn.jpg",
+        "https://img.locservice.fr/3eLMGVJm3XU6JYbwQ6gxeksGejhxL9SfbZW9HLqyRxI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTI2YWNkYmMzYTM5/MmZkNjgwMjI5Mjk0/MWEyMDc3MjU1NmY4/YTZiNjcuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "quartier": "Pellegrin (proche CHU)",
+      "raisons_rejet": [],
+      "site": "locservice",
+      "statut": "correspond",
+      "surface_m2": 41,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 33,
+      "trajet_link_itineraire": "estimation : bus ou vélo vers Croix de Seguey (environ 2,5 km), puis 5 min à pied",
+      "trajet_link_itineraire_verifie": "estimation : bus ou vélo vers Croix de Seguey (environ 2,5 km), puis 5 min à pied",
+      "trajet_link_min": 30,
+      "trajet_link_verifie": true,
+      "trajet_link_verifie_min": 30,
+      "trajet_omnes_itineraire": "estimation : tram A Hôpital Pellegrin vers Hôtel de Ville, puis tram B jusqu'à Chartrons, environ 5 min à pied",
+      "trajet_omnes_itineraire_verifie": "estimation : tram A Hôpital Pellegrin vers Hôtel de Ville, puis tram B jusqu'à Chartrons, environ 5 min à pied",
+      "trajet_omnes_min": 33,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 33,
+      "trouvee_le": "2026-11-30T18:21",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115782333633",
+      "ville": "Bordeaux",
+      "vue_le": "2026-11-30T18:22",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "bb8ac95bdffe": {
@@ -2715,7 +2761,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331715795.htm",
       "ville": "Eysines",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Eysines (proche tram D)"
     },
     "c1907a17f3bc": {
@@ -2922,7 +2968,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-11-30T14:25",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -3189,7 +3235,7 @@
       "trouvee_le": "2026-11-17T14:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617",
       "ville": "Floirac",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "e3319bb12f62": {
@@ -3231,7 +3277,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-115516563707",
       "ville": "Talence",
-      "vue_le": "2026-11-30T14:25",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Talence (proche tram B)"
     },
     "e39fcd231ab9": {
@@ -3376,7 +3422,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331720465.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "ee5a7555d98f": {
@@ -3676,7 +3722,7 @@
       "trouvee_le": "2026-11-20T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-113863563853",
       "ville": "Cenon",
-      "vue_le": "2026-11-30T14:22",
+      "vue_le": "2026-11-30T18:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     }
   }

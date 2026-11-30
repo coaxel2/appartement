@@ -497,15 +497,15 @@
    "Pessac"
   ],
   "stats": {
-   "total": 97,
+   "total": 98,
    "par_statut": {
-    "correspond": 32,
+    "correspond": 33,
     "a_verifier": 24,
     "rejetee": 23,
     "incomplete": 18
    }
   },
-  "mise_a_jour": "2026-11-30T14:25"
+  "mise_a_jour": "2026-11-30T18:24"
  },
  "annonces": [
   {
@@ -709,7 +709,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -750,7 +750,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -845,7 +845,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -927,7 +927,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -975,8 +975,8 @@
     "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-15T17:56",
-   "expiree": null,
+   "vue_le": "2026-11-30T18:24",
+   "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "0f57c9ee1fba",
@@ -1108,7 +1108,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1286,7 +1286,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T10:21",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1329,7 +1329,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1556,7 +1556,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-27T18:21",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2402,7 +2402,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-11-30T14:25",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
@@ -2860,7 +2860,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -2906,7 +2906,7 @@
     "loyer 750.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2992,7 +2992,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-30T10:21",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3253,7 +3253,7 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3600,7 +3600,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -3652,6 +3652,52 @@
    "description": "Location appartement à Bordeaux - 730 € - 48 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 48 m² 730 € Location appartement T2 à Bordeaux 730 € / mois charges comprises Récent Bordeaux (33000) 48 m² 2 pièces Non meublé Disponible immédiatement Logeme"
   },
   {
+   "titre": "Appartement T2 à louer",
+   "site": "locservice",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115782333633",
+   "autres_urls": null,
+   "loyer_total": 653,
+   "loyer_cc": 653,
+   "charges": null,
+   "surface_m2": 41,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "Pellegrin (proche CHU)",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 33,
+   "trajet_verifie_min": null,
+   "exterieur": "terrasse et jardin privatif (rez de chaussée)",
+   "trajet_omnes_min": 33,
+   "trajet_omnes_itineraire": "estimation : tram A Hôpital Pellegrin vers Hôtel de Ville, puis tram B jusqu'à Chartrons, environ 5 min à pied",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": 30,
+   "trajet_link_itineraire": "estimation : bus ou vélo vers Croix de Seguey (environ 2,5 km), puis 5 min à pied",
+   "trajet_link_verifie": true,
+   "parking": "deux emplacements de stationnement",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "correspond",
+   "raisons_rejet": [],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-11-30T18:21",
+   "vue_le": "2026-11-30T18:22",
+   "expiree": null,
+   "contact": "Foncia via LocService, location 100 % en ligne",
+   "signalee": null,
+   "id": "b397802b5100",
+   "photos_urls": [
+    "https://img.locservice.fr/daKjr8rW5htH-V9PnXKHZuwYr1z1KTvr_KfwcbIKWvs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWFmN2Q4NzQ3ZmY1/MTExNGNiN2E0MmE0/OTk5MDU4MzhiZGI3/NmQyYWQuanBn.jpg",
+    "https://img.locservice.fr/MiHOTvHf_9sBOa7ZvOavBqVKrw_aSfYuTy-p3A2UFgg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTRkZDQ1OGExYzg0/NGNjYzVjMTkxZmZk/MjM0ODg5NTI2ZWFi/ZTZmODcuanBn.jpg",
+    "https://img.locservice.fr/1SoZzQRHO08_85Tv1uFNQceJBszS9HJZWnZhEMrTlk8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWUyYjI3ZmUwYmI3/MTliNTI3MmFhMDBk/YTI0ZTEwNjBlNzY0/NmI2YTMuanBn.jpg",
+    "https://img.locservice.fr/cL9c3emZTWDnyCIQ-7A5WkHM4YDEZolNkliDi0CnZYM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTUyYjdhMTU4ZWZi/ODM2MTA4Y2JiOGIz/Y2ZkZWVlYTVkODNh/ZTEyNjYuanBn.jpg",
+    "https://img.locservice.fr/4uGDTthqJ0xJ2ryauDNOWX08zoscp2QEOgxQAIUJkPA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTVjZWNmNGYyMjk4/ZjQ1N2UwNWM0Nzcz/Y2NlNzQxZmJmZTBl/Yjg0NDcuanBn.jpg",
+    "https://img.locservice.fr/Uk8spzRA9-lRvcClA0JXHldVzqpelVSwlPMeint3qIE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTE5NmE1Mzg3Zjhk/NDZkZjhhZDRjOGVk/Yzc0NzY5YzhkZWM5/MGMzODguanBn.jpg"
+   ],
+   "description": "Location appartement à Bordeaux - 653 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 41 m² 653 € Appartement T2 avec jardin à louer à Bordeaux 653 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (wid"
+  },
+  {
    "titre": "T2 43,45 m² avec terrasse et parking sécurisé, Eysines Pinsan",
    "site": "Foncia",
    "url": "https://fr.foncia.com/location/eysines-33320/appartement/331715795.htm",
@@ -3684,7 +3730,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3911,7 +3957,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T14:25",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4216,7 +4262,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4266,7 +4312,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-30T14:25",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4442,7 +4488,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -4793,7 +4839,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-11-30T14:22",
+   "vue_le": "2026-11-30T18:21",
    "expiree": null,
    "contact": null,
    "signalee": null,
