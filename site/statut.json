@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-11-30T11:18:39+01:00",
  "fin": null,
- "etape": "Recherche web : T2 balcon parking au Haillan et à Saint-Médard-en-Jalles",
+ "etape": "Photos, annonces retirées et rapport",
  "etapes": [
   {
    "heure": "2026-11-30T11:18:39+01:00",
@@ -22,6 +22,11 @@
    "heure": "2026-11-30T11:23:15+01:00",
    "texte": "Recherche web : T2 balcon parking au Haillan et à Saint-Médard-en-Jalles",
    "detail": "agences locales, décembre 2026"
+  },
+  {
+   "heure": "2026-11-30T11:23:50+01:00",
+   "texte": "Photos, annonces retirées et rapport",
+   "detail": "photos.py, rapport"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -33,5 +38,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-11-30T11:23:15+01:00"
+ "maj": "2026-11-30T11:23:50+01:00"
 }
