@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-11-30
+# Rapport de recherche du 2026-12-01
 
 ## Critères
 
@@ -183,7 +183,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-cenon/200813)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/daKjr8rW5htH-V9PnXKHZuwYr1z1KTvr_KfwcbIKWvs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWFmN2Q4NzQ3ZmY1/MTExNGNiN2E0MmE0/OTk5MDU4MzhiZGI3/NmQyYWQuanBn.jpg)
 ![photo](https://img.locservice.fr/MiHOTvHf_9sBOa7ZvOavBqVKrw_aSfYuTy-p3A2UFgg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTRkZDQ1OGExYzg0/NGNjYzVjMTkxZmZk/MjM0ODg5NTI2ZWFi/ZTZmODcuanBn.jpg)
@@ -839,8 +839,9 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (21)
+## Annonces écartées (22)
 
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819) : trajet vérifié Link 42 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Link 42 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314) : commune hors zone de trajet

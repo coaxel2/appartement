@@ -497,15 +497,15 @@
    "Pessac"
   ],
   "stats": {
-   "total": 98,
+   "total": 99,
    "par_statut": {
     "correspond": 33,
     "a_verifier": 24,
-    "rejetee": 23,
+    "rejetee": 24,
     "incomplete": 18
    }
   },
-  "mise_a_jour": "2026-11-30T18:24"
+  "mise_a_jour": "2026-12-01T07:23"
  },
  "annonces": [
   {
@@ -709,7 +709,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -750,7 +750,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -845,7 +845,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -927,7 +927,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -1108,7 +1108,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1194,7 +1194,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-30T10:26",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1286,7 +1286,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1329,7 +1329,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1556,7 +1556,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-27T18:21",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2402,7 +2402,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:23",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
@@ -2860,7 +2860,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -2906,7 +2906,7 @@
     "loyer 750.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2992,7 +2992,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3253,7 +3253,7 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3600,7 +3600,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -3682,7 +3682,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-30T18:21",
-   "vue_le": "2026-11-30T18:22",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": "Foncia via LocService, location 100 % en ligne",
    "signalee": null,
@@ -3730,7 +3730,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3957,7 +3957,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:23",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4262,7 +4262,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4312,7 +4312,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4488,7 +4488,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -4543,6 +4543,47 @@
     "https://img.paruvendu.fr/media_ext/box.ics.fr/04/02/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNhcHR1cmVfZF9jcmFuXzIwMjYtMTEtMThfMTgxNzU1LTEwNjY4MjUwMzEwMTc3ODM1ODEzLmpwZz8yMDI2MTEyNjEyMDUxNw_rct?func=crop&w=1000&gravity=auto"
    ],
    "description": "T2 récent en rez-de-chaussée, 46,5 m², salon de 24,4 m², cuisine aménagée, chambre, salle d'eau, terrasse, cellier et parking, résidence de standing. Infos tirées de la carte ParuVendu (fiche protégée par captcha)."
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "locservice",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819",
+   "autres_urls": null,
+   "loyer_total": 607,
+   "loyer_cc": 607,
+   "charges": null,
+   "surface_m2": 40.26,
+   "pieces": 2,
+   "ville": "Pessac",
+   "code_postal": "33600",
+   "quartier": "Doyen Brus (tram B)",
+   "zone": "Pessac centre (tram B)",
+   "trajet_estime_min": 42,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon de 8,66 m² (4e et dernier étage, ascenseur)",
+   "trajet_omnes_min": 38,
+   "trajet_omnes_itineraire": "estimation : tram B direct de Doyen Brus à Chartrons, environ 5 min à pied de chaque côté",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": 42,
+   "trajet_link_itineraire": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey, 5 min à pied",
+   "trajet_link_verifie": true,
+   "parking": "une place de stationnement",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Link 42 min"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-01T07:20",
+   "vue_le": "2026-12-01T07:21",
+   "expiree": null,
+   "contact": "Citya via LocService",
+   "signalee": null,
+   "id": "f1d7f7a861f6",
+   "photos_urls": [],
+   "description": "Location appartement à Pessac - 607 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 2 pièces Pessac Location appartement 40 m² 607 € Appartement T2 à louer à Pessac 607 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (wid"
   },
   {
    "titre": "Appartement à louer à Bruges (signalé à la main)",
@@ -4839,7 +4880,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-11-30T18:21",
+   "vue_le": "2026-12-01T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
