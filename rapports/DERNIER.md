@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-01
+# Rapport de recherche du 2026-12-02
 
 ## Critères
 
@@ -599,7 +599,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (14)
+## Annonces incomplètes (plusieurs informations manquantes) (16)
 
 ### Appartement T2 à louer
 
@@ -777,6 +777,19 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
+### Appartement T2 à louer (nouvelle)
+
+- Loyer total : **742 €** (CC, parking inclus si en supplément)
+- Surface : 48 m², 2 pièce(s)
+- Localisation : Bordeaux 33000
+- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
+- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
+- Extérieur : ?
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 742.0 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115929873683)
+
 ### Appartement T2 meublé à louer
 
 ![photo](https://img.locservice.fr/PTmjVIjZ7ZnQYyQXec_MsjPVTVt483_8uBTQCzwbvEQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg)
@@ -813,6 +826,24 @@
 - A vérifier : loyer 750.0 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé, trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-113592213649)
 
+### Appartement T2 meublé à louer (nouvelle)
+
+![photo](https://img.locservice.fr/hpx-SA4C4NzoVbOZQYcKbPOFU8w3jPxs9QbZqQnxrBk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWYyNWFmNmIyNmQ4/YzIyZjIzYjE5NWE4/MGVhOWUxMzdlMDE2/YmIxOTYuanBn.jpg)
+![photo](https://img.locservice.fr/eMi-jKFrnamHdmxS5CkbFJYLbNKPOhWm_kOwPN-NtQk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWMwODRmYzFkYTc3/MjFmOGU5OTU2NTJm/YWVlOTRlMTNkNThh/MGQ2MjcuanBn.jpg)
+![photo](https://img.locservice.fr/LbfpXtBGo1wMFfO3oSUnUhXVGvB5GfD3SDwFd-knpeY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LTQ2ODYzMjdjMTY1/ZmU2YmJhNTlkZWNj/NzVkYTFhYzU2NDYx/NDg3MDcuanBn.jpg)
+![photo](https://img.locservice.fr/mi0qjI1acVPgtQKrlGS0lGJaGpgy3z1Nk2pcXBVO6rU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWE0N2MzOTk1ZTBl/ZDU4NGE5Yjc4YmMy/NTBiMDcxODc4MjBi/ZGI1ZDcuanBn.jpg)
+
+- Loyer total : **750 €** (CC, parking inclus si en supplément)
+- Surface : 38 m², 2 pièce(s)
+- Localisation : Bordeaux 33000
+- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
+- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
+- Extérieur : ?
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 750.0 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115798173947)
+
 ### T2 lumineux avec terrasse et parking, résidence récente, Eysines limite Caudéran
 
 - Loyer total : **?** (CC, parking inclus si en supplément)
@@ -839,8 +870,9 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (22)
+## Annonces écartées (23)
 
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819) : trajet vérifié Link 42 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Link 42 min

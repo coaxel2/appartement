@@ -497,15 +497,15 @@
    "Pessac"
   ],
   "stats": {
-   "total": 99,
+   "total": 102,
    "par_statut": {
     "correspond": 33,
     "a_verifier": 24,
-    "rejetee": 24,
-    "incomplete": 18
+    "rejetee": 25,
+    "incomplete": 20
    }
   },
-  "mise_a_jour": "2026-12-01T18:22"
+  "mise_a_jour": "2026-12-02T07:23"
  },
  "annonces": [
   {
@@ -709,7 +709,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -750,7 +750,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -845,7 +845,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -853,7 +853,7 @@
    "photos_urls": [
     "https://img.paruvendu.fr/media_ext/box.ics.fr/8e/bf/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLXNfam91cl8xLTEwMDY4MzAwNzA2NDg0OTcwNzk5LmpwZz8yMDI2MTEyNTEyNDAxMg_rct?func=crop&w=1000&gravity=auto"
    ],
-   "description": "Location appartement à Bruges - 636 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bruges Location Bruges Location appartement Bruges Location appartement 2 pièces Bruges Location appartement 41 m² 636 € Appartement T2 à louer à Bruges 636 € / mois charges comprises 🔥 Moins de 7 jours Bruges (33520) 41 m² 2 pièces Non meublé Disponible immédiatement Logement "
+   "description": "Location appartement à Bruges - 636 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bruges Location Bruges Location appartement Bruges Location appartement 2 pièces Bruges Location appartement 41 m² 636 € Appartement T2 à louer à Bruges 636 € / mois charges comprises Récent Bruges (33520) 41 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire P"
   },
   {
    "titre": "T2 51,72 m² Caudéran, balcon et parking",
@@ -927,7 +927,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -1108,7 +1108,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1194,7 +1194,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1286,7 +1286,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1329,7 +1329,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1968,6 +1968,47 @@
    "description": "T2 de 39,2 m² avec ascenseur, cuisine américaine équipée, parking inclus. Extérieur non mentionné."
   },
   {
+   "titre": "Appartement T2 à louer",
+   "site": "locservice",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633",
+   "autres_urls": null,
+   "loyer_total": 573,
+   "loyer_cc": 573,
+   "charges": null,
+   "surface_m2": 39.46,
+   "pieces": 2,
+   "ville": "Parempuyre",
+   "code_postal": "33290",
+   "quartier": "Château Pichon",
+   "zone": "Blanquefort (tram C)",
+   "trajet_estime_min": 55,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon (dernier étage, résidence avec piscine)",
+   "trajet_omnes_min": 50,
+   "trajet_omnes_itineraire": "estimation : bus TBM 22 jusqu'à Blanquefort, puis tram jusqu'à Cours du Médoc, 5 min à pied",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": 55,
+   "trajet_link_itineraire": "estimation : bus 22 puis tram vers le centre et changement pour le tram D jusqu'à Croix de Seguey",
+   "trajet_link_verifie": true,
+   "parking": "stationnement possible (mention du site, non précisé dans la description)",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 50 min, Link 55 min"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-02T07:20",
+   "vue_le": "2026-12-02T07:22",
+   "expiree": null,
+   "contact": "ERA immobilier via LocService",
+   "signalee": null,
+   "id": "4b77e0ceaaff",
+   "photos_urls": [],
+   "description": "Location appartement à Parempuyre - 573 € - 39 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Parempuyre Location Parempuyre Location appartement Parempuyre Location appartement 2 pièces Parempuyre Location appartement 39 m² 573 € Appartement T2 à louer à Parempuyre 573 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (wid"
+  },
+  {
    "titre": "T2 43 m² résidence récente, balcon et parking, Lormont",
    "site": "ParuVendu",
    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298002292A1KILHAP000",
@@ -2402,7 +2443,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
@@ -2860,7 +2901,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -2906,13 +2947,13 @@
     "loyer 750.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "929d82297814",
    "photos_urls": [],
-   "description": "Location appartement à Pessac - 750 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 2 pièces Pessac Location appartement 50 m² 750 € Appartement T2 à louer à Pessac 750 € / mois charges comprises 🔥 Moins de 7 jours Pessac (33600) 50 m² 2 pièces Non meublé Disponible immédiatement Logement "
+   "description": "Location appartement à Pessac - 750 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 2 pièces Pessac Location appartement 50 m² 750 € Appartement T2 à louer à Pessac 750 € / mois charges comprises Récent Pessac (33600) 50 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire P"
   },
   {
    "titre": "Appartement T3 meublé à louer",
@@ -2992,7 +3033,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3137,6 +3178,49 @@
    "description": "T2 meublé, cuisine ouverte équipée, chambre avec placard, place de parking."
   },
   {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115929873683",
+   "autres_urls": null,
+   "loyer_total": 742.0,
+   "loyer_cc": 742.0,
+   "charges": null,
+   "surface_m2": 48.0,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": null,
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 28,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 28,
+   "trajet_link_itineraire": "tram B puis tram D",
+   "trajet_link_verifie": false,
+   "parking": null,
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 742.0 € légèrement au dessus de 700 €",
+    "extérieur non précisé",
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-02T07:20",
+   "vue_le": "2026-12-02T07:20",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "a04e4f94a2d5",
+   "photos_urls": [],
+   "description": "Location appartement à Bordeaux - 742 € - 48 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 48 m² 742 € Location appartement T2 à Bordeaux 742 € / mois charges comprises 🔥 Moins de 7 jours Bordeaux (33000) 48 m² 2 pièces Non meublé Disponible immédiat"
+  },
+  {
    "titre": "T2 45 m² Chartrons avec balcon et parking",
    "site": "Echo Etienne immobilier",
    "url": "https://www.echoetienne.fr/immobilier/appartement-t2-bordeaux-location-fr_LA1994.htm",
@@ -3253,13 +3337,13 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "a4b336dd2b83",
    "photos_urls": [],
-   "description": "Location appartement à Bordeaux - 706 € - 37 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 37 m² 706 € Appartement T2 à louer à Bordeaux 706 € / mois charges comprises 🔥 Moins de 7 jours Bordeaux (33000) 37 m² 2 pièces Non meublé Disponible immédiate"
+   "description": "Location appartement à Bordeaux - 706 € - 37 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 37 m² 706 € Appartement T2 à louer à Bordeaux 706 € / mois charges comprises Récent Bordeaux (33000) 37 m² 2 pièces Non meublé Disponible immédiatement Logemen"
   },
   {
    "titre": null,
@@ -3600,7 +3684,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -3682,7 +3766,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-30T18:21",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": "Foncia via LocService, location 100 % en ligne",
    "signalee": null,
@@ -3730,7 +3814,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3744,6 +3828,56 @@
     "https://storage.fonciamillenium.net/thumbnail/6ada0e87853181114df7ed83/1/1920/1024"
    ],
    "description": "Domaine du Pinsan, proche rocade, résidence de 2009, 2e étage : séjour avec cuisine américaine, chambre, salle de bains, wc, terrasse, parking sécurisé en sous-sol. Secteur plus éloigné du tram D que le centre d'Eysines : trajet Omnes à confirmer."
+  },
+  {
+   "titre": "Appartement T2 meublé à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115798173947",
+   "autres_urls": null,
+   "loyer_total": 750.0,
+   "loyer_cc": 750.0,
+   "charges": null,
+   "surface_m2": 38.0,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": null,
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 28,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 28,
+   "trajet_link_itineraire": "tram B puis tram D",
+   "trajet_link_verifie": false,
+   "parking": null,
+   "meuble": true,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 750.0 € légèrement au dessus de 700 €",
+    "extérieur non précisé",
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-02T07:20",
+   "vue_le": "2026-12-02T07:20",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "be8f8b3e5cd0",
+   "photos_urls": [
+    "https://img.locservice.fr/hpx-SA4C4NzoVbOZQYcKbPOFU8w3jPxs9QbZqQnxrBk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWYyNWFmNmIyNmQ4/YzIyZjIzYjE5NWE4/MGVhOWUxMzdlMDE2/YmIxOTYuanBn.jpg",
+    "https://img.locservice.fr/eMi-jKFrnamHdmxS5CkbFJYLbNKPOhWm_kOwPN-NtQk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWMwODRmYzFkYTc3/MjFmOGU5OTU2NTJm/YWVlOTRlMTNkNThh/MGQ2MjcuanBn.jpg",
+    "https://img.locservice.fr/LbfpXtBGo1wMFfO3oSUnUhXVGvB5GfD3SDwFd-knpeY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LTQ2ODYzMjdjMTY1/ZmU2YmJhNTlkZWNj/NzVkYTFhYzU2NDYx/NDg3MDcuanBn.jpg",
+    "https://img.locservice.fr/mi0qjI1acVPgtQKrlGS0lGJaGpgy3z1Nk2pcXBVO6rU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWE0N2MzOTk1ZTBl/ZDU4NGE5Yjc4YmMy/NTBiMDcxODc4MjBi/ZGI1ZDcuanBn.jpg",
+    "https://img.locservice.fr/6NLLvJJ186kMGrtJz5EapoOtvn4VmjkAzuzGzjIa4zo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LTM0MmIwMjk5MGQ4/OGEwOWFjYjJhMmJj/YTczYjQ3MTA3NzZj/ZmFhZjIuanBn.jpg",
+    "https://img.locservice.fr/KaOt-tChaHMgLzCP2r3YFtn3iFa4-bgqVLKqJojaF88/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWZiMTMwMDRhYzUy/NTIyYTdmNjAwODYw/ZjExMGU4NjY4NDg5/ZjlhYTguanBn.jpg"
+   ],
+   "description": "Location appartement meublé à Bordeaux - 750 € - 38 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 38 m² 750 € Location appartement T2 meublé à Bordeaux 750 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, ("
   },
   {
    "titre": null,
@@ -3957,7 +4091,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4262,7 +4396,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4312,7 +4446,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4488,7 +4622,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -4577,7 +4711,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-01T07:20",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": "Citya via LocService",
    "signalee": null,
@@ -4880,7 +5014,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-12-01T18:19",
+   "vue_le": "2026-12-02T07:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
