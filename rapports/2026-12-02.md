@@ -7,7 +7,7 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (22)
+## Annonces qui cochent tous les critères (24)
 
 ### T2 40 m² avec balcon et parking, Eysines
 
@@ -74,6 +74,18 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298002292A1KILHAP000)
 
+### Appartement T2 à louer (nouvelle)
+
+- Loyer total : **600 €** (CC, parking inclus si en supplément)
+- Surface : 35 m², 2 pièce(s)
+- Localisation : Eysines 33320
+- Trajet Omnes (quai des Chartrons) : 35 min, estimation : tram D vers Quinconces puis tram B ou C jusqu'aux Chartrons
+- Trajet Link (rue de Turenne) : 25 min, estimation : tram D direct jusqu'à Croix de Seguey
+- Extérieur : terrasse (séjour cuisine ouvert dessus), 1er étage
+- Parking : une place de parking
+- Disponible : ?, publiée le ?
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-115948983619)
+
 ### T2 40,31 m² avec balcon et parking en sous-sol, Mérignac Les Eyquems
 
 ![photo](https://storage.fonciamillenium.net/thumbnail/6ae30d07959e2bf0bf4e4bc0/1/1920/1024)
@@ -91,6 +103,21 @@
 - Disponible : immédiate, publiée le 2026-10-28
 - A vérifier : trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [Foncia](https://fr.foncia.com/location/merignac-33700/appartement/331714833.htm)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/kz2-65mY4FEXKBu6CL1BVHkyTIqBzQg3zRk1QUA3VtA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTFiMzEt/N2U4YS1iNDcyLTFk/ZWI0MzdjNjZhNQ.jpg)
+![photo](https://img.locservice.fr/8UoYHvzFsTjTlqy6QXmti8RAFBNZ-fUfnIWaShWhwvc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTIzZTUt/N2E2NC1iNjBkLWQ5/ZjE4NjBiMjU4OQ.jpg)
+
+- Loyer total : **625 €** (CC, parking inclus si en supplément)
+- Surface : 38 m², 2 pièce(s)
+- Localisation : Bègles 33130
+- Trajet Omnes (quai des Chartrons) : 35 min, estimation : tram C direct jusqu'à Cours du Médoc, quelques minutes à pied
+- Trajet Link (rue de Turenne) : 40 min, estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey
+- Extérieur : balcon (séjour et chambre donnent dessus)
+- Parking : place de parking dans la résidence
+- Disponible : ?, publiée le ?
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-begles/2646852)
 
 ### Annonce
 
