@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-02T11:18:37+01:00",
  "fin": null,
- "etape": "Lecture des fiches : T2 balcon parking à Bègles et T2 terrasse parking à Eysines",
+ "etape": "Trajets Omnes et Link : Bègles (tram C) et Eysines (tram D)",
  "etapes": [
   {
    "heure": "2026-12-02T11:18:37+01:00",
@@ -22,6 +22,11 @@
    "heure": "2026-12-02T11:21:14+01:00",
    "texte": "Lecture des fiches : T2 balcon parking à Bègles et T2 terrasse parking à Eysines",
    "detail": "LocService"
+  },
+  {
+   "heure": "2026-12-02T11:21:35+01:00",
+   "texte": "Trajets Omnes et Link : Bègles (tram C) et Eysines (tram D)",
+   "detail": "estimations d'après le réseau TBM"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -33,5 +38,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-02T11:21:14+01:00"
+ "maj": "2026-12-02T11:21:35+01:00"
 }
