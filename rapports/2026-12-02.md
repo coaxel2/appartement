@@ -76,6 +76,11 @@
 
 ### Appartement T2 à louer (nouvelle)
 
+![photo](https://img.locservice.fr/QjbceMj3RHr1CbUDfXwGWhm3BSgXGy5jFkh4JEDPCcs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWU5MGU4NTIwZjlj/NGRmODY0NDYzMTdl/MTJiOTA5MjBlNDJj/MzIwZmQuanBn.jpg)
+![photo](https://img.locservice.fr/IYRHZ7yfLtg8ndxXjpdua9J7ndXCAb2TSlzPSdROnno/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWRiY2ZkZDk0ZGFl/MmUyYmUyYjFkZjFj/ZGIzOWQyYzUwMTE4/ZTZkZDUuanBn.jpg)
+![photo](https://img.locservice.fr/iRsOrN6g90en9whT_NYL2NX1Fu6NvhWG3y-yK5SNuOY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LTUxYjkyN2M1MDNj/ZmIzMzY4NDVjOGQ3/ZDVmMzFmM2FhZWJj/MDJkNmQuanBn.jpg)
+![photo](https://img.locservice.fr/_T3Hxfw9U4bLOsZuPVu4E9kQVsoLM92ua1iWEpreXlo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LTBlMmY0OWYzNzAx/OGY1MGE1ZmU1MDFm/MjQxOTIyNzAzM2Yx/NzQzM2IuanBn.jpg)
+
 - Loyer total : **600 €** (CC, parking inclus si en supplément)
 - Surface : 35 m², 2 pièce(s)
 - Localisation : Eysines 33320
