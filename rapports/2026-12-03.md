@@ -917,7 +917,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (27)
+## Annonces écartées (28)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
 - [T2 42,4 m² résidence neuve, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298198663A1KILHAP000) : trajet vérifié Omnes 55 min, Link 60 min
@@ -940,6 +940,7 @@
 - [T2 47 m² 2e étage, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298171464A1KILHAP000) : loyer 758 € > 750 €
 - [T2 46,5 m² 7e étage Terres Neuves, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298171484A1KILHAP000) : loyer 759 € > 750 €
 - [T2 meublé 32 m² Bas Floirac, parking](https://www.orpi.com/annonce-location-appartement-t2-floirac-33270-246f05b3-2844-4d74-aec2-021c24cdc066) : loyer 760 € > 750 €, 32.37 m² < 35 m²
+- [T2 44,8 m² rez-de-chaussée Bassin à Flot, balcon et parking](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux/faa0c760-9622-42e8-bdc6-ef9aba5e5816) : loyer 777 € > 750 €
 - [https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/lormont/62428c90-a76a-4285-878c-9cc217e15cc6](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/lormont/62428c90-a76a-4285-878c-9cc217e15cc6) : loyer 790 € > 750 €
 - [T2 51,72 m² Caudéran, balcon et parking](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-cauderan/0941b581-fd51-4765-97c4-dacc4675f1fa) : loyer 790 € > 750 €
 - [T2 meublé 33 m² Mérignac centre, balcon et parking](https://www.123loger.com/location/merignac-33700/appartement/6a523ac3b37b/) : loyer 810 € > 750 €, 33 m² < 35 m²
