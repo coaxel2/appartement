@@ -1,42 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-03T08:19:00+01:00",
- "fin": "2026-12-03T08:25:20+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-03T11:18:15+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-03T08:19:00+01:00",
+   "heure": "2026-12-03T11:18:15+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-03T08:19:14+01:00",
-   "texte": "Collecte directe LocService : T2 et T3 de la métropole",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-03T08:21:02+01:00",
-   "texte": "ParuVendu : T2 et T3 sur 12 communes",
-   "detail": "Bordeaux, Mérignac, Pessac, Talence, Bègles, Le Bouscat, Bruges, Eysines, Blanquefort, Cenon, Lormont, Floirac"
-  },
-  {
-   "heure": "2026-12-03T08:22:21+01:00",
-   "texte": "Lecture des fiches et vérification des trajets Omnes et Link",
-   "detail": "Bruges (Lac), Saint-Vincent-de-Paul, Bègles Terres Neuves, Mérignac"
-  },
-  {
-   "heure": "2026-12-03T08:22:31+01:00",
-   "texte": "Recherche web 1 à 4 : T2 et T3 balcon ou terrasse avec parking, décembre 2026",
-   "detail": "Talence, Bègles, Pessac, Bordeaux Bastide"
-  },
-  {
-   "heure": "2026-12-03T08:23:24+01:00",
-   "texte": "Photos, annonces retirées et rapport",
-   "detail": "photos.py, rapport"
-  },
-  {
-   "heure": "2026-12-03T08:25:20+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond, 1 à vérifier (Bruges 729 €)"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 1 à vérifier (Bruges 729 €)",
@@ -48,5 +18,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-03T08:25:20+01:00"
+ "maj": "2026-12-03T11:18:15+01:00"
 }
