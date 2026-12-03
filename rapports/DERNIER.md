@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-02
+# Rapport de recherche du 2026-12-03
 
 ## Critères
 
@@ -74,7 +74,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298002292A1KILHAP000)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/QjbceMj3RHr1CbUDfXwGWhm3BSgXGy5jFkh4JEDPCcs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWU5MGU4NTIwZjlj/NGRmODY0NDYzMTdl/MTJiOTA5MjBlNDJj/MzIwZmQuanBn.jpg)
 ![photo](https://img.locservice.fr/IYRHZ7yfLtg8ndxXjpdua9J7ndXCAb2TSlzPSdROnno/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWRiY2ZkZDk0ZGFl/MmUyYmUyYjFkZjFj/ZGIzOWQyYzUwMTE4/ZTZkZDUuanBn.jpg)
@@ -109,7 +109,7 @@
 - A vérifier : trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [Foncia](https://fr.foncia.com/location/merignac-33700/appartement/331714833.htm)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/kz2-65mY4FEXKBu6CL1BVHkyTIqBzQg3zRk1QUA3VtA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTFiMzEt/N2U4YS1iNDcyLTFk/ZWI0MzdjNjZhNQ.jpg)
 ![photo](https://img.locservice.fr/8UoYHvzFsTjTlqy6QXmti8RAFBNZ-fUfnIWaShWhwvc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTIzZTUt/N2E2NC1iNjBkLWQ5/ZjE4NjBiMjU4OQ.jpg)
@@ -388,7 +388,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (16)
+## Annonces à vérifier (un seul point incertain) (17)
 
 ### T2 37 m² avec parking, Nansouty
 
@@ -557,6 +557,21 @@
 - Disponible : ?, publiée le ?
 - A vérifier : loyer 720.0 € légèrement au dessus de 700 €, trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-113592213659)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/gVCjlAKg9Sws9LUh_O_5Rj9m7tqiqS1-wpovP9BrGHQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNhN2QtNTBm/Mi03MmU4LTlkNzAt/MWUxY2JjMGU4M2Rm/LTcxNTk2YjA1ZDA5/MTdiZmI4ZDJhYzVm/MjllYjcyNjgxNmE4/OTdlOWEuanBn.jpg)
+
+- Loyer total : **729 €** (CC, parking inclus si en supplément)
+- Surface : 47 m², 2 pièce(s)
+- Localisation : Bruges 33520 (Lac)
+- Trajet Omnes (quai des Chartrons) : 25 min, estimation : bus vers tram C (Cracovie ou Ravezies) puis tram C jusqu'à Cours du Médoc
+- Trajet Link (rue de Turenne) : 35 min, estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey
+- Extérieur : balcon
+- Parking : parking
+- Disponible : de suite, publiée le ?
+- A vérifier : loyer 729.0 € légèrement au dessus de 700 €
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-116048223625)
 
 ### T2 46 m² au 1er étage avec balcon et place de stationnement, Bordeaux 33300
 
@@ -809,7 +824,7 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 - Loyer total : **742 €** (CC, parking inclus si en supplément)
 - Surface : 48 m², 2 pièce(s)
@@ -858,7 +873,7 @@
 - A vérifier : loyer 750.0 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé, trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-113592213649)
 
-### Appartement T2 meublé à louer (nouvelle)
+### Appartement T2 meublé à louer
 
 ![photo](https://img.locservice.fr/hpx-SA4C4NzoVbOZQYcKbPOFU8w3jPxs9QbZqQnxrBk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWYyNWFmNmIyNmQ4/YzIyZjIzYjE5NWE4/MGVhOWUxMzdlMDE2/YmIxOTYuanBn.jpg)
 ![photo](https://img.locservice.fr/eMi-jKFrnamHdmxS5CkbFJYLbNKPOhWm_kOwPN-NtQk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJlZTYtY2Ew/Zi03NmJiLWIyMTQt/MWFjMjAxNjIzYjIw/LWMwODRmYzFkYTc3/MjFmOGU5OTU2NTJm/YWVlOTRlMTNkNThh/MGQ2MjcuanBn.jpg)
@@ -902,9 +917,10 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (23)
+## Annonces écartées (26)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
+- [T2 42,4 m² résidence neuve, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298198663A1KILHAP000) : trajet vérifié Omnes 55 min, Link 60 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819) : trajet vérifié Link 42 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Link 42 min
@@ -920,6 +936,8 @@
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000) : loyer 751 € > 750 €
 - [Appartement T2 Bordeaux Caudéran](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-cauderan/8f385ab5-ec8d-494c-83e2-c5ff08349a3a) : loyer 751.6 € > 750 €
 - [T3 49 m² Blanquefort, parking](https://fr.foncia.com/location/blanquefort-33290/appartement/331725717.htm) : loyer 758 € > 750 €
+- [T2 47 m² 2e étage, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298171464A1KILHAP000) : loyer 758 € > 750 €
+- [T2 46,5 m² 7e étage Terres Neuves, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298171484A1KILHAP000) : loyer 759 € > 750 €
 - [T2 meublé 32 m² Bas Floirac, parking](https://www.orpi.com/annonce-location-appartement-t2-floirac-33270-246f05b3-2844-4d74-aec2-021c24cdc066) : loyer 760 € > 750 €, 32.37 m² < 35 m²
 - [https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/lormont/62428c90-a76a-4285-878c-9cc217e15cc6](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/lormont/62428c90-a76a-4285-878c-9cc217e15cc6) : loyer 790 € > 750 €
 - [T2 51,72 m² Caudéran, balcon et parking](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-cauderan/0941b581-fd51-4765-97c4-dacc4675f1fa) : loyer 790 € > 750 €

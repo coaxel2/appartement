@@ -107,6 +107,44 @@
       "vue_le": "2026-11-25T10:22",
       "zone": "Le Bouscat"
     },
+    "05cc3e4075cb": {
+      "code_postal": "33130",
+      "contact": "Citya Immobilier Atlantis (via ParuVendu)",
+      "description": "T2 de 46,50 m² au 7e étage avec ascenseur à Terres Neuves (annoncé à Bordeaux, quartier situé à Bègles) : balcon et parking. Citya Immobilier Atlantis.",
+      "exterieur": "balcon",
+      "loyer_cc": 759,
+      "loyer_total": 759,
+      "meuble": false,
+      "parking": "parking",
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/03/9e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNhcHR1cmVfZF9jcmFuXzIwMjYtMTAtMjdfMTEwNzU4LTExNTAwMDkzOTA5MDM3Mjc3MTA2LmpwZz8yMDI2MTIwMjIwMTY0MA_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+      ],
+      "publie_le": "2026-12-02",
+      "quartier": "Terres Neuves",
+      "raisons_rejet": [
+        "loyer 759 € > 750 €"
+      ],
+      "site": "ParuVendu",
+      "statut": "rejetee",
+      "surface_m2": 46.5,
+      "titre": "T2 46,5 m² 7e étage Terres Neuves, balcon et parking",
+      "trajet_estime_min": 40,
+      "trajet_link_itineraire": "tram C puis tram D",
+      "trajet_link_min": 40,
+      "trajet_link_verifie": false,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-03T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298171484A1KILHAP000",
+      "ville": "Bègles",
+      "vue_le": "2026-12-03T07:22",
+      "zone": "Bègles (proche tram C)"
+    },
     "085d3d37e963": {
       "code_postal": "33700",
       "contact": "RIB Immobilier",
@@ -175,7 +213,7 @@
       "trouvee_le": "2026-11-21T07:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": null
     },
     "0c654dd493f2": {
@@ -222,7 +260,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331725901.htm",
       "ville": "Eysines",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Caudéran"
     },
     "0d56999e2845": {
@@ -297,7 +335,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-115205253671",
       "ville": "Bruges",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bruges"
     },
     "0e66079cf53b": {
@@ -379,7 +417,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/le-bouscat-33110/appartement/331696191.htm",
       "ville": "Le Bouscat",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Le Bouscat"
     },
     "0f57c9ee1fba": {
@@ -522,7 +560,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115513143605",
       "ville": "Pessac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Pessac centre (tram B)"
     },
     "180b861d7131": {
@@ -671,7 +709,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314",
       "ville": "Fronsac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": null
     },
     "24cd94f04db6": {
@@ -713,7 +751,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803",
       "ville": "Saint-Loubès",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "2576eb1fc90c": {
@@ -907,6 +945,85 @@
       "ville": "Villenave-d'Ornon",
       "vue_le": "2026-12-01T18:19",
       "zone": "Villenave-d'Ornon / Gradignan"
+    },
+    "2f70c8cc012d": {
+      "code_postal": "33700",
+      "contact": "Citya Lanaverre (via ParuVendu)",
+      "description": "T2 non meublé de 47 m² au 2e étage avec ascenseur à Mérignac : cuisine aménagée, balcon, place de parking. Citya Lanaverre.",
+      "exterieur": "balcon",
+      "loyer_cc": 758,
+      "loyer_total": 758,
+      "meuble": false,
+      "parking": "place de parking",
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/b1/c6/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTBfMDAwOC0yNTg3MjI5MzQ4MzMxNTg4ODAyLmpwZz8yMDI2MTIwMjIwMTY0MA_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/box.ics.fr/fa/c2/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTBfMDAwNy0zMjYzNTA3ODQ3NzY3NzkzMzc5LmpwZz8yMDI2MTIwMjIwMTY0MA_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+      ],
+      "publie_le": "2026-12-02",
+      "quartier": null,
+      "raisons_rejet": [
+        "loyer 758 € > 750 €"
+      ],
+      "site": "ParuVendu",
+      "statut": "rejetee",
+      "surface_m2": 47,
+      "titre": "T2 47 m² 2e étage, balcon et parking",
+      "trajet_estime_min": 38,
+      "trajet_link_itineraire": "tram A puis tram D ou bus",
+      "trajet_link_min": 38,
+      "trajet_link_verifie": false,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-03T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298171464A1KILHAP000",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-03T07:22",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
+    "32e9bd3ba40f": {
+      "code_postal": "33520",
+      "contact": "via LocService (gestion déléguée possible à Foncia)",
+      "description": "Location appartement à Bruges - 729 € - 47 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bruges Location Bruges Location appartement Bruges Location appartement 2 pièces Bruges Location appartement 47 m² 729 € Appartement T2 à louer à Bruges 729 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo 🔥 Moins de 7 jours Bruges (33520) 47 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116048223625 Description de l'appartement Bruges, proche du Lac, appartement T2 au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec coin cuisine équipée donnant sur un balcon, une chambre avec placards et une salle d'eau attenante, un wc séparé. Le logement bénéficie d'un parking.Eau froide non comprise dans les charges. Chauffage et eau chaude: individuel, au gaz.Disponible de suite. La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 729 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (47 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Ascenseur Stationnement possible Découvrez votre quartier Bruges (33520) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement très énergivore Émission de Gaz à Effet de Serre : NA L’indicateur GES (Gaz à Effet de Serre) mesure la quantité de gaz à effet de serre émise par le logement, princi",
+      "disponible": "de suite",
+      "exterieur": "balcon",
+      "loyer_cc": 729.0,
+      "loyer_total": 729.0,
+      "meuble": false,
+      "parking": "parking",
+      "photos": [
+        "https://img.locservice.fr/gVCjlAKg9Sws9LUh_O_5Rj9m7tqiqS1-wpovP9BrGHQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNhN2QtNTBm/Mi03MmU4LTlkNzAt/MWUxY2JjMGU4M2Rm/LTcxNTk2YjA1ZDA5/MTdiZmI4ZDJhYzVm/MjllYjcyNjgxNmE4/OTdlOWEuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "loyer 729.0 € légèrement au dessus de 700 €"
+      ],
+      "quartier": "Lac",
+      "raisons_rejet": [],
+      "site": "LocService",
+      "statut": "a_verifier",
+      "surface_m2": 47.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 35,
+      "trajet_link_itineraire": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
+      "trajet_link_itineraire_verifie": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
+      "trajet_link_min": 35,
+      "trajet_link_verifie": true,
+      "trajet_link_verifie_min": 35,
+      "trajet_omnes_itineraire": "estimation : bus vers tram C (Cracovie ou Ravezies) puis tram C jusqu'à Cours du Médoc",
+      "trajet_omnes_itineraire_verifie": "estimation : bus vers tram C (Cracovie ou Ravezies) puis tram C jusqu'à Cours du Médoc",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 25,
+      "trouvee_le": "2026-12-03T07:21",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-116048223625",
+      "ville": "Bruges",
+      "vue_le": "2026-12-03T07:22",
+      "zone": "Bruges"
     },
     "3331658056fe": {
       "autres_urls": [
@@ -1301,7 +1418,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633",
       "ville": "Parempuyre",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Blanquefort (tram C)"
     },
     "4b9d99afceee": {
@@ -1533,7 +1650,7 @@
       "trouvee_le": "2026-12-02T10:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2646852",
       "ville": "Bègles",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bègles (proche tram C)"
     },
     "61801dd3298a": {
@@ -1730,7 +1847,7 @@
       "trouvee_le": "2026-11-26T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Bastide (rive droite)"
     },
     "7513ebee7cd1": {
@@ -1884,6 +2001,47 @@
       "ville": "Bordeaux",
       "vue_le": "2026-11-18T18:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "8d7bad8b8bd9": {
+      "code_postal": "33440",
+      "contact": "Valority Administration de biens (via ParuVendu)",
+      "description": "T2 de 42,4 m² dans une résidence neuve à Saint-Vincent-de-Paul : balcon de 5,9 m², cuisine équipée, une chambre, place de parking. Valority Administration de biens. Commune hors tram, à environ 20 km des lieux de travail.",
+      "exterieur": "balcon de 5,9 m²",
+      "loyer_cc": 597,
+      "loyer_total": 597,
+      "meuble": false,
+      "parking": "place de parking",
+      "photos": [
+        "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/22/3e/LzY5NDUzOC81NjQ0MDA4NzQvcGhvdG9zLzEuanBnPzIwMjYxMjAzMDcyMzU2_rct?func=crop&w=1000&gravity=auto",
+        "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/3e/9d/LzY5NDUzOC81NjQ0MDA4NzQvcGhvdG9zLzIuanBnPzIwMjYxMjAzMDcyMzU2_rct?func=crop&w=1000&gravity=auto"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-03",
+      "quartier": null,
+      "raisons_rejet": [
+        "trajet vérifié Omnes 55 min, Link 60 min"
+      ],
+      "site": "ParuVendu",
+      "statut": "rejetee",
+      "surface_m2": 42.4,
+      "titre": "T2 42,4 m² résidence neuve, balcon et parking",
+      "trajet_estime_min": 60,
+      "trajet_link_itineraire": "estimation : car ou TER puis deux trams",
+      "trajet_link_itineraire_verifie": "estimation : car ou TER puis deux trams",
+      "trajet_link_min": 60,
+      "trajet_link_verifie": true,
+      "trajet_link_verifie_min": 60,
+      "trajet_omnes_itineraire": "estimation : car ou TER depuis Ambarès puis tram, pas de tram dans la commune",
+      "trajet_omnes_itineraire_verifie": "estimation : car ou TER depuis Ambarès puis tram, pas de tram dans la commune",
+      "trajet_omnes_min": 55,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 55,
+      "trouvee_le": "2026-12-03T07:22",
+      "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298198663A1KILHAP000",
+      "ville": "Saint-Vincent-de-Paul",
+      "vue_le": "2026-12-03T07:22",
+      "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "8e1d215f1300": {
       "charges": null,
@@ -2106,7 +2264,7 @@
       "trouvee_le": "2026-11-15T18:23",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331722224.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "929d82297814": {
@@ -2139,7 +2297,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656",
       "ville": "Pessac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Pessac centre (tram B)"
     },
     "9443142b572a": {
@@ -2212,7 +2370,7 @@
       "trouvee_le": "2026-11-21T07:19",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-114749523619",
       "ville": "Eysines",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Eysines (proche tram D)"
     },
     "98f5ca50382b": {
@@ -2360,7 +2518,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115929873683",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "a08ba6be9d50": {
@@ -2462,7 +2620,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115205253701",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "a74520b4567a": {
@@ -2754,7 +2912,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-ij-1670471",
       "ville": "Talence",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Talence (proche tram B)"
     },
     "b2eab699b18c": {
@@ -2833,7 +2991,7 @@
       "trouvee_le": "2026-11-30T18:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115782333633",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "bb8ac95bdffe": {
@@ -2877,7 +3035,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331715795.htm",
       "ville": "Eysines",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Eysines (proche tram D)"
     },
     "be8f8b3e5cd0": {
@@ -2917,7 +3075,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115798173947",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "c0bd8b9efb27": {
@@ -2960,7 +3118,7 @@
       "trouvee_le": "2026-12-02T10:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-115948983619",
       "ville": "Eysines",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Eysines (proche tram D)"
     },
     "c1907a17f3bc": {
@@ -3167,7 +3325,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -3434,7 +3592,7 @@
       "trouvee_le": "2026-11-17T14:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617",
       "ville": "Floirac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "e3319bb12f62": {
@@ -3476,7 +3634,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-115516563707",
       "ville": "Talence",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Talence (proche tram B)"
     },
     "e39fcd231ab9": {
@@ -3624,7 +3782,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331720465.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "ee5a7555d98f": {
@@ -3697,7 +3855,7 @@
       "trouvee_le": "2026-12-01T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819",
       "ville": "Pessac",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Pessac centre (tram B)"
     },
     "f6b6c2e0bd0f": {
@@ -3964,7 +4122,7 @@
       "trouvee_le": "2026-11-20T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-113863563853",
       "ville": "Cenon",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-03T07:21",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     }
   }
