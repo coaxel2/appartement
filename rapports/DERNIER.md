@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-03
+# Rapport de recherche du 2026-12-04
 
 ## Critères
 
@@ -558,7 +558,7 @@
 - A vérifier : loyer 720.0 € légèrement au dessus de 700 €, trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-113592213659)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/gVCjlAKg9Sws9LUh_O_5Rj9m7tqiqS1-wpovP9BrGHQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNhN2QtNTBm/Mi03MmU4LTlkNzAt/MWUxY2JjMGU4M2Rm/LTcxNTk2YjA1ZDA5/MTdiZmI4ZDJhYzVm/MjllYjcyNjgxNmE4/OTdlOWEuanBn.jpg)
 
@@ -646,7 +646,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (16)
+## Annonces incomplètes (plusieurs informations manquantes) (18)
 
 ### Appartement T2 à louer
 
@@ -665,6 +665,21 @@
 - Disponible : ?, publiée le ?
 - A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-113103084392)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/bEprkKveAutRryNTPmOzH6HaxjpJOjXTR8LUnfd7Hsk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlYWMtNDZk/OS03YjRiLTg3YTUt/OGE1MjljZWU1OWYy/LTVmYWMwNTI3NzIy/MWMxYTk0OTJmNjYw/NDJjMDA2NjA5NjZk/NWI4NDkuanBn.jpg)
+
+- Loyer total : **627 €** (CC, parking inclus si en supplément)
+- Surface : 41 m², 2 pièce(s)
+- Localisation : Lormont 33310
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
+- Extérieur : ?
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-116160993644)
 
 ### Appartement T2 à louer
 
@@ -824,6 +839,24 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/xZkqVym0zvBIJDybp85S9_T509iFlxxLDw4dOC-iAZo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LTVlZjAzMzE5YmJk/YjM1ZTMwN2M1MjEy/MjBiZDBmNmY4Nzc3/NGRjZGQuanBn.jpg)
+![photo](https://img.locservice.fr/EmOLMLSTrmtV2W6Rs4Xt4EfSsTV4s1gy8Bnz1RUYzAw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LWZmZWUwNTc1ODYz/MjZiNDAxMDUxNWNk/ZmQxYmEzNzllYWQz/OTcxOTMuanBn.jpg)
+![photo](https://img.locservice.fr/S2_xj34KVr5FA9e6iXF4Ga9Qe7n0c9apc3k5bIo6iHM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LTI3YWFiNTg4Zjc3/ZDdhZjYwYjMzYzE5/MGE3YzgyOWFjY2Iw/ZGQ0YTguanBn.jpg)
+![photo](https://img.locservice.fr/wnzkGR2cL0Q0X3aWLAaGd2ZsREysPotwjm79mB8WzBo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LTA5YjVkM2IzMjgz/ZWQwYWRhYjMyZjA3/YTMxYTcwOGE4Nzll/NTkwNDYuanBn.jpg)
+
+- Loyer total : **741 €** (CC, parking inclus si en supplément)
+- Surface : 41 m², 2 pièce(s)
+- Localisation : Bordeaux 33000
+- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
+- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
+- Extérieur : ?
+- Parking : Une place de parking privative complète ce bien
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 741.0 € légèrement au dessus de 700 €, extérieur non précisé
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116165553627)
+
 ### Appartement T2 à louer
 
 - Loyer total : **742 €** (CC, parking inclus si en supplément)
@@ -917,9 +950,10 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (28)
+## Annonces écartées (29)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-116160993699) : trajet estimé Omnes 50 min, Link 55 min
 - [T2 42,4 m² résidence neuve, balcon et parking](https://www.paruvendu.fr/immobilier/location/appartement/1298198663A1KILHAP000) : trajet vérifié Omnes 55 min, Link 60 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819) : trajet vérifié Link 42 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
