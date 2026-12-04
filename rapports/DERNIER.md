@@ -388,7 +388,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (17)
+## Annonces à vérifier (un seul point incertain) (18)
 
 ### T2 37 m² avec parking, Nansouty
 
@@ -539,6 +539,24 @@
 - Disponible : ?, publiée le ?
 - A vérifier : loyer 707.0 € légèrement au dessus de 700 €, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-114749523619)
+
+### T2 50 m² proche CHU, balcon et parking (nouvelle)
+
+![photo](https://img.locservice.fr/v-Z2L8-lhLroBU33HXtHWufqP14Us736ALoMvHC45Kc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWI4NC03/YTgzLTkxNTktOWJm/Y2E0OGMwYmZm.jpg)
+![photo](https://img.locservice.fr/4HoN79tTM-57SvZtyUl8cimpGMU53J5QUWYsFsGjNJA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWMyMC03/YzlkLTk2MjEtZDBi/NmE2MzkzZTgz.jpg)
+![photo](https://img.locservice.fr/qq9HGysIXtDeAX95r8u_UeeQ2vdCG00dWUObimf5UGo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWNiNS03/ZmQxLWI5NDItNDZj/ZTgwZjk3MmUy.jpg)
+![photo](https://img.locservice.fr/gMbQw5b86JCDNlJ_m41vIBJslIDNjM4gT8gZ7SH_s0A/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWQ1Yi03/NWI0LThiNGUtZjY0/ZDhlNGU2NDlj.jpg)
+
+- Loyer total : **710 €** (CC, parking inclus si en supplément)
+- Surface : 50 m², 2 pièce(s)
+- Localisation : Bordeaux 33000 (Pellegrin (proche CHU))
+- Trajet Omnes (quai des Chartrons) : 33 min, estimation : tram A Hôpital Pellegrin vers Hôtel de Ville, puis tram B jusqu'à Chartrons
+- Trajet Link (rue de Turenne) : 30 min, estimation : bus (arrêt devant la résidence) ou vélo vers Croix de Seguey, environ 2,5 km
+- Extérieur : balcon sur le séjour
+- Parking : parking
+- Disponible : immédiatement, publiée le ?
+- A vérifier : loyer 710.0 € légèrement au dessus de 700 €
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490)
 
 ### Appartement T2 meublé à louer
 
