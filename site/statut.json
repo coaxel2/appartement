@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-04T08:18:12+01:00",
  "fin": null,
- "etape": "Lecture des fiches : Bruges",
+ "etape": "Photos, annonces retirées et rapport",
  "etapes": [
   {
    "heure": "2026-12-04T08:18:12+01:00",
@@ -32,6 +32,11 @@
    "heure": "2026-12-04T08:21:41+01:00",
    "texte": "Lecture des fiches : Bruges",
    "detail": "Foncia, LocService, Square Habitat"
+  },
+  {
+   "heure": "2026-12-04T08:21:58+01:00",
+   "texte": "Photos, annonces retirées et rapport",
+   "detail": "photos.py, rapport"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -43,5 +48,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-04T08:21:41+01:00"
+ "maj": "2026-12-04T08:21:58+01:00"
 }
