@@ -950,7 +950,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (29)
+## Annonces écartées (30)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-116160993699) : trajet estimé Omnes 50 min, Link 55 min
@@ -967,6 +967,7 @@
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-115446633618) : trajet estimé Omnes 50 min, Link 55 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-castelnau-de-medoc/2624073) : commune hors zone de trajet
 - [Appartement T3 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-vayres/p-cf-114762303686) : commune hors zone de trajet
+- [T2 56 m² rez-de-jardin, terrasse, jardin et parking](https://www.bienici.com/annonce/apimo-87444603) : trajet vérifié Omnes 47 min, Link 52 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656) : trajet estimé Link 45 min
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000) : loyer 751 € > 750 €
 - [Appartement T2 Bordeaux Caudéran](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-cauderan/8f385ab5-ec8d-494c-83e2-c5ff08349a3a) : loyer 751.6 € > 750 €
