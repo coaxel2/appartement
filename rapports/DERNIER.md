@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-04
+# Rapport de recherche du 2026-12-05
 
 ## Critères
 
@@ -388,7 +388,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (18)
+## Annonces à vérifier (un seul point incertain) (17)
 
 ### T2 37 m² avec parking, Nansouty
 
@@ -525,27 +525,12 @@
 - A vérifier : loyer 706.0 € légèrement au dessus de 700 €
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115205253701)
 
-### Appartement T2 à louer
+### T2 50 m² proche CHU, balcon et parking
 
-![photo](https://img.locservice.fr/T0xkyq8ZYN3LH7Vn_nL_itekgVHERNsmBj4-2mrrVQ0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWZiZjAtOTYw/Zi03NzE2LWI0YzUt/ZmQ5NmRhZGVjODYx/LWQxMDhjOTRmODdj/MDUxZmU5OWU1OGFh/NTYxMDZjZGY0MDU1/MDc4MWYuanBn.jpg)
-
-- Loyer total : **707 €** (CC, parking inclus si en supplément)
-- Surface : 43 m², 2 pièce(s)
-- Localisation : Eysines 33320
-- Trajet Omnes (quai des Chartrons) : 35 min, tram D puis tram C
-- Trajet Link (rue de Turenne) : 25 min, tram D direct
-- Extérieur : tement Tout savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE + BALCON + PARKING - EYSINES Découvrez cet appartement T2 chaleureux sit
-- Parking : ut savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE + BALCON + PARKING - EYSINES Découvrez cet appartement T2 chaleureux situé à Eysi
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 707.0 € légèrement au dessus de 700 €, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-114749523619)
-
-### T2 50 m² proche CHU, balcon et parking (nouvelle)
-
-![photo](https://img.locservice.fr/v-Z2L8-lhLroBU33HXtHWufqP14Us736ALoMvHC45Kc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWI4NC03/YTgzLTkxNTktOWJm/Y2E0OGMwYmZm.jpg)
-![photo](https://img.locservice.fr/4HoN79tTM-57SvZtyUl8cimpGMU53J5QUWYsFsGjNJA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWMyMC03/YzlkLTk2MjEtZDBi/NmE2MzkzZTgz.jpg)
-![photo](https://img.locservice.fr/qq9HGysIXtDeAX95r8u_UeeQ2vdCG00dWUObimf5UGo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWNiNS03/ZmQxLWI5NDItNDZj/ZTgwZjk3MmUy.jpg)
-![photo](https://img.locservice.fr/gMbQw5b86JCDNlJ_m41vIBJslIDNjM4gT8gZ7SH_s0A/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDE4/ZjVhZWItOWQ1Yi03/NWI0LThiNGUtZjY0/ZDhlNGU2NDlj.jpg)
+![photo](https://img.locservice.fr/vHmpPt_UTNFwUNoBPfv8HalBWrcWPNCq2mRdgDTCjl4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItYWU3YS03/ZWYwLWI1OWYtMTRh/ZDU3ODA4ZmMw.jpg)
+![photo](https://img.locservice.fr/suPp-bogGB2AR181q3lbRO1O9UI9FAKJSQNKTRmIH0w/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItZDkyMC03/Mjk5LTljOGQtYjE1/NjRjMzZkZmEz.jpg)
+![photo](https://img.locservice.fr/JqIFl1IezTy6bPxIAAcGnG3udD60nmydpKYhoit8cO8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItZmMyMS03/NjYwLWEzZDMtYWMy/YmUzMzBhNDhj.jpg)
+![photo](https://img.locservice.fr/sQ460CYtrvOOakF-4rTtO85HtkZX6SfESuh7GPToSCE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtMTVkZi03/YTA0LWIxYzYtNTRi/ZThjYzUzOGYz.jpg)
 
 - Loyer total : **710 €** (CC, parking inclus si en supplément)
 - Surface : 50 m², 2 pièce(s)
@@ -684,7 +669,7 @@
 - A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-113103084392)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/bEprkKveAutRryNTPmOzH6HaxjpJOjXTR8LUnfd7Hsk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlYWMtNDZk/OS03YjRiLTg3YTUt/OGE1MjljZWU1OWYy/LTVmYWMwNTI3NzIy/MWMxYTk0OTJmNjYw/NDJjMDA2NjA5NjZk/NWI4NDkuanBn.jpg)
 
@@ -805,6 +790,7 @@
 - A vérifier : loyer 720.0 € légèrement au dessus de 700 €, parking non précisé
 - Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084)
 - Aussi publiée ici : [www.locservice.fr](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115503483896)
+- Aussi publiée ici : [www.locservice.fr](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116287713766)
 
 ### Annonce
 
@@ -857,7 +843,7 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/xZkqVym0zvBIJDybp85S9_T509iFlxxLDw4dOC-iAZo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LTVlZjAzMzE5YmJk/YjM1ZTMwN2M1MjEy/MjBiZDBmNmY4Nzc3/NGRjZGQuanBn.jpg)
 ![photo](https://img.locservice.fr/EmOLMLSTrmtV2W6Rs4Xt4EfSsTV4s1gy8Bnz1RUYzAw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlZmYtNTk4/My03ODBhLTlhYWYt/Y2NkMDcwYTJmYzQz/LWZmZWUwNTc1ODYz/MjZiNDAxMDUxNWNk/ZmQxYmEzNzllYWQz/OTcxOTMuanBn.jpg)
@@ -968,7 +954,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (31)
+## Annonces écartées (30)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-116160993699) : trajet estimé Omnes 50 min, Link 55 min
@@ -977,7 +963,6 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Link 42 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314) : commune hors zone de trajet
-- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-ambares-et-lagrave/p-cf-114600603808) : trajet estimé Omnes 50 min, Link 55 min
 - [T2 36,96 m² 1er étage, balcon et parking, résidence avec piscine](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/villenave-d-ornon/d15ce56d-62f1-48da-b4e7-142869fcbdf5) : trajet vérifié Omnes 48 min, Link 55 min
 - [T2 33,69 m² Mérignac](https://fr.foncia.com/location/merignac-33700/appartement/331721889.htm) : 33.69 m² < 35 m²
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115513143605) : trajet estimé Link 45 min
