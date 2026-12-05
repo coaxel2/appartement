@@ -1,52 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-04T19:18:50+01:00",
- "fin": "2026-12-04T19:24:58+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-05T08:18:20+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-04T19:18:50+01:00",
+   "heure": "2026-12-05T08:18:20+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-04T19:18:51+01:00",
-   "texte": "Collecte directe LocService : T2 et T3 de la métropole",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-04T19:20:42+01:00",
-   "texte": "ParuVendu : T2 et T3 sur 12 communes",
-   "detail": "Bordeaux, Mérignac, Pessac, Talence, Bègles, Le Bouscat, Bruges, Eysines, Blanquefort, Cenon, Lormont, Floirac"
-  },
-  {
-   "heure": "2026-12-04T19:21:30+01:00",
-   "texte": "Lecture de la fiche LocService : T2 Bordeaux 710 €",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-04T19:21:45+01:00",
-   "texte": "Vérification des trajets Omnes et Link",
-   "detail": "Bordeaux Pellegrin CHU"
-  },
-  {
-   "heure": "2026-12-04T19:21:54+01:00",
-   "texte": "Recherche web 1 à 3 : T2 et T3 balcon ou terrasse avec parking, décembre 2026",
-   "detail": "Bordeaux Saint-Augustin Pellegrin, Mérignac Arlac, Talence Thouars"
-  },
-  {
-   "heure": "2026-12-04T19:22:13+01:00",
-   "texte": "Lecture des fiches : Pellegrin, Mérignac, Talence",
-   "detail": "Foncia, Square Habitat, 123loger"
-  },
-  {
-   "heure": "2026-12-04T19:22:52+01:00",
-   "texte": "Photos, annonces retirées et rapport",
-   "detail": "photos.py, rapport"
-  },
-  {
-   "heure": "2026-12-04T19:24:58+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond, 1 à vérifier (CHU Pellegrin 710 €)"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 1 à vérifier (CHU Pellegrin 710 €)",
@@ -58,5 +18,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-04T19:24:58+01:00"
+ "maj": "2026-12-05T08:18:20+01:00"
 }
