@@ -53,6 +53,8 @@ def zone_de(a):
     cp = str(a.get("code_postal") or "")
     meilleure = None
     for z in ZONES:
+        if cp and z.get("codes_postaux") and cp not in z["codes_postaux"]:
+            continue
         mots = [m for m in normaliser(z["nom"]).split() if len(m) > 3 and m not in ("bordeaux", "proche", "tram", "centre")]
         if any(m in texte for m in mots):
             if meilleure is None or z["minutes"] < meilleure["minutes"]:

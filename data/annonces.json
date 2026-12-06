@@ -115,7 +115,7 @@
       "trouvee_le": "2026-12-03T18:21",
       "url": "https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux/faa0c760-9622-42e8-bdc6-ef9aba5e5816",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Bassins à flot / Bacalan"
     },
     "056b6a73bd97": {
@@ -184,7 +184,7 @@
       "trouvee_le": "2026-12-03T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298171484A1KILHAP000",
       "ville": "Bègles",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bègles (proche tram C)"
     },
     "085d3d37e963": {
@@ -257,8 +257,8 @@
       "trouvee_le": "2026-12-04T14:21",
       "url": "https://www.efficity.com/location/appartement_38-m2_lormont_33310_27767/",
       "ville": "Lormont",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Chartrons / Jardin Public"
+      "vue_le": "2026-12-06T10:20",
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "0a5421e327ba": {
       "code_postal": null,
@@ -292,7 +292,7 @@
       "trouvee_le": "2026-11-21T07:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": null
     },
     "0c654dd493f2": {
@@ -339,8 +339,8 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331725901.htm",
       "ville": "Eysines",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Caudéran"
+      "vue_le": "2026-12-06T10:20",
+      "zone": "Eysines (proche tram D)"
     },
     "0d56999e2845": {
       "charges": null,
@@ -414,7 +414,7 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-115205253671",
       "ville": "Bruges",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bruges"
     },
     "0e66079cf53b": {
@@ -496,7 +496,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/le-bouscat-33110/appartement/331696191.htm",
       "ville": "Le Bouscat",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Le Bouscat"
     },
     "0f57c9ee1fba": {
@@ -516,7 +516,7 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
       ],
       "publie_le": "2026-10-29",
       "quartier": "Gare de Cenon / Pont Rouge",
@@ -525,18 +525,18 @@
       "statut": "correspond",
       "surface_m2": 39.85,
       "titre": "T2 39,85 m² récent (2022) avec balcon et stationnement, Cenon gare",
-      "trajet_estime_min": 33,
-      "trajet_link_itineraire": "tram C puis tram D",
-      "trajet_link_min": 33,
+      "trajet_estime_min": 38,
+      "trajet_link_itineraire": "tram A puis tram D",
+      "trajet_link_min": 38,
       "trajet_link_verifie": false,
-      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
-      "trajet_omnes_min": 30,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 35,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/cenon-33150/appartement/331726522.htm",
       "ville": "Cenon",
       "vue_le": "2026-11-30T18:24",
-      "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "11fdfe1e09fb": {
       "charges": 50,
@@ -639,7 +639,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115513143605",
       "ville": "Pessac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Pessac centre (tram B)"
     },
     "180b861d7131": {
@@ -788,7 +788,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314",
       "ville": "Fronsac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": null
     },
     "24cd94f04db6": {
@@ -830,8 +830,8 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803",
       "ville": "Saint-Loubès",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Saint-Seurin / Fondaudège"
+      "vue_le": "2026-12-06T10:20",
+      "zone": null
     },
     "2576eb1fc90c": {
       "charges": 70,
@@ -850,7 +850,8 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 750 € légèrement au dessus de 700 €"
+        "loyer 750 € légèrement au dessus de 700 €",
+        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
       ],
       "publie_le": "2026-11-16",
       "quartier": null,
@@ -859,18 +860,18 @@
       "statut": "a_verifier",
       "surface_m2": 45,
       "titre": "T2 45 m² rénové avec terrasse, cour privée et parking, Cenon (Directe Location)",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 38,
       "trajet_link_itineraire": "tram A puis tram D",
-      "trajet_link_min": 28,
+      "trajet_link_min": 38,
       "trajet_link_verifie": false,
       "trajet_omnes_itineraire": "tram A puis tram B",
-      "trajet_omnes_min": 25,
+      "trajet_omnes_min": 35,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-16T14:28",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000",
       "ville": "Cenon",
       "vue_le": "2026-11-16T14:28",
-      "zone": "Bordeaux Bastide (rive droite)"
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "282554c70849": {
       "code_postal": "33320",
@@ -1016,7 +1017,7 @@
       "trouvee_le": "2026-12-05T18:22",
       "url": "https://www.orpi.com/annonce-location-appartement-t3-cenon-33150-5ed12c34-d77c-4a4c-8ffb-b3375b78b175/",
       "ville": "Cenon",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "2ebcda8a88c4": {
@@ -1098,7 +1099,7 @@
       "trouvee_le": "2026-12-03T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298171464A1KILHAP000",
       "ville": "Mérignac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "32e9bd3ba40f": {
@@ -1138,7 +1139,7 @@
       "trouvee_le": "2026-12-03T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-116048223625",
       "ville": "Bruges",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bruges"
     },
     "3331658056fe": {
@@ -1274,7 +1275,7 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
       ],
       "publie_le": "2026-11-13",
       "quartier": "Morlette / gare de Cenon",
@@ -1283,18 +1284,18 @@
       "statut": "correspond",
       "surface_m2": 41.81,
       "titre": "T2 41,81 m² avec terrasse de 7,69 m² et parking, Cenon (tram A Morlette)",
-      "trajet_estime_min": 33,
-      "trajet_link_itineraire": "tram C puis tram D",
-      "trajet_link_min": 33,
+      "trajet_estime_min": 38,
+      "trajet_link_itineraire": "tram A puis tram D",
+      "trajet_link_min": 38,
       "trajet_link_verifie": false,
-      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
-      "trajet_omnes_min": 30,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 35,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-16T14:28",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297372556A1KILHAP000",
       "ville": "Cenon",
       "vue_le": "2026-11-16T14:28",
-      "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "3b657549125d": {
       "charges": 130,
@@ -1534,7 +1535,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633",
       "ville": "Parempuyre",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Blanquefort (tram C)"
     },
     "4b9d99afceee": {
@@ -1699,7 +1700,7 @@
       "trouvee_le": "2026-12-04T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "56c6233ec316": {
@@ -1813,7 +1814,7 @@
       "trouvee_le": "2026-12-02T10:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2646852",
       "ville": "Bègles",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bègles (proche tram C)"
     },
     "61801dd3298a": {
@@ -1946,7 +1947,7 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
       ],
       "publie_le": "2026-11-25",
       "quartier": "Cenon gare",
@@ -1956,18 +1957,18 @@
       "site": "paruvendu",
       "statut": "rejetee",
       "surface_m2": 42,
-      "trajet_estime_min": 33,
-      "trajet_link_itineraire": "tram C puis tram D",
-      "trajet_link_min": 33,
+      "trajet_estime_min": 38,
+      "trajet_link_itineraire": "tram A puis tram D",
+      "trajet_link_min": 38,
       "trajet_link_verifie": false,
-      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
-      "trajet_omnes_min": 30,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 35,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-25T07:23",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000",
       "ville": "Cenon",
       "vue_le": "2026-11-25T07:23",
-      "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "74c7cc7c481c": {
       "autres_urls": [
@@ -2011,7 +2012,7 @@
       "trouvee_le": "2026-11-26T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Bastide (rive droite)"
     },
     "7513ebee7cd1": {
@@ -2237,8 +2238,8 @@
       "trouvee_le": "2026-12-03T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298198663A1KILHAP000",
       "ville": "Saint-Vincent-de-Paul",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Saint-Seurin / Fondaudège"
+      "vue_le": "2026-12-06T10:20",
+      "zone": "Bassens / Ambarès / Artigues / Carbon-Blanc"
     },
     "8e1d215f1300": {
       "charges": null,
@@ -2461,7 +2462,7 @@
       "trouvee_le": "2026-11-15T18:23",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331722224.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "929d82297814": {
@@ -2494,8 +2495,46 @@
       "trouvee_le": "2026-11-25T07:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656",
       "ville": "Pessac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Pessac centre (tram B)"
+    },
+    "937b0a836dbc": {
+      "code_postal": "33160",
+      "contact": "Citya (agence), honoraires 610,08 €",
+      "description": "Location appartement à Saint-Médard-en-Jalles - 638 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Saint-Médard-en-Jalles Location Saint-Médard-en-Jalles Location appartement Saint-Médard-en-Jalles Location appartement 2 pièces Saint-Médard-en-Jalles Location appartement 46 m² 638 € Location appartement T2 à St Médard en Jalles 638 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo 🔥 Moins de 7 jours Saint-Médard-en-Jalles (33160) 46 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116470473607 Description de l'appartement Tout savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE + BALCON + PARKING - SAINT MEDARD EN JALLES Découvrez votre futur cocon à Saint Médard en Jalles ! Bienvenue dans cet appartement T2 de 46.5 m², où le confort rencontre le style. Voir plus Situé au premier étage d'une agréable résidence avec ascenseur, cet espace a tout pour plaire. Imaginez-vous profiter de la douce lumière du jour dans votre salon spacieux, parfait pour se détendre après une longue journée ou recevoir des amis. La cuisine, aménagée et équipée, est un véritable sanctuaire pour les amateurs de gastronomie. Préparez vos plats préférés tout en discutant avec vos invités, grâce à une disposition conviviale. Avec une chambre douillette, vous bénéficiez d'un espace reposant, idéal pour recharger vos batteries. La salle d'eau, pratique et fonctionnelle, vous permettra de démarrer la journée du bon pied. Et que dire de ce balcon ? Un petit havre de paix où vous pourrez savourer votre café tout en profitant de l'air frais. Un petit coin de nature en ville, c'est ce que nous vous offrons ici. De plus, la résidence dispose d'un emplacement de parking, un atout considérable pour ceux qui aiment la liberté de se déplacer sans contrainte. Le chauffage est individuel par gaz, vous garantissant une chaleur douce et une énergie maîtrisée tout au long de l'année. Ne manquez pas cette opportunité de vivre dans un cadre agréable, à proximité de toutes les commodités, dans un quartier vivant et convivial. Cet appartement n'attend plus que vous pour lui donner vie ! Venez le découvrir et laissez-vous séduire par son charme et ses fonctionnalités. Une visite s'impose !. Le bien est soumis au statut de la copropriété. Loyer de 638,00 euros par mois charges comprises dont 41,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 660,42 euros. Les honoraires",
+      "exterieur": "balcon",
+      "loyer_cc": 638.0,
+      "loyer_total": 638.0,
+      "meuble": false,
+      "parking": "emplacement de parking dans la résidence",
+      "photos": [
+        "https://img.locservice.fr/gyzc7ucFzpN293uwEwOzsaQyTA0Zn4UhzpU6l8jB7XY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjRhNWUtMTU2/My03ZGE1LTlmOTYt/M2NhYTc0YWRmNDc2/LTBmYmNlOWNjNTZi/MWUyMmQ1MzJjMTky/OTIwOTFjZTZiOTY5/MTQ4MGQuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 50 min, Link 45 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 46.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 50,
+      "trajet_link_itineraire": "estimation : bus Lianes puis tram D jusqu'à Croix de Seguey",
+      "trajet_link_itineraire_verifie": "estimation : bus Lianes puis tram D jusqu'à Croix de Seguey",
+      "trajet_link_min": 45,
+      "trajet_link_verifie": true,
+      "trajet_link_verifie_min": 45,
+      "trajet_omnes_itineraire": "estimation : bus Lianes puis tram B ou C jusqu'aux Chartrons",
+      "trajet_omnes_itineraire_verifie": "estimation : bus Lianes puis tram B ou C jusqu'aux Chartrons",
+      "trajet_omnes_min": 50,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 50,
+      "trouvee_le": "2026-12-06T10:20",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-st-medard-en-jalles/p-cf-116470473607",
+      "ville": "Saint-Médard-en-Jalles",
+      "vue_le": "2026-12-06T10:21",
+      "zone": "Le Haillan / Saint-Médard-en-Jalles"
     },
     "9443142b572a": {
       "code_postal": "33870",
@@ -2716,7 +2755,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115929873683",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "a08ba6be9d50": {
@@ -2967,8 +3006,8 @@
       "trouvee_le": "2026-12-03T14:22",
       "url": "https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/villenave-d-ornon/d15ce56d-62f1-48da-b4e7-142869fcbdf5",
       "ville": "Villenave-d'Ornon",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Grand Parc"
+      "vue_le": "2026-12-06T10:20",
+      "zone": "Villenave-d'Ornon / Gradignan"
     },
     "aced31f8ba48": {
       "charges": 95,
@@ -3152,7 +3191,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-ij-1670471",
       "ville": "Talence",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Talence (proche tram B)"
     },
     "b2eab699b18c": {
@@ -3231,7 +3270,7 @@
       "trouvee_le": "2026-11-30T18:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115782333633",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "bb8ac95bdffe": {
@@ -3275,7 +3314,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/eysines-33320/appartement/331715795.htm",
       "ville": "Eysines",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Eysines (proche tram D)"
     },
     "be8f8b3e5cd0": {
@@ -3315,7 +3354,7 @@
       "trouvee_le": "2026-12-02T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115798173947",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "bed9623cb71e": {
@@ -3358,8 +3397,8 @@
       "trouvee_le": "2026-12-04T10:22",
       "url": "https://www.bienici.com/annonce/apimo-87444603",
       "ville": "Pessac",
-      "vue_le": "2026-12-06T07:20",
-      "zone": "Bordeaux Chartrons / Jardin Public"
+      "vue_le": "2026-12-06T10:20",
+      "zone": "Pessac centre (tram B)"
     },
     "bf5271bd3077": {
       "code_postal": "33310",
@@ -3393,7 +3432,7 @@
       "trouvee_le": "2026-12-04T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-116160993644",
       "ville": "Lormont",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "c0bd8b9efb27": {
@@ -3436,7 +3475,7 @@
       "trouvee_le": "2026-12-02T10:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-eysines/p-cf-115948983619",
       "ville": "Eysines",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Eysines (proche tram D)"
     },
     "c131d11929a9": {
@@ -3474,7 +3513,7 @@
       "trouvee_le": "2026-12-04T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116165553627",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "c1907a17f3bc": {
@@ -3626,7 +3665,8 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer inconnu",
-        "surface inconnue"
+        "surface inconnue",
+        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
       ],
       "publie_le": null,
       "quartier": "limite Bordeaux Caudéran",
@@ -3635,18 +3675,18 @@
       "statut": "incomplete",
       "surface_m2": null,
       "titre": "T2 lumineux avec terrasse et parking, résidence récente, Eysines limite Caudéran",
-      "trajet_estime_min": 30,
-      "trajet_link_itineraire": "bus Lianes",
-      "trajet_link_min": 20,
+      "trajet_estime_min": 35,
+      "trajet_link_itineraire": "tram D direct",
+      "trajet_link_min": 25,
       "trajet_link_verifie": false,
-      "trajet_omnes_itineraire": "bus Lianes puis tram",
-      "trajet_omnes_min": 30,
+      "trajet_omnes_itineraire": "tram D puis tram C",
+      "trajet_omnes_min": 35,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-17T07:23",
       "url": "https://www.dolceimmo.com/details-superbe+appartement+t2+lumineux+avec+terrasse+et+parking+dans+residence+recente+a+eysines+limite+bordeaux+cauderan-113",
       "ville": "Eysines",
       "vue_le": "2026-11-17T07:23",
-      "zone": "Bordeaux Caudéran"
+      "zone": "Eysines (proche tram D)"
     },
     "ca769047a1e2": {
       "code_postal": "33130",
@@ -3681,7 +3721,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -3907,7 +3947,7 @@
       "trouvee_le": "2026-11-16T07:24",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331728184.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "e2b311d176ab": {
@@ -3948,7 +3988,7 @@
       "trouvee_le": "2026-11-17T14:22",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617",
       "ville": "Floirac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "e3319bb12f62": {
@@ -3990,7 +4030,7 @@
       "trouvee_le": "2026-11-28T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-115516563707",
       "ville": "Talence",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Talence (proche tram B)"
     },
     "e39fcd231ab9": {
@@ -4138,7 +4178,7 @@
       "trouvee_le": "2026-11-15T17:42",
       "url": "https://fr.foncia.com/location/merignac-33700/appartement/331720465.htm",
       "ville": "Mérignac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "ee5a7555d98f": {
@@ -4211,7 +4251,7 @@
       "trouvee_le": "2026-12-01T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819",
       "ville": "Pessac",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Pessac centre (tram B)"
     },
     "f6b6c2e0bd0f": {
@@ -4478,7 +4518,7 @@
       "trouvee_le": "2026-11-20T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-113863563853",
       "ville": "Cenon",
-      "vue_le": "2026-12-06T07:20",
+      "vue_le": "2026-12-06T10:20",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     }
   }

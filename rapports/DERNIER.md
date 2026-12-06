@@ -281,12 +281,12 @@
 - Loyer total : **675 €** (CC, parking inclus si en supplément)
 - Surface : 41.81 m², 2 pièce(s)
 - Localisation : Cenon 33150 (Morlette / gare de Cenon)
-- Trajet Omnes (quai des Chartrons) : 30 min, tram C direct (Cours du Médoc)
-- Trajet Link (rue de Turenne) : 33 min, tram C puis tram D
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
 - Extérieur : terrasse 7,69 m²
 - Parking : place de parking privative (38 € inclus dans le loyer)
 - Disponible : ?, publiée le 2026-11-13
-- A vérifier : trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
+- A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297372556A1KILHAP000)
 
 ### Appartement T2 à louer
@@ -641,12 +641,12 @@
 - Loyer total : **750 €** (CC, parking inclus si en supplément)
 - Surface : 45 m², 2 pièce(s)
 - Localisation : Cenon 33150
-- Trajet Omnes (quai des Chartrons) : 25 min, tram A puis tram B
-- Trajet Link (rue de Turenne) : 28 min, tram A puis tram D
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
 - Extérieur : terrasse et cour privée
 - Parking : parking
 - Disponible : ?, publiée le 2026-11-16
-- A vérifier : loyer 750 € légèrement au dessus de 700 €
+- A vérifier : loyer 750 € légèrement au dessus de 700 €, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
 ## Annonces incomplètes (plusieurs informations manquantes) (18)
@@ -933,12 +933,12 @@
 - Loyer total : **?** (CC, parking inclus si en supplément)
 - Surface : ?, 2 pièce(s)
 - Localisation : Eysines 33320 (limite Bordeaux Caudéran)
-- Trajet Omnes (quai des Chartrons) : 30 min, bus Lianes puis tram
-- Trajet Link (rue de Turenne) : 20 min, bus Lianes
+- Trajet Omnes (quai des Chartrons) : 35 min, tram D puis tram C
+- Trajet Link (rue de Turenne) : 25 min, tram D direct
 - Extérieur : terrasse
 - Parking : parking
 - Disponible : ?, publiée le ?
-- A vérifier : loyer inconnu, surface inconnue
+- A vérifier : loyer inconnu, surface inconnue, trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer
 - Source : [Dolce Immo](https://www.dolceimmo.com/details-superbe+appartement+t2+lumineux+avec+terrasse+et+parking+dans+residence+recente+a+eysines+limite+bordeaux+cauderan-113)
 
 ### Appartement à louer à Bruges (signalé à la main)
@@ -954,7 +954,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (31)
+## Annonces écartées (32)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-116160993699) : trajet estimé Omnes 50 min, Link 55 min
@@ -962,6 +962,7 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115802463819) : trajet vérifié Link 42 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-loubes/p-cf-115188573803) : trajet vérifié Omnes 55 min, Link 55 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Link 42 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-st-medard-en-jalles/p-cf-116470473607) : trajet vérifié Omnes 50 min, Link 45 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-fronsac/2605314) : commune hors zone de trajet
 - [T2 36,96 m² 1er étage, balcon et parking, résidence avec piscine](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/villenave-d-ornon/d15ce56d-62f1-48da-b4e7-142869fcbdf5) : trajet vérifié Omnes 48 min, Link 55 min
 - [T2 33,69 m² Mérignac](https://fr.foncia.com/location/merignac-33700/appartement/331721889.htm) : 33.69 m² < 35 m²
