@@ -1,42 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-06T11:18:29+01:00",
- "fin": "2026-12-06T11:25:00+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-06T15:18:24+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-06T11:18:29+01:00",
+   "heure": "2026-12-06T15:18:24+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-06T11:18:32+01:00",
-   "texte": "Collecte directe LocService : T2 et T3 de la métropole",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-06T11:20:24+01:00",
-   "texte": "ParuVendu : T2 et T3 sur 12 communes",
-   "detail": "Bordeaux, Mérignac, Pessac, Talence, Bègles, Le Bouscat, Bruges, Eysines, Blanquefort, Cenon, Lormont, Floirac"
-  },
-  {
-   "heure": "2026-12-06T11:21:14+01:00",
-   "texte": "Lecture de l'annonce LocService : T2 46 m² à Saint-Médard-en-Jalles, trajets Omnes et Link",
-   "detail": "LocService, zones.json"
-  },
-  {
-   "heure": "2026-12-06T11:22:07+01:00",
-   "texte": "Recherche web 1 à 3 / 3 : T2 T3 balcon parking à Bordeaux Saint-Augustin, Mérignac Arlac, Le Bouscat",
-   "detail": "Agences locales, LocService, ParuVendu"
-  },
-  {
-   "heure": "2026-12-06T11:22:52+01:00",
-   "texte": "Photos, annonces retirées et rapport",
-   "detail": "photos.py, rapport"
-  },
-  {
-   "heure": "2026-12-06T11:25:00+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -48,5 +18,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-06T11:25:00+01:00"
+ "maj": "2026-12-06T15:18:24+01:00"
 }
