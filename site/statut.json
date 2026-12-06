@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-06T11:18:29+01:00",
  "fin": null,
- "etape": "Lecture de l'annonce LocService : T2 46 m² à Saint-Médard-en-Jalles, trajets Omnes et Link",
+ "etape": "Recherche web 1 à 3 / 3 : T2 T3 balcon parking à Bordeaux Saint-Augustin, Mérignac Arlac, Le Bouscat",
  "etapes": [
   {
    "heure": "2026-12-06T11:18:29+01:00",
@@ -22,6 +22,11 @@
    "heure": "2026-12-06T11:21:14+01:00",
    "texte": "Lecture de l'annonce LocService : T2 46 m² à Saint-Médard-en-Jalles, trajets Omnes et Link",
    "detail": "LocService, zones.json"
+  },
+  {
+   "heure": "2026-12-06T11:22:07+01:00",
+   "texte": "Recherche web 1 à 3 / 3 : T2 T3 balcon parking à Bordeaux Saint-Augustin, Mérignac Arlac, Le Bouscat",
+   "detail": "Agences locales, LocService, ParuVendu"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -33,5 +38,5 @@
   "19:17"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-06T11:21:14+01:00"
+ "maj": "2026-12-06T11:22:07+01:00"
 }
