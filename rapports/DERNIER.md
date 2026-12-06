@@ -649,7 +649,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (18)
+## Annonces incomplètes (plusieurs informations manquantes) (19)
 
 ### Appartement T2 à louer
 
@@ -842,6 +842,19 @@
 - Disponible : 03/12/2026, publiée le 2026-11-10
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
+
+### T2 avec balcon et place de parking, résidence sécurisée (Talence) (nouvelle)
+
+- Loyer total : **731 €** (CC, parking inclus si en supplément)
+- Surface : ?, 2 pièce(s)
+- Localisation : Talence 33400
+- Trajet Omnes (quai des Chartrons) : 32 min, tram B direct
+- Trajet Link (rue de Turenne) : 38 min, tram B puis tram D
+- Extérieur : balcon
+- Parking : place de parking
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 731 € légèrement au dessus de 700 €, surface inconnue, trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer
+- Source : [guy-hoquet](https://talence.guy-hoquet.com/biens/print/1614665)
 
 ### Appartement T2 à louer
 
