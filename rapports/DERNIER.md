@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-06
+# Rapport de recherche du 2026-12-07
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (24)
+## Annonces qui cochent tous les critères (25)
 
 ### T2 40 m² avec balcon et parking, Eysines
 
@@ -354,6 +354,24 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297470376A1KILHAP000)
 
+### T2 45,5 m² avec loggia et parking en sous-sol, résidence sécurisée (Floirac) (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/80/d4/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2EuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxNyYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/66/a1/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2IuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxNyYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/9e/be/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2MuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOCYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/71/da/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2QuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOCYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto)
+
+- Loyer total : **692 €** (CC, parking inclus si en supplément)
+- Surface : 45.5 m², 2 pièce(s)
+- Localisation : Floirac 33270
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
+- Extérieur : loggia de 5,05 m²
+- Parking : place de parking en sous-sol
+- Disponible : courant novembre (selon l'annonce), publiée le ?
+- A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
+- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297052685A1KILHAP000)
+
 ### T2 38 m² non meublé avec balcon et parking, Talence
 
 ![photo](https://www.123loger.com/location/uploads/properties/images/6985a286eca3/aed832d53d090eb2dc93bb082d97c939@1200x1050.webp)
@@ -388,7 +406,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (17)
+## Annonces à vérifier (un seul point incertain) (18)
 
 ### T2 37 m² avec parking, Nansouty
 
@@ -483,6 +501,24 @@
 - Disponible : ?, publiée le 2026-11-20
 - A vérifier : trajet à vérifier
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000)
+
+### T2 38,9 m² en rez-de-chaussée avec loggia (Floirac) (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/f8/3e/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3MzAtMzkwMTIyMTE2OTc5NDIxMDU1Ni5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/1c/08/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3MzYtNjY2ODg5NTg0MzA1MTA4MDg0Ny5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/2f/f0/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3NTYtMjc3Njk1OTc0NDM2NDA2NDUxNS5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/_static_/2026120708/communfo/img/pictos/clock_24x24.svg?func=crop&w=1024&gravity=auto)
+
+- Loyer total : **680 €** (CC, parking inclus si en supplément)
+- Surface : 38.9 m², 2 pièce(s)
+- Localisation : Floirac 33270
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
+- Extérieur : loggia
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
+- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1296978039A1KILHAP000)
 
 ### T2 avec balcon et parking, résidence sécurisée, Mérignac Capeyron
 
@@ -843,7 +879,7 @@
 - A vérifier : loyer 731 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm)
 
-### T2 avec balcon et place de parking, résidence sécurisée (Talence) (nouvelle)
+### T2 avec balcon et place de parking, résidence sécurisée (Talence)
 
 - Loyer total : **731 €** (CC, parking inclus si en supplément)
 - Surface : ?, 2 pièce(s)
