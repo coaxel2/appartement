@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 RACINE = Path(__file__).resolve().parent.parent
 FICHIER = RACINE / "site" / "statut.json"
 PARIS = ZoneInfo("Europe/Paris")
-HORAIRES = ["08:17", "11:17", "15:17", "19:17"]
+HORAIRES = ["05:34"]
 BRANCHE = "claude/wizardly-babbage-v4rr4a"
 MAX_ETAPES = 40
 

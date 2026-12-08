@@ -302,7 +302,7 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
   <section class="panel vue-trier" aria-labelledby="crit-titre">
     <div class="panel-head">
       <h2 id="crit-titre">Vos critères</h2>
-      <span class="hint">Recherche automatique chaque jour à 8 h 17 et 19 h 17</span>
+      <span class="hint">Recherche automatique chaque jour vers 6 h</span>
     </div>
     <div class="crit-grid" id="crit-grid">
       <div class="crit"><span class="lbl">Loyer max</span><span class="val">…</span></div>
@@ -652,7 +652,7 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
   function duree(min) { const h = Math.floor(min / 60), m = min % 60; return h ? h + " h " + String(m).padStart(2, "0") : m + " min"; }
   function renderLive() {
     const st = live.statut || {};
-    const horaires = st.horaires || ["08:17", "11:17", "15:17", "19:17"];
+    const horaires = ["05:34"];
     const debut = st.debut ? new Date(st.debut) : null;
     const age = debut ? (Date.now() - debut.getTime()) / 60000 : 0;
     const enCours = !!st.en_cours && age < 90;
