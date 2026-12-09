@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-08
+# Rapport de recherche du 2026-12-09
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Extérieur (balcon, terrasse, jardin) et parking
 - Max 40 min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)
 
-## Annonces qui cochent tous les critères (26)
+## Annonces qui cochent tous les critères (27)
 
 ### T2 40 m² avec balcon et parking, Eysines
 
@@ -215,7 +215,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-cenon/200813)
 
-### T2 45 m² avec terrasse de 14,8 m² et parking, résidence Le Parc de Richelieu (Bordeaux Belcier) (nouvelle)
+### T2 45 m² avec terrasse de 14,8 m² et parking, résidence Le Parc de Richelieu (Bordeaux Belcier)
 
 ![photo](https://img.locservice.fr/XTr9HYENuvgAURsdU7XyOg7dOrirpi8qR-MdP6-GKdE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjUzNDUtYjFh/Zi03NDdmLTg2MmQt/ZDg4MzMzYzc0MjY2/LTBiYjBiYzEzZGE4/ZTNjNTc1MGI3ZDEy/NTEzMjZjZDZiMWI0/YzZkYzYuanBn.jpg)
 
@@ -352,6 +352,20 @@
 - Parking : garage
 - Disponible : ?, publiée le ?
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000)
+
+### T2 46 m² avec terrasse et parking extérieur, résidence Le Parc de Richelieu (Bordeaux Terres Neuves / Belcier) (nouvelle)
+
+![photo](https://img.locservice.fr/l0EfVc4oLuIml0mgdhp4xgEuoXid7a4pvHT30DP-S7I/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU4ODctYTE4/NC03MTdjLWFjYjUt/MTM1ZjFmODkyNjg3/LWNmMTk4MjY2MTk4/ZGM4YzNmMjg0OTk2/ZDlkZWFkZDRjOGM1/MzZjYzIuanBn.jpg)
+
+- Loyer total : **689 €** (CC, parking inclus si en supplément)
+- Surface : 46 m², 2 pièce(s)
+- Localisation : Bordeaux 33800 (Terres Neuves / Belcier, rue Léon Jouhaux, résidence Le Parc de Richelieu)
+- Trajet Omnes (quai des Chartrons) : 35 min, quelques minutes à pied jusqu'au tram C (Terres Neuves ou Belcier), tram C direct jusqu'à Cours du Médoc, 5 min à pied (estimation)
+- Trajet Link (rue de Turenne) : 39 min, tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation, à la limite)
+- Extérieur : terrasse
+- Parking : parking extérieur
+- Disponible : ?, publiée le ?
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116723493585)
 
 ### T2 45 m² au 2e étage avec balcon et parking, Lormont
 
@@ -823,7 +837,7 @@
 - A vérifier : loyer 715.0 € légèrement au dessus de 700 €, extérieur non précisé, parking non précisé
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-114321573598)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/mcf_TCN__zgnRD8m6H3ERJP5IGehwPdN19-QEW3TGTs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjUzNjEtMzM3/ZC03ODUwLTg0NGYt/ZDk1ODdmNWFlZDQz/LTg1NDExOTc4MjVl/M2RlZmNhY2VkZDY4/OWEyZjkxMmY1ZTVj/OWFjZDEuanBn.jpg)
 ![photo](https://img.locservice.fr/L9PAJhQ8sJYcOlcr2q4UpKFeFr_RiJkAbwjpKe5WGeQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjUzNjEtMzM3/ZC03ODUwLTg0NGYt/ZDk1ODdmNWFlZDQz/LTI1OGQyMTA4NjUz/ZDc4ZTMyZDE1Yjhh/ZGE2YjU0NzU0MDlm/NzY0MzMuanBn.jpg)
@@ -894,7 +908,7 @@
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000)
 
-### Appartement T3 à louer (nouvelle)
+### Appartement T3 à louer
 
 ![photo](https://img.locservice.fr/zkjce71YcJFNfmySfbO-bdx5KaKHFgOWG8Bz1HTmqgw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjUzNDUtYjYw/ZS03YjdiLWJkOTct/NjQwMjQzNzFmNjk2/LTZiNzAxNjVhYjY0/NTRhMTNjMmU3Mzdj/ZDNkYzczZDBhYTI4/NmI4ZDAuanBn.jpg)
 
