@@ -1,47 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-09T05:34:47+01:00",
- "fin": "2026-12-09T05:41:25+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-10T05:34:35+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-09T05:34:47+01:00",
+   "heure": "2026-12-10T05:34:35+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-09T05:35:09+01:00",
-   "texte": "Collecte LocService : T2 et T3 sur Bordeaux et la métropole",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-09T05:37:07+01:00",
-   "texte": "ParuVendu : T2 et T3 dans 12 communes",
-   "detail": "Bordeaux, Mérignac, Pessac, Talence, Bègles, Le Bouscat, Bruges, Eysines, Blanquefort, Cenon, Lormont, Floirac"
-  },
-  {
-   "heure": "2026-12-09T05:37:56+01:00",
-   "texte": "Lecture des fiches : T2 rue Léon Jouhaux (LocService) et T2 Citya (ParuVendu)",
-   "detail": "LocService, ParuVendu"
-  },
-  {
-   "heure": "2026-12-09T05:38:25+01:00",
-   "texte": "Vérification des trajets Omnes et Link : Terres Neuves / Belcier, tram C",
-   "detail": "zones.json, réseau TBM"
-  },
-  {
-   "heure": "2026-12-09T05:38:46+01:00",
-   "texte": "Recherche web 1 à 3 / 3 : T2 T3 balcon parking au Bouscat, à Talence et à Bordeaux Bacalan",
-   "detail": "LocService, ParuVendu, agences"
-  },
-  {
-   "heure": "2026-12-09T05:39:05+01:00",
-   "texte": "Photos, annonces retirées et rapport",
-   "detail": "photos.py, rapport"
-  },
-  {
-   "heure": "2026-12-09T05:41:25+01:00",
-   "texte": "Recherche terminée",
-   "detail": "1 nouvelle annonce qui correspond"
   }
  ],
  "resume": "1 nouvelle annonce qui correspond",
@@ -50,5 +15,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-09T05:41:25+01:00"
+ "maj": "2026-12-10T05:34:35+01:00"
 }
