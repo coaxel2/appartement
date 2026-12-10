@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-10T05:34:35+01:00",
  "fin": null,
- "etape": "ParuVendu : T2 et T3 dans 12 communes",
+ "etape": "Lecture des fiches : T2 Citya près du tram Saint-Nicolas, T2 Blanquefort",
  "etapes": [
   {
    "heure": "2026-12-10T05:34:35+01:00",
@@ -17,6 +17,11 @@
    "heure": "2026-12-10T05:36:29+01:00",
    "texte": "ParuVendu : T2 et T3 dans 12 communes",
    "detail": "Bordeaux, Mérignac, Pessac, Talence, Bègles, Le Bouscat, Bruges, Eysines, Blanquefort, Cenon, Lormont, Floirac"
+  },
+  {
+   "heure": "2026-12-10T05:37:20+01:00",
+   "texte": "Lecture des fiches : T2 Citya près du tram Saint-Nicolas, T2 Blanquefort",
+   "detail": "ParuVendu, LocService"
   }
  ],
  "resume": "1 nouvelle annonce qui correspond",
@@ -25,5 +30,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-10T05:36:29+01:00"
+ "maj": "2026-12-10T05:37:20+01:00"
 }
