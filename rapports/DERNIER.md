@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-09
+# Rapport de recherche du 2026-12-10
 
 ## Critères
 
@@ -154,20 +154,6 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1297926470A1KILHAP000)
 
-### Appartement T2 à louer
-
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/8e/bf/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLXNfam91cl8xLTEwMDY4MzAwNzA2NDg0OTcwNzk5LmpwZz8yMDI2MTEyNTEyNDAxMg_rct?func=crop&w=1000&gravity=auto)
-
-- Loyer total : **636 €** (CC, parking inclus si en supplément)
-- Surface : 41 m², 2 pièce(s)
-- Localisation : Bruges 33520
-- Trajet Omnes (quai des Chartrons) : 22 min, tram C direct (Cours du Médoc)
-- Trajet Link (rue de Turenne) : 30 min, tram C puis bus
-- Extérieur : Deux terrasses (de 14 et 9 m²) viennent compléter ce logement, un gain d'es
-- Parking : Pour vos véhicules, l'appartement est à louer avec une place de parking en intérieur
-- Disponible : ?, publiée le ?
-- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-115205253671)
-
 ### Annonce
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/8e/bf/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLXNfam91cl8xLTEwMDY4MzAwNzA2NDg0OTcwNzk5LmpwZz8yMDI2MTEyNTEyNDAxMg_rct?func=crop&w=1000&gravity=auto)
@@ -273,6 +259,21 @@
 - Disponible : ?, publiée le 2026-11-15
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297470374A1KILHAP000)
 
+### T2 35,2 m² avec balcon de 6,9 m² et parking extérieur, près du tram Saint-Nicolas (Bordeaux, Citya) (nouvelle)
+
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/42/e1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTMtLTE0ODQ1ODI5NDQ0NzQ5MDU1MDI1LmpwZz8yMDI2MTIwOTIwMTcxMg_rct?func=crop&w=1024&gravity=auto)
+![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/af/a1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTEtLTc2NTYxMjE5MzQ1MDE2MTg1NzMuanBnPzIwMjYxMjA5MjAxNzEy_rct?func=crop&w=1024&gravity=auto)
+
+- Loyer total : **666 €** (CC, parking inclus si en supplément)
+- Surface : 35.21 m², 2 pièce(s)
+- Localisation : Bordeaux 33800 (Saint-Nicolas / Victoire (près du tram B Saint-Nicolas))
+- Trajet Omnes (quai des Chartrons) : 27 min, tram B direct de Saint-Nicolas à Chartrons, quelques minutes à pied de chaque côté (estimation)
+- Trajet Link (rue de Turenne) : 32 min, tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)
+- Extérieur : balcon de 6,93 m²
+- Parking : place de parking extérieur
+- Disponible : ?, publiée le ?
+- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1298444359A1KILHAP000)
+
 ### T2 50,84 m² au dernier étage avec balcon et parking privatif, Bègles rue Pauly
 
 ![photo](https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/d5/83/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8wLzgvMi80NjU1ODA4MmEuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wNDowMTowNiYyMDI2MTExMzA3MjExOA_rct?func=crop&w=1000&gravity=auto)
@@ -353,7 +354,7 @@
 - Disponible : ?, publiée le ?
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000)
 
-### T2 46 m² avec terrasse et parking extérieur, résidence Le Parc de Richelieu (Bordeaux Terres Neuves / Belcier) (nouvelle)
+### T2 46 m² avec terrasse et parking extérieur, résidence Le Parc de Richelieu (Bordeaux Terres Neuves / Belcier)
 
 ![photo](https://img.locservice.fr/l0EfVc4oLuIml0mgdhp4xgEuoXid7a4pvHT30DP-S7I/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU4ODctYTE4/NC03MTdjLWFjYjUt/MTM1ZjFmODkyNjg3/LWNmMTk4MjY2MTk4/ZGM4YzNmMjg0OTk2/ZDlkZWFkZDRjOGM1/MzZjYzIuanBn.jpg)
 
@@ -576,19 +577,6 @@
 - A vérifier : loyer 702.59 € légèrement au dessus de 700 €, trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297127048A1KILHAP000)
 
-### Appartement T2 à louer
-
-- Loyer total : **706 €** (CC, parking inclus si en supplément)
-- Surface : 37 m², 2 pièce(s)
-- Localisation : Bordeaux 33000
-- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
-- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
-- Extérieur : Pour profiter des beaux jours, cet appartement possède un balcon
-- Parking : Pour vos véhicules, ce bien est loué avec une place de parking
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 706.0 € légèrement au dessus de 700 €
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115205253701)
-
 ### T2 50 m² proche CHU, balcon et parking
 
 ![photo](https://img.locservice.fr/vHmpPt_UTNFwUNoBPfv8HalBWrcWPNCq2mRdgDTCjl4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItYWU3YS03/ZWYwLWI1OWYtMTRh/ZDU3ODA4ZmMw.jpg)
@@ -654,6 +642,24 @@
 - Disponible : ?, publiée le 2026-11-06
 - A vérifier : loyer 733 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297103108A1KILHAP000)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/iFfq4Zv-3Al4KJ0MzV94nEgFHt1S67X-qYnqiRAchIw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTBmLTlkYjkt/N2MzNy05NTQwLWM0/MDFkMjBhYTI1NQ.jpg)
+![photo](https://img.locservice.fr/4rp9MSeDG92uGUhCuj3wRZ5sF8xVAcO47nIPwJdpH0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTEwLTBlMzMt/N2NmZS1hZjZlLTk0/NzgyMTlmMTI4OQ.jpg)
+![photo](https://img.locservice.fr/db1JtPaRdwGFoVWKwk2ol3mk9HVLTN25sH43KzGCA2g/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTEwLTNmOTct/NzI5MS1iYjBlLWQ4/ZWNmZjlmN2M5NQ.jpg)
+![photo](https://img.locservice.fr/ZNlo1t9QmWv2x85utwGz0Qsv9qGxVh9J8xNAs0N7VYU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTEwLTRiNWUt/NzcwMC05NGFjLTlk/YjIwYzNkN2I0Zg.jpg)
+
+- Loyer total : **740 €** (CC, parking inclus si en supplément)
+- Surface : 48 m², 2 pièce(s)
+- Localisation : Blanquefort 33290
+- Trajet Omnes (quai des Chartrons) : 30 min, tram C direct (Cours du Médoc)
+- Trajet Link (rue de Turenne) : 40 min, tram C puis bus
+- Extérieur : gée indépendante, 1 chambre avec placard, salle de bains, wc séparé, balcon d'environ 7 m², un cellier en rdc
+- Parking : uefort Location appartement 48 m² 740 € Location appartement T2 avec garage à Blanquefort entre particuliers 740 € / mois charges comprises
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 740.0 € légèrement au dessus de 700 €, trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-blanquefort/2655079)
 
 ### T2 45 m² Chartrons avec balcon et parking
 
@@ -1065,7 +1071,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, extérieur non précisé, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (33)
+## Annonces écartées (32)
 
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-sadirac/p-cf-116634333705) : commune hors zone de trajet
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min, Link 55 min
@@ -1085,7 +1091,6 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-castelnau-de-medoc/2624073) : commune hors zone de trajet
 - [Appartement T3 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-vayres/p-cf-114762303686) : commune hors zone de trajet
 - [T2 56 m² rez-de-jardin, terrasse, jardin et parking](https://www.bienici.com/annonce/apimo-87444603) : trajet vérifié Omnes 47 min, Link 52 min
-- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-115205253656) : trajet estimé Link 45 min
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297863770A1KILHAP000) : loyer 751 € > 750 €
 - [Appartement T2 Bordeaux Caudéran](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-cauderan/8f385ab5-ec8d-494c-83e2-c5ff08349a3a) : loyer 751.6 € > 750 €
 - [T3 49 m² Blanquefort, parking](https://fr.foncia.com/location/blanquefort-33290/appartement/331725717.htm) : loyer 758 € > 750 €
