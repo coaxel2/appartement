@@ -497,15 +497,15 @@
    "Pessac"
   ],
   "stats": {
-   "total": 128,
+   "total": 130,
    "par_statut": {
     "correspond": 39,
     "rejetee": 36,
     "a_verifier": 28,
-    "incomplete": 25
+    "incomplete": 27
    }
   },
-  "mise_a_jour": "2026-12-10T04:40"
+  "mise_a_jour": "2026-12-11T04:39"
  },
  "annonces": [
   {
@@ -626,7 +626,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-03T18:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Square Habitat",
    "signalee": null,
@@ -710,7 +710,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-12-03T07:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya Immobilier Atlantis (via ParuVendu)",
    "signalee": null,
@@ -752,7 +752,7 @@
     "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-12-10T04:36",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -842,7 +842,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-04T14:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Efficity",
    "signalee": null,
@@ -883,7 +883,7 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
@@ -924,7 +924,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -1019,7 +1019,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-10T04:40",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Citya Lanaverre (aussi sur ParuVendu 1297881861)",
    "signalee": null,
@@ -1101,7 +1101,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia Bordeaux, dossier sur foncia.com",
    "signalee": null,
@@ -1236,7 +1236,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-07T10:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya (agence)",
    "signalee": null,
@@ -1329,7 +1329,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1507,7 +1507,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1552,7 +1552,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -1603,6 +1603,50 @@
     "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/b0/48/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS03NzY5LTEwXzEuanBnPzIwMjYxMTE2MTQxNzM1_rct?func=crop&w=1000&gravity=auto"
    ],
    "description": "Publié par Directe Location, un service payant de mise en relation (frais de dossier 220 €) et non par le propriétaire ou une agence de gestion : prudence avant de payer quoi que ce soit. T2 rénové de 45 m², 680 € plus 70 € de charges, terrasse, cour privée, parking, séjour, kitchenette équipée, chambre, salle d'eau."
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571",
+   "autres_urls": null,
+   "loyer_total": 728.0,
+   "loyer_cc": 728.0,
+   "charges": null,
+   "surface_m2": 39.0,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": null,
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 28,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 28,
+   "trajet_link_itineraire": "tram B puis tram D",
+   "trajet_link_verifie": false,
+   "parking": "Pour vos véhicules, ce bien est mis en location avec une place de parking, véritable atout pour le quartier",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 728.0 € légèrement au dessus de 700 €",
+    "extérieur non précisé"
+   ],
+   "trouvee_le": "2026-12-11T04:36",
+   "vue_le": "2026-12-11T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "27eff22a2382",
+   "photos_urls": [
+    "https://img.locservice.fr/NZRrNB0UjA-hPYvoZxw2Vje_Eo291sTiNYodTk9we9Q/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjYyZDQtNDVl/MC03NThlLWI4MTQt/MTllOTVlZjVlMGNh/LTUyZWRkMmE1Nzc0/YWJiN2NjYmRmNDhk/ZDQyNWY4M2ZiZjFl/YjkxYTIuanBn.jpg"
+   ],
+   "description": "Location appartement à Bordeaux - 728 € - 39 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 39 m² 728 € Appartement T2 à louer à Bordeaux 728 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px)"
   },
   {
    "titre": null,
@@ -1779,7 +1823,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-05T18:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Orpi",
    "signalee": null,
@@ -1866,7 +1910,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-03T07:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya Lanaverre (via ParuVendu)",
    "signalee": null,
@@ -1907,7 +1951,7 @@
     "loyer 729.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-03T07:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "via LocService (gestion déléguée possible à Foncia)",
    "signalee": null,
@@ -2089,7 +2133,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2399,7 +2443,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "ERA immobilier via LocService",
    "signalee": null,
@@ -2438,7 +2482,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-10T04:37",
-   "vue_le": "2026-12-10T04:37",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya 4 Chemins (agence)",
    "signalee": null,
@@ -2494,6 +2538,55 @@
     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/df/47/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRiLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto"
    ],
    "description": "Appartement T2 dans une résidence récente : entrée, cuisine ouverte sur salon, chambre avec placard, salle d'eau, balcon et place de parking. Libre au 01/12/2026. Loyer charges comprises. Agence AJP Immobilier Saint-André-de-Cubzac."
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-116828433710",
+   "autres_urls": null,
+   "loyer_total": 675.0,
+   "loyer_cc": 675.0,
+   "charges": null,
+   "surface_m2": 40.0,
+   "pieces": 2,
+   "ville": "Floirac",
+   "code_postal": "33270",
+   "quartier": null,
+   "zone": "Cenon / Lormont / Floirac (proche tram A)",
+   "trajet_estime_min": 38,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 35,
+   "trajet_omnes_itineraire": "tram A puis tram B",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": 38,
+   "trajet_link_itineraire": "tram A puis tram D",
+   "trajet_link_verifie": false,
+   "parking": null,
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "extérieur non précisé",
+    "parking non précisé",
+    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   ],
+   "trouvee_le": "2026-12-11T04:36",
+   "vue_le": "2026-12-11T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "4ebd70525677",
+   "photos_urls": [
+    "https://img.locservice.fr/gTU3EpxVoD3CRgr2CEq1Ft9AZ2xXyXplz_H4wzKtTy0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTdjNTcxOTAwYWQ0/NWNjMDNjY2QyNDdi/MGUxYThmMTBkYzJl/MWI0MzQuanBn.jpg",
+    "https://img.locservice.fr/PFk_66KemDRTIPoJcmLdVqpAOuZyHOZRQhcIxOC3Eh4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LThkMzQwNDFmYWJl/ZmFkNzMwOGMxMDcz/NDIyYTg4ZTA4YmE5/OTAwN2UuanBn.jpg",
+    "https://img.locservice.fr/3wiiev3atBdLZm1o-OSLJuKyocumvLiWz9Y8ylPKnkc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTE2MzY5YTY2MTQz/ZGMwM2ZjYzg0NDc4/NzY3NmViNDRkZjM2/ZDM0NDkuanBn.jpg",
+    "https://img.locservice.fr/YJ_JNgFo4zteuFw3iBKpTtIV_mqbb2wbj-xwLXCNo6g/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTI2YTViYzIzY2Uw/ZmQ0ZDkyMjJmOGIz/Y2VmNWEzZjU4YjI1/MmE0OTkuanBn.jpg",
+    "https://img.locservice.fr/UzGlkO2bOPR_PJ7__F0Ddu3GZUBcr7QlT_7Pfpr-oE8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTVkMjM3YmI5OGI4/Mzc5YjFiM2JlOTll/OTc4MWMwNmU3MjJj/Mjg4Y2MuanBn.jpg"
+   ],
+   "description": "Location appartement à Floirac - 675 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Floirac Location Floirac Location appartement Floirac Location appartement 2 pièces Floirac Location appartement 40 m² 675 € Appartement T2 à louer à Floirac 675 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
    "titre": null,
@@ -2619,7 +2712,7 @@
     "loyer 710.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-04T18:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "particulier via LocService",
    "signalee": null,
@@ -2632,7 +2725,7 @@
     "https://img.locservice.fr/TzHSHXHxvC7TmcFa7ahAnDbQ5z3meSeG23M1vU6s1Ec/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtMzI4NC03/MDI4LWIxNzAtY2E1/MTQ3YWZlZTJk.jpg",
     "https://img.locservice.fr/xev6BIUngd1383_0_Ptii272QKTexsQTYMBTprmRtto/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtNjg1MC03/YzkwLWIwMmEtMDNh/OTcyYTRmYWRm.jpg"
    ],
-   "description": "Location appartement à Bordeaux - 710 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 710 € Appar"
+   "description": "Location appartement à Bordeaux - 710 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 710 € Locat"
   },
   {
    "titre": "Appartement T2 à louer",
@@ -2757,7 +2850,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-06T14:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Guy Hoquet Talence",
    "signalee": null,
@@ -2796,7 +2889,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T10:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "particulier via LocService (dépôt de garantie 575 €, sans honoraires)",
    "signalee": null,
@@ -3018,7 +3111,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
@@ -3201,7 +3294,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3333,7 +3426,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-03T07:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Valority Administration de biens (via ParuVendu)",
    "signalee": null,
@@ -3597,7 +3690,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-09T04:37",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3640,7 +3733,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T18:23",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -3727,7 +3820,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-06T10:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya (agence), honoraires 610,08 €",
    "signalee": null,
@@ -4075,7 +4168,7 @@
     "extérieur non précisé"
    ],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4207,7 +4300,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-07T10:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Avantim Aquitaine (agence)",
    "signalee": null,
@@ -4382,7 +4475,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-03T14:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Square Habitat Villenave-d'Ornon",
    "signalee": null,
@@ -4603,7 +4696,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -4685,7 +4778,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-30T18:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Foncia via LocService, location 100 % en ligne",
    "signalee": null,
@@ -4776,7 +4869,7 @@
     "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -4876,7 +4969,7 @@
     "loyer 748 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-04T10:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "WIMMO (via Bien'ici)",
    "signalee": null,
@@ -4919,7 +5012,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-12-04T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4960,7 +5053,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T10:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Foncia via LocService",
    "signalee": null,
@@ -5009,7 +5102,7 @@
     "extérieur non précisé"
    ],
    "trouvee_le": "2026-12-04T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5236,7 +5329,7 @@
     "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5498,7 +5591,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-16T07:24",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
@@ -5541,7 +5634,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-17T14:22",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5591,7 +5684,7 @@
     "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-28T07:21",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5769,7 +5862,7 @@
     "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-15T17:42",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
@@ -5858,7 +5951,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-01T07:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": "Citya via LocService",
    "signalee": null,
@@ -6161,7 +6254,7 @@
     "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
    ],
    "trouvee_le": "2026-11-20T18:20",
-   "vue_le": "2026-12-10T04:36",
+   "vue_le": "2026-12-11T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,

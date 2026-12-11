@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-10
+# Rapport de recherche du 2026-12-11
 
 ## Critères
 
@@ -259,7 +259,7 @@
 - Disponible : ?, publiée le 2026-11-15
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297470374A1KILHAP000)
 
-### T2 35,2 m² avec balcon de 6,9 m² et parking extérieur, près du tram Saint-Nicolas (Bordeaux, Citya) (nouvelle)
+### T2 35,2 m² avec balcon de 6,9 m² et parking extérieur, près du tram Saint-Nicolas (Bordeaux, Citya)
 
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/42/e1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTMtLTE0ODQ1ODI5NDQ0NzQ5MDU1MDI1LmpwZz8yMDI2MTIwOTIwMTcxMg_rct?func=crop&w=1024&gravity=auto)
 ![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/af/a1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTEtLTc2NTYxMjE5MzQ1MDE2MTg1NzMuanBnPzIwMjYxMjA5MjAxNzEy_rct?func=crop&w=1024&gravity=auto)
@@ -643,7 +643,7 @@
 - A vérifier : loyer 733 € légèrement au dessus de 700 €
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297103108A1KILHAP000)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/iFfq4Zv-3Al4KJ0MzV94nEgFHt1S67X-qYnqiRAchIw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTBmLTlkYjkt/N2MzNy05NTQwLWM0/MDFkMjBhYTI1NQ.jpg)
 ![photo](https://img.locservice.fr/4rp9MSeDG92uGUhCuj3wRZ5sF8xVAcO47nIPwJdpH0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjU1MDc5LzAx/YTI1NTEwLTBlMzMt/N2NmZS1hZjZlLTk0/NzgyMTlmMTI4OQ.jpg)
@@ -719,7 +719,7 @@
 - A vérifier : loyer 750 € légèrement au dessus de 700 €, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1297502029A1KILHAP000)
 
-## Annonces incomplètes (plusieurs informations manquantes) (21)
+## Annonces incomplètes (plusieurs informations manquantes) (23)
 
 ### Appartement T2 à louer
 
@@ -753,6 +753,24 @@
 - Disponible : ?, publiée le ?
 - A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-116160993644)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/gTU3EpxVoD3CRgr2CEq1Ft9AZ2xXyXplz_H4wzKtTy0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTdjNTcxOTAwYWQ0/NWNjMDNjY2QyNDdi/MGUxYThmMTBkYzJl/MWI0MzQuanBn.jpg)
+![photo](https://img.locservice.fr/PFk_66KemDRTIPoJcmLdVqpAOuZyHOZRQhcIxOC3Eh4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LThkMzQwNDFmYWJl/ZmFkNzMwOGMxMDcz/NDIyYTg4ZTA4YmE5/OTAwN2UuanBn.jpg)
+![photo](https://img.locservice.fr/3wiiev3atBdLZm1o-OSLJuKyocumvLiWz9Y8ylPKnkc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTE2MzY5YTY2MTQz/ZGMwM2ZjYzg0NDc4/NzY3NmViNDRkZjM2/ZDM0NDkuanBn.jpg)
+![photo](https://img.locservice.fr/YJ_JNgFo4zteuFw3iBKpTtIV_mqbb2wbj-xwLXCNo6g/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTI2YTViYzIzY2Uw/ZmQ0ZDkyMjJmOGIz/Y2VmNWEzZjU4YjI1/MmE0OTkuanBn.jpg)
+
+- Loyer total : **675 €** (CC, parking inclus si en supplément)
+- Surface : 40 m², 2 pièce(s)
+- Localisation : Floirac 33270
+- Trajet Omnes (quai des Chartrons) : 35 min, tram A puis tram B
+- Trajet Link (rue de Turenne) : 38 min, tram A puis tram D
+- Extérieur : ?
+- Parking : ?
+- Disponible : ?, publiée le ?
+- A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-116828433710)
 
 ### Appartement T2 à louer
 
@@ -913,6 +931,21 @@
 - Disponible : ?, publiée le ?
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000)
+
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/NZRrNB0UjA-hPYvoZxw2Vje_Eo291sTiNYodTk9we9Q/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjYyZDQtNDVl/MC03NThlLWI4MTQt/MTllOTVlZjVlMGNh/LTUyZWRkMmE1Nzc0/YWJiN2NjYmRmNDhk/ZDQyNWY4M2ZiZjFl/YjkxYTIuanBn.jpg)
+
+- Loyer total : **728 €** (CC, parking inclus si en supplément)
+- Surface : 39 m², 2 pièce(s)
+- Localisation : Bordeaux 33000
+- Trajet Omnes (quai des Chartrons) : 25 min, tram B direct
+- Trajet Link (rue de Turenne) : 28 min, tram B puis tram D
+- Extérieur : ?
+- Parking : Pour vos véhicules, ce bien est mis en location avec une place de parking, véritable atout pour le quartier
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 728.0 € légèrement au dessus de 700 €, extérieur non précisé
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571)
 
 ### Appartement T3 à louer
 
