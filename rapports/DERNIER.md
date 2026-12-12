@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-11
+# Rapport de recherche du 2026-12-12
 
 ## Critères
 
@@ -435,7 +435,7 @@
 - A vérifier : trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157)
 
-## Annonces à vérifier (un seul point incertain) (18)
+## Annonces à vérifier (un seul point incertain) (19)
 
 ### T2 37 m² avec parking, Nansouty
 
@@ -594,6 +594,19 @@
 - Disponible : immédiatement, publiée le ?
 - A vérifier : loyer 710.0 € légèrement au dessus de 700 €
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490)
+
+### T2 37 m² en rez-de-chaussée avec terrasse, jardin privatif et parking (Bordeaux, Bassins à flot / Chartrons) (nouvelle)
+
+- Loyer total : **715 €** (CC, parking inclus si en supplément)
+- Surface : 37 m², 2 pièce(s)
+- Localisation : Bordeaux 33300 (Bassins à flot / Chartrons)
+- Trajet Omnes (quai des Chartrons) : 15 min, tram B quelques arrêts jusqu'à Chartrons ou à pied le long des quais (estimation)
+- Trajet Link (rue de Turenne) : 25 min, tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)
+- Extérieur : terrasse donnant sur un jardin privatif
+- Parking : place de parking privée
+- Disponible : ?, publiée le ?
+- A vérifier : loyer 715.0 € légèrement au dessus de 700 €
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116985213714)
 
 ### Appartement T2 meublé à louer
 
@@ -754,7 +767,7 @@
 - A vérifier : extérieur non précisé, parking non précisé, trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-116160993644)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/gTU3EpxVoD3CRgr2CEq1Ft9AZ2xXyXplz_H4wzKtTy0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTdjNTcxOTAwYWQ0/NWNjMDNjY2QyNDdi/MGUxYThmMTBkYzJl/MWI0MzQuanBn.jpg)
 ![photo](https://img.locservice.fr/PFk_66KemDRTIPoJcmLdVqpAOuZyHOZRQhcIxOC3Eh4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LThkMzQwNDFmYWJl/ZmFkNzMwOGMxMDcz/NDIyYTg4ZTA4YmE5/OTAwN2UuanBn.jpg)
@@ -932,7 +945,7 @@
 - A vérifier : loyer 723 € légèrement au dessus de 700 €, parking non précisé, trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer
 - Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/NZRrNB0UjA-hPYvoZxw2Vje_Eo291sTiNYodTk9we9Q/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjYyZDQtNDVl/MC03NThlLWI4MTQt/MTllOTVlZjVlMGNh/LTUyZWRkMmE1Nzc0/YWJiN2NjYmRmNDhk/ZDQyNWY4M2ZiZjFl/YjkxYTIuanBn.jpg)
 
