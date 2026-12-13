@@ -489,6 +489,9 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
       return `<button class="tab" type="button" data-k="${k}" aria-pressed="${state.onglet === k}">${lib}<span class="n">${n}</span></button>`;
     }).join("");
     const villes = [...new Set(toutes.map(a => a.ville).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
+    if (state.fVille && !villes.includes(state.fVille)) { state.fVille = ""; lsSet("ab.fVille", ""); }
+    if (!["loyer", "surface", "trajet", "recent"].includes(state.tri)) { state.tri = "loyer"; lsSet("ab.tri", "loyer"); }
+    if (!STATUTS.some(([k]) => k === state.onglet)) { state.onglet = "correspond"; lsSet("ab.onglet", "correspond"); }
     const sel = $("f-ville");
     sel.innerHTML = `<option value="">Toutes</option>` + villes.map(v => `<option ${v === state.fVille ? "selected" : ""}>${esc(v)}</option>`).join("");
     $("f-tri").value = state.tri;
