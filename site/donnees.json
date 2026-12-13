@@ -7,10 +7,10 @@
    "tolerance_loyer_cc": 750,
    "pieces_min": 2,
    "pieces_max": 3,
-   "surface_min_m2": 35,
-   "exterieur_obligatoire": true,
+   "surface_min_m2": 20,
+   "exterieur_obligatoire": false,
    "parking_obligatoire": true,
-   "trajet_max_minutes": 40,
+   "trajet_max_minutes": 30,
    "lieux_de_travail": [
     {
      "nom": "Omnes",
@@ -20,18 +20,9 @@
       "Tram B Chartrons",
       "Tram C Cours du Médoc"
      ]
-    },
-    {
-     "nom": "Link",
-     "cle": "link",
-     "adresse": "127 rue de Turenne, 33000 Bordeaux",
-     "arrets_proches": [
-      "Tram D Croix de Seguey",
-      "Tram D Fondaudège Muséum"
-     ]
     }
    ],
-   "notes": "Exterieur = balcon, terrasse, loggia ou jardin. Parking = place, box ou garage (inclus ou en option au loyer, dans ce cas l'ajouter au total). Le trajet maximal s'applique aux DEUX trajets : Omnes (quai des Chartrons) et Link (rue de Turenne)."
+   "notes": "Logement pour une personne : T2 ou T3 (chambre séparée), 20 m² minimum. Parking obligatoire (place, box ou garage, inclus ou en option au loyer, dans ce cas l'ajouter au total). Extérieur (balcon, terrasse, loggia ou jardin) apprécié mais pas obligatoire. 30 minutes maximum en transports jusqu'au 136 quai des Chartrons."
   },
   "zones": [
    {
@@ -40,7 +31,7 @@
      "33300",
      "33000"
     ],
-    "minutes": 15,
+    "minutes": 10,
     "statut": "ok",
     "omnes": {
      "minutes": 10,
@@ -88,7 +79,7 @@
     "codes_postaux": [
      "33000"
     ],
-    "minutes": 18,
+    "minutes": 15,
     "statut": "ok",
     "omnes": {
      "minutes": 15,
@@ -104,7 +95,7 @@
     "codes_postaux": [
      "33300"
     ],
-    "minutes": 28,
+    "minutes": 12,
     "statut": "ok",
     "omnes": {
      "minutes": 12,
@@ -121,7 +112,7 @@
      "33200"
     ],
     "minutes": 30,
-    "statut": "ok",
+    "statut": "limite",
     "omnes": {
      "minutes": 30,
      "itineraire": "bus Lianes puis tram"
@@ -137,7 +128,7 @@
      "33800",
      "33000"
     ],
-    "minutes": 28,
+    "minutes": 25,
     "statut": "ok",
     "omnes": {
      "minutes": 25,
@@ -153,7 +144,7 @@
     "codes_postaux": [
      "33100"
     ],
-    "minutes": 28,
+    "minutes": 25,
     "statut": "ok",
     "omnes": {
      "minutes": 25,
@@ -169,7 +160,7 @@
     "codes_postaux": [
      "33800"
     ],
-    "minutes": 33,
+    "minutes": 30,
     "statut": "limite",
     "omnes": {
      "minutes": 30,
@@ -201,7 +192,7 @@
     "codes_postaux": [
      "33520"
     ],
-    "minutes": 30,
+    "minutes": 22,
     "statut": "ok",
     "omnes": {
      "minutes": 22,
@@ -218,7 +209,7 @@
      "33320"
     ],
     "minutes": 35,
-    "statut": "limite",
+    "statut": "trop_loin",
     "omnes": {
      "minutes": 35,
      "itineraire": "tram D puis tram C"
@@ -233,8 +224,8 @@
     "codes_postaux": [
      "33400"
     ],
-    "minutes": 38,
-    "statut": "limite",
+    "minutes": 32,
+    "statut": "trop_loin",
     "omnes": {
      "minutes": 32,
      "itineraire": "tram B direct"
@@ -250,7 +241,7 @@
      "33700"
     ],
     "minutes": 38,
-    "statut": "limite",
+    "statut": "trop_loin",
     "omnes": {
      "minutes": 38,
      "itineraire": "tram A puis tram B"
@@ -265,8 +256,8 @@
     "codes_postaux": [
      "33130"
     ],
-    "minutes": 40,
-    "statut": "limite",
+    "minutes": 35,
+    "statut": "trop_loin",
     "omnes": {
      "minutes": 35,
      "itineraire": "tram C direct (Cours du Médoc)"
@@ -283,8 +274,8 @@
      "33310",
      "33270"
     ],
-    "minutes": 38,
-    "statut": "limite",
+    "minutes": 35,
+    "statut": "trop_loin",
     "omnes": {
      "minutes": 35,
      "itineraire": "tram A puis tram B"
@@ -299,7 +290,7 @@
     "codes_postaux": [
      "33290"
     ],
-    "minutes": 40,
+    "minutes": 30,
     "statut": "limite",
     "omnes": {
      "minutes": 30,
@@ -315,7 +306,7 @@
     "codes_postaux": [
      "33600"
     ],
-    "minutes": 45,
+    "minutes": 40,
     "statut": "trop_loin",
     "omnes": {
      "minutes": 40,
@@ -349,7 +340,7 @@
      "33140",
      "33170"
     ],
-    "minutes": 55,
+    "minutes": 50,
     "statut": "trop_loin",
     "omnes": {
      "minutes": 50,
@@ -368,7 +359,7 @@
      "33370",
      "33560"
     ],
-    "minutes": 55,
+    "minutes": 50,
     "statut": "trop_loin",
     "omnes": {
      "minutes": 50,
@@ -486,26 +477,18 @@
    "Bordeaux",
    "Le Bouscat",
    "Bruges",
-   "Talence",
-   "Mérignac",
-   "Bègles",
-   "Eysines",
-   "Cenon",
-   "Lormont",
-   "Floirac",
-   "Blanquefort",
-   "Pessac"
+   "Blanquefort"
   ],
   "stats": {
    "total": 131,
    "par_statut": {
-    "correspond": 39,
-    "rejetee": 36,
-    "a_verifier": 29,
-    "incomplete": 27
+    "rejetee": 92,
+    "correspond": 11,
+    "a_verifier": 14,
+    "incomplete": 14
    }
   },
-  "mise_a_jour": "2026-12-12T04:40"
+  "mise_a_jour": "2026-12-13T01:59"
  },
  "annonces": [
   {
@@ -522,7 +505,7 @@
    "code_postal": "33400",
    "quartier": null,
    "zone": "Talence (proche tram B)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 32,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 32,
@@ -535,21 +518,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 32 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-13T14:52",
    "expiree": null,
    "contact": "Propriétaire via 123loger",
    "signalee": null,
    "id": "0005295da097",
-   "photos_urls": [
-    "https://www.123loger.com/location/uploads/properties/images/6985a286eca3/aed832d53d090eb2dc93bb082d97c939@1200x1050.webp",
-    "https://www.123loger.com/location/uploads/properties/images/6985a286eca3/1f5963f06018ea9d79af10fafa489c47@1200x1050.webp"
-   ],
+   "photos_urls": [],
    "description": "Appartement non meublé 2 pièces 38 m², balcon, parking voiture, DPE B, dépôt de garantie 695 €."
   },
   {
@@ -566,7 +546,7 @@
    "code_postal": "33800",
    "quartier": "Carle Vernet / Belcier",
    "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 28,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 28,
@@ -607,7 +587,7 @@
    "code_postal": "33300",
    "quartier": "Bassins à Flot",
    "zone": "Bordeaux Bassins à flot / Bacalan",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 15,
    "trajet_verifie_min": null,
    "exterieur": "balcon (accès par la chambre)",
    "trajet_omnes_min": 15,
@@ -689,7 +669,7 @@
    "code_postal": "33130",
    "quartier": "Terres Neuves",
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -704,11 +684,10 @@
    "publie_le": "2026-12-02",
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 759 € > 750 €"
+    "loyer 759 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-12-03T07:22",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
@@ -732,7 +711,7 @@
    "code_postal": "33290",
    "quartier": null,
    "zone": "Blanquefort (tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": "gée indépendante, 1 chambre avec placard, salle de bains, wc séparé, balcon d'environ 7 m², un cellier en rdc",
    "trajet_omnes_min": 30,
@@ -749,7 +728,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 740.0 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-12-10T04:36",
    "vue_le": "2026-12-12T04:37",
@@ -794,11 +773,12 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "surface inconnue",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "surface inconnue"
    ],
    "trouvee_le": "2026-11-17T07:23",
    "vue_le": "2026-11-17T07:23",
@@ -823,7 +803,7 @@
    "code_postal": "33310",
    "quartier": "La Gardette (limite Carbon-Blanc)",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 50,
+   "trajet_estime_min": 45,
    "trajet_verifie_min": null,
    "exterieur": "jardin et terrasse",
    "trajet_omnes_min": 45,
@@ -838,7 +818,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 45 min, Link 50 min"
+    "trajet vérifié Omnes 45 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-04T14:21",
@@ -920,8 +900,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-10-27",
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 35 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-12-12T04:37",
@@ -929,14 +911,7 @@
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "0c654dd493f2",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/6ae0a1c7ca5077f0f1ec41d9/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae0a1dc1d43deb25fe0f4e2/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae0a1e86f31f4484ef27a14/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae0a1f3270f9ee3671cdc39/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae0a1fb52e84717c7ff6c9f/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae3079211be9181e8d67277/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "2e et dernier étage d'une résidence récente et sécurisée, près de Caudéran : séjour sur balcon de 9 m², cuisine équipée, chambre, salle d'eau avec WC, cellier, parking en sous-sol."
   },
   {
@@ -953,7 +928,7 @@
    "code_postal": "33800",
    "quartier": "Nansouty",
    "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
-   "trajet_estime_min": 33,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 30,
@@ -966,11 +941,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
+   "statut": "correspond",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-29T07:22",
    "vue_le": "2026-11-29T07:22",
@@ -1002,7 +976,7 @@
    "code_postal": "33520",
    "quartier": null,
    "zone": "Bruges",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 22,
    "trajet_verifie_min": null,
    "exterieur": "Deux terrasses (de 14 et 9 m²) viennent compléter ce logement, un gain d'es",
    "trajet_omnes_min": 22,
@@ -1060,7 +1034,9 @@
    "raisons_rejet": [
     "loyer 790 € > 750 €"
    ],
-   "points_a_verifier": [],
+   "points_a_verifier": [
+    "trajet estimé (Omnes ~30 min), à confirmer"
+   ],
    "trouvee_le": "2026-11-20T07:22",
    "vue_le": "2026-11-20T07:22",
    "expiree": null,
@@ -1130,7 +1106,7 @@
    "code_postal": "33150",
    "quartier": "Gare de Cenon / Pont Rouge",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -1143,20 +1119,18 @@
    "meuble": false,
    "disponible": "2026-11-30",
    "publie_le": "2026-10-29",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-11-30T18:24",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "0f57c9ee1fba",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e804c339c4d44b41ef6/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Près de la gare TER et du tram A, 3e étage avec ascenseur d'une résidence de 2022, chambre séparée de 13 m², balcon et place de stationnement. Disponible fin novembre (Loi Pinel)."
   },
   {
@@ -1188,11 +1162,10 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 960 € > 750 €"
+    "loyer 960 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-20T10:21",
    "vue_le": "2026-11-20T10:21",
    "expiree": null,
@@ -1216,7 +1189,7 @@
    "code_postal": "33270",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "loggia",
    "trajet_omnes_min": 35,
@@ -1229,11 +1202,12 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-12-07T10:21",
    "vue_le": "2026-12-12T04:37",
@@ -1241,12 +1215,7 @@
    "contact": "Citya (agence)",
    "signalee": null,
    "id": "127e525e6cab",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/f8/3e/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3MzAtMzkwMTIyMTE2OTc5NDIxMDU1Ni5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/1c/08/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3MzYtNjY2ODg5NTg0MzA1MTA4MDg0Ny5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/2f/f0/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18yMDIxMTAyOF8xMTI3NTYtMjc3Njk1OTc0NDM2NDA2NDUxNS5qcGc_MjAyNjEyMDQxMjQyMjY_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/_static_/2026120708/communfo/img/pictos/clock_24x24.svg?func=crop&w=1024&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Infos tirées de la carte de la liste ParuVendu ; parking non mentionné."
   },
   {
@@ -1263,7 +1232,7 @@
    "code_postal": "33130",
    "quartier": null,
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "L'appartement d'une surface habitable de 45 m2 avec balcon de 10 m2 exposé SUD/EST, se situe au 3éme étage avec ascenseur",
    "trajet_omnes_min": 35,
@@ -1276,24 +1245,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-18T18:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "1542f2ba470a",
-   "photos_urls": [
-    "https://img.locservice.fr/NilcptAIkL34eHTxZ0d1QDIWYsT9MseWHPV4M9cEdS4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LTFjYjYyNjU4NGNl/OGRiZDgzNjlmMjNh/OTBkYWRhZTA2ZmMy/MDRhYWQuanBn.jpg",
-    "https://img.locservice.fr/_LLxDwTEyIAxxBoXb7yeDxd1CqP9y-8uEc0BATtTMhI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LTc1ZWJhZDExZTgy/MTM0MTg4MmUxYjgx/ZGRlY2QzNDA2NDJm/MWZiYjMuanBn.jpg",
-    "https://img.locservice.fr/cIRJXdViJsUo9N6feGnItIz7KiQIr3B3NJvxivsCtTs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LWZmOWMxNmRmNTFl/NzM0NTdlMDU0NDc4/MDFiMjFhOTk5YmUw/ZDVmMmIuanBn.jpg",
-    "https://img.locservice.fr/GygEdaI_TAIJLB6xaCjRrhn3AwIiZmpIN16YTsOICMI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LTJiYzU2OGRkMWY2/ZjI1MWQwMmIyNDI0/YzMyNjIxOTJiM2U3/MjgwNmIuanBn.jpg",
-    "https://img.locservice.fr/nyDZ1cOioLOc_39uEfuJLtxLPZ4Ll0uuGrQttvTleZs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LTZmOTk0ZGY1NGM2/NjEyODQwZmI4OTQ4/MGE3NjY5OWVjMzdl/NTQxM2YuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bègles - 678 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bègles Location Bègles Location appartement Bègles Location appartement 2 pièces Bègles Location appartement 44 m² 678 € Location appartement T2 à Bègles 678 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (wi"
   },
   {
@@ -1310,7 +1273,7 @@
    "code_postal": "33600",
    "quartier": null,
    "zone": "Pessac centre (tram B)",
-   "trajet_estime_min": 45,
+   "trajet_estime_min": 40,
    "trajet_verifie_min": null,
    "exterieur": "e cuisine indépendante aménagée et équipée, un séjour donnant sur un balcon",
    "trajet_omnes_min": 40,
@@ -1325,7 +1288,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Link 45 min"
+    "trajet estimé Omnes 40 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:21",
@@ -1364,11 +1327,12 @@
    "meuble": true,
    "disponible": "2026-12-01",
    "publie_le": "2026-11-07",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "loyer 702.59 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "loyer 702.59 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-16T18:22",
    "vue_le": "2026-11-16T18:22",
@@ -1376,9 +1340,7 @@
    "contact": "Mondésir Immobilier",
    "signalee": null,
    "id": "180b861d7131",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/16/e2/L29mZmljZTEyL21vbmRlc2lyXzIwMDkxMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNC8wLzQvOS80LzMvMy80NDA0OTQzM2EuanBnP0RBVEVNQUo9MDEvMDUvMjAyNS0xMzozMzoyMyYyMDI2MTEwNzA4MjcxOQ_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Mondésir Immobilier, exclusivité. Meublé rénové en rez-de-chaussée, résidence calme : entrée avec placards, chambre, séjour, cuisine équipée (four, lave-linge) donnant sur une loggia, salle de bains avec WC, place de parking extérieure privative. Dépôt 1 291,18 €, honoraires 585,39 €. DPE en cours."
   },
   {
@@ -1395,7 +1357,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -1408,10 +1370,9 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
+   "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
@@ -1460,11 +1421,9 @@
    "statut": "rejetee",
    "raisons_rejet": [
     "loyer 810 € > 750 €",
-    "33 m² < 35 m²"
+    "trajet estimé Omnes 38 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-21T18:21",
    "vue_le": "2026-11-21T18:21",
    "expiree": null,
@@ -1546,7 +1505,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 55 min, Link 55 min"
+    "trajet vérifié Omnes 55 min"
    ],
    "points_a_verifier": [
     "parking non précisé"
@@ -1574,7 +1533,7 @@
    "code_postal": "33150",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse et cour privée",
    "trajet_omnes_min": 35,
@@ -1587,11 +1546,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-16",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "loyer 750 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "loyer 750 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-16T14:28",
    "vue_le": "2026-11-16T14:28",
@@ -1599,9 +1559,7 @@
    "contact": "Directe Location (service payant)",
    "signalee": null,
    "id": "2576eb1fc90c",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/b0/48/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS03NzY5LTEwXzEuanBnPzIwMjYxMTE2MTQxNzM1_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Publié par Directe Location, un service payant de mise en relation (frais de dossier 220 €) et non par le propriétaire ou une agence de gestion : prudence avant de payer quoi que ce soit. T2 rénové de 45 m², 680 € plus 70 € de charges, terrasse, cour privée, parking, séjour, kitchenette équipée, chambre, salle d'eau."
   },
   {
@@ -1618,7 +1576,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -1631,11 +1589,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
+   "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "loyer 728.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé"
+    "loyer 728.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-11T04:36",
    "vue_le": "2026-12-12T04:37",
@@ -1675,11 +1632,12 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-25",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "loyer 745 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+    "loyer 745 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-26T10:21",
    "vue_le": "2026-11-26T10:21",
@@ -1687,9 +1645,7 @@
    "contact": "Immoloc",
    "signalee": null,
    "id": "282554c70849",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/8c/06/L29mZmljZTEyL2FqcGltbW9sb2NfMDUwMjIwMjEvY2F0YWxvZy9pbWFnZXMvcHJfcC80LzYvNi80LzEvOC82LzMvNDY2NDE4NjNhLmpwZz9EQVRFTUFKPTIxLzAzLzIwMjUtMTk6NDc6MzgmMjAyNjExMjUxMTE1NTE_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 bis de 55,89 m² en résidence calme, séjour avec cuisine US, chambre, bureau, salle de bains, WC séparés, balcon de 4,25 m², 2 places de parking en sous-sol."
   },
   {
@@ -1706,7 +1662,7 @@
    "code_postal": "33150",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "e 5.40 M2 équipée d'un placard 1 Séjour de 20.6 M2 donnant sur grand balcon de 7.50 M2 1 Cuisine séparée de 6.31 M2 donnant également sur l",
    "trajet_omnes_min": 35,
@@ -1719,23 +1675,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-23T10:20",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "28f98e5645e1",
-   "photos_urls": [
-    "https://img.locservice.fr/W7VQbrgTygcGa-18Oj6St7B9mYy8OiMfOvKjtCGyyNg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDA4MTMvMDE4/ZjU0NjYtZThmNy03/OWFlLWE3ZGMtMWEy/MzNlOGMxNTRm.jpg",
-    "https://img.locservice.fr/bKu7hwy8hHK8BNXxOsKNcUho-w7kVQyAJbl5Ln6DSSc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDA4MTMvMDE4/ZjU0NjYtZTlhOC03/MzVlLWE0YjctMDVh/MzIyOTZlZDcz.jpg",
-    "https://img.locservice.fr/Wb0NvXtbsurXzkhGj_zah6B8W0k4UWYLJGmtnV9xQDc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDA4MTMvMDE4/ZjU0NjYtZWEzNC03/YzE0LTk2MjItNDUz/MmJhZmNkYzg5.jpg",
-    "https://img.locservice.fr/zaN9pIYgOgyDI-gTRHySiW6q9lQGNxq4STI2UCOOvpQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDA4MTMvMDE4/ZjU0NjYtZWFiMi03/YjlhLWIxYTctYzI1/ZmFmNzA1YzQz.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Cenon - 642 € - 48 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Cenon Location Cenon Location particulier Cenon Location appartement Cenon Location appartement particulier Cenon Location appartement 2 pièces Cenon Location appartement 48 m² 642 € Appartement T2 sans vis-à-"
   },
   {
@@ -1765,12 +1716,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-19T18:19",
@@ -1778,14 +1729,7 @@
    "contact": null,
    "signalee": null,
    "id": "2b66ed829479",
-   "photos_urls": [
-    "https://img.locservice.fr/11RNCL6RuWsNpAXw5fKOupTU0NtaXhO37mNngg254Xk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTgzMGYwMTJmM2Iy/MjVkNTQ5ODc3NjU5/YjY3MGU0OTY4N2Yy/ZTJhN2YuanBn.jpg",
-    "https://img.locservice.fr/7ZySnuR7WGFike2sCqRlG-ew_Fv9slRj3MKqOVrmTxs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTVhNzg0YzM1MDI3/NmUwY2M4OTU4NWNh/YzQ5MmMwMDEwNjI4/MTQ5MWMuanBn.jpg",
-    "https://img.locservice.fr/6ILLLspbVTEl2OlP9LCHHfvUokq9coDS1zSLtwPbBfQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTViMjRhYjk5NjYw/MWNlZTBkNTQ3Nzdj/OGM2ZGFjOWZlNDFj/YjlkNWYuanBn.jpg",
-    "https://img.locservice.fr/CFZcWmem-ujBmUemCYMNHdjikGZ4yBJilt3vJ0WHiJY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTVmMGVhNWRjNjI4/Y2FmNTc1MjcyZTYx/NDdkZjQ5NTNkZTRi/N2ZmMmEuanBn.jpg",
-    "https://img.locservice.fr/WFpSOZxLWyxSmb1kmsRKwOV8aqGX1FrLczwnYvoGrws/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTA5OTM1YWU0ZjM4/NWRmZGY4NWFmODgy/MDJkNzMxNzBlNDVm/ODc2ODUuanBn.jpg",
-    "https://img.locservice.fr/ayaoc16QoZ9MovAp_zhXrw7BjO2gC_4cx2JgaLugibk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWFhNGItZTRh/OC03NTMwLThkYTkt/ZWRkZmRkNWRmNjFi/LTAyODJiZWZiMGEy/ZDQzMTk4YjMwN2Rj/OGMxY2FlZWE2Yzg1/Y2QxMDQuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Eysines - 619 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Eysines Location Eysines Location appartement Eysines Location appartement 2 pièces Eysines Location appartement 46 m² 619 € Appartement T2 à louer à Eysines 619 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -1802,7 +1746,7 @@
    "code_postal": "33150",
    "quartier": "Haut Cenon",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -1817,11 +1761,10 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 790 € > 750 €"
+    "loyer 790 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-12-05T18:22",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
@@ -1845,7 +1788,7 @@
    "code_postal": "33140",
    "quartier": null,
    "zone": "Villenave-d'Ornon / Gradignan",
-   "trajet_estime_min": 55,
+   "trajet_estime_min": 50,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 50,
@@ -1860,10 +1803,9 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Omnes 50 min, Link 55 min"
+    "trajet estimé Omnes 50 min"
    ],
    "points_a_verifier": [
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-27T18:21",
@@ -1904,11 +1846,10 @@
    "publie_le": "2026-12-02",
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 758 € > 750 €"
+    "loyer 758 € > 750 €",
+    "trajet estimé Omnes 38 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-12-03T07:22",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
@@ -1932,7 +1873,7 @@
    "code_postal": "33300",
    "quartier": "Bassins à flot / Chartrons",
    "zone": "Bordeaux Chartrons / Jardin Public",
-   "trajet_estime_min": 25,
+   "trajet_estime_min": 15,
    "trajet_verifie_min": null,
    "exterieur": "terrasse donnant sur un jardin privatif",
    "trajet_omnes_min": 15,
@@ -1973,7 +1914,7 @@
    "code_postal": "33520",
    "quartier": "Lac",
    "zone": "Bruges",
-   "trajet_estime_min": 35,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 25,
@@ -2019,7 +1960,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "4,4 m² de balcon offrent à ce bien de l'espace supplémentaire bienvenu",
    "trajet_omnes_min": 25,
@@ -2062,7 +2003,7 @@
    "code_postal": "33130",
    "quartier": "Mussonville",
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -2077,11 +2018,10 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 844.31 € > 750 €"
+    "loyer 844.31 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-20T14:21",
    "vue_le": "2026-11-20T14:21",
    "expiree": null,
@@ -2105,7 +2045,7 @@
    "code_postal": "33800",
    "quartier": "Nansouty",
    "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
-   "trajet_estime_min": 33,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 30,
@@ -2118,11 +2058,10 @@
    "meuble": false,
    "disponible": "2026-12-04",
    "publie_le": "2026-11-05",
-   "statut": "a_verifier",
+   "statut": "correspond",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-24T18:22",
    "vue_le": "2026-11-24T18:23",
@@ -2153,7 +2092,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -2170,7 +2109,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 729.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-08T07:20",
@@ -2198,7 +2136,7 @@
    "code_postal": "33150",
    "quartier": "Morlette / gare de Cenon",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse 7,69 m²",
    "trajet_omnes_min": 35,
@@ -2211,20 +2149,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-13",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-16T14:28",
    "vue_le": "2026-11-16T14:28",
    "expiree": null,
    "contact": "Valority Administration de biens",
    "signalee": null,
    "id": "3a7fb74a2d8e",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/17/03/LzY5NDUzOC81NTk1ODc4NjAvcGhvdG9zLzEuanBnPzIwMjYxMTEzMDcyMDM4_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Agence Valority (résidence Gallery 25), rue du Professeur Langevin. T2 de 41,81 m² avec terrasse de 7,69 m², cuisine équipée, chambre, chauffage individuel au gaz, place de parking privative incluse dans les 675 € charges comprises. Tram A Morlette et gare TER à proximité."
   },
   {
@@ -2241,7 +2177,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon, orientation plein sud",
    "trajet_omnes_min": 35,
@@ -2254,20 +2190,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-15",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-16T10:22",
    "vue_le": "2026-11-16T10:23",
    "expiree": null,
    "contact": "Citya Immobilier Atlantis",
    "signalee": null,
    "id": "3b657549125d",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/43/3e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUJBTENPTi02Nzc4OTkxNDY1OTI0NjUyMzMwLmpwZz8yMDI2MTExNTIwMTU1NA_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Agence Citya Immobilier Atlantis. 2e étage avec ascenseur, séjour de 22,9 m² plein sud, cuisine aménagée et équipée, chambre, salle d'eau, balcon, place de parking réservée. DPE A. Proche ALDI et Carrefour. Dépôt de garantie 560 €, honoraires 590 €. Annonce mise à jour le 15/11/2026."
   },
   {
@@ -2284,7 +2218,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -2297,21 +2231,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-04",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-11-16T18:23",
    "expiree": true,
    "contact": "Foncia, Ma location facile en ligne",
    "signalee": null,
    "id": "4190951dc430",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e80447bc938e68e8897/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80aeac99c478469ad1/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "T2 au 1er étage avec balcon : séjour avec coin cuisine, salle d'eau avec WC, place de parking. Eau froide comprise, chauffage gaz individuel. Location 100 % en ligne (Loi Pinel)."
   },
   {
@@ -2345,8 +2276,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 731 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
-    "parking non précisé"
+    "parking non précisé",
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-19T07:21",
    "vue_le": "2026-11-19T07:22",
@@ -2391,11 +2322,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-16",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "surface inconnue",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "surface inconnue"
    ],
    "trouvee_le": "2026-11-16T18:22",
    "vue_le": "2026-11-20T14:22",
@@ -2403,9 +2335,7 @@
    "contact": "Directe Location (service payant)",
    "signalee": null,
    "id": "4380a930abd3",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/cf/93/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS0wMTk1LTI2XzEuanBnPzIwMjYxMTE2MTQxNzU4_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Publié par Directe Location, un service payant de mise en relation (frais de dossier 220 €) : prudence avant de payer. T2 en très bon état, 609 € plus 58 € de charges, balcon, parking sécurisé, local vélos, résidence avec interphone, salon, chambre, salle d'eau, WC. Surface non indiquée."
   },
   {
@@ -2422,7 +2352,7 @@
    "code_postal": "33520",
    "quartier": null,
    "zone": "Bruges",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 22,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 22,
@@ -2435,11 +2365,9 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
+   "statut": "correspond",
    "raisons_rejet": [],
-   "points_a_verifier": [
-    "extérieur non précisé"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-27T14:22",
    "vue_le": "2026-11-27T14:22",
    "expiree": null,
@@ -2465,7 +2393,7 @@
    "code_postal": "33290",
    "quartier": "Château Pichon",
    "zone": "Blanquefort (tram C)",
-   "trajet_estime_min": 55,
+   "trajet_estime_min": 50,
    "trajet_verifie_min": null,
    "exterieur": "balcon (dernier étage, résidence avec piscine)",
    "trajet_omnes_min": 50,
@@ -2480,7 +2408,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 50 min, Link 55 min"
+    "trajet vérifié Omnes 50 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T07:20",
@@ -2506,7 +2434,7 @@
    "code_postal": "33800",
    "quartier": "Saint-Nicolas / Victoire (près du tram B Saint-Nicolas)",
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 32,
+   "trajet_estime_min": 27,
    "trajet_verifie_min": null,
    "exterieur": "balcon de 6,93 m²",
    "trajet_omnes_min": 27,
@@ -2548,7 +2476,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -2561,23 +2489,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-28T07:23",
    "vue_le": "2026-11-28T07:23",
    "expiree": null,
    "contact": "AJP Immobilier Saint-André-de-Cubzac (via ParuVendu)",
    "signalee": null,
    "id": "4b9d99afceee",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/98/79/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRjLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/af/80/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRhLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/de/b0/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRkLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/df/47/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRiLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Appartement T2 dans une résidence récente : entrée, cuisine ouverte sur salon, chambre avec placard, salle d'eau, balcon et place de parking. Libre au 01/12/2026. Loyer charges comprises. Agence AJP Immobilier Saint-André-de-Cubzac."
   },
   {
@@ -2594,7 +2517,7 @@
    "code_postal": "33270",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 35,
@@ -2607,12 +2530,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-12-11T04:36",
    "vue_le": "2026-12-12T04:37",
@@ -2620,13 +2543,7 @@
    "contact": null,
    "signalee": null,
    "id": "4ebd70525677",
-   "photos_urls": [
-    "https://img.locservice.fr/gTU3EpxVoD3CRgr2CEq1Ft9AZ2xXyXplz_H4wzKtTy0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTdjNTcxOTAwYWQ0/NWNjMDNjY2QyNDdi/MGUxYThmMTBkYzJl/MWI0MzQuanBn.jpg",
-    "https://img.locservice.fr/PFk_66KemDRTIPoJcmLdVqpAOuZyHOZRQhcIxOC3Eh4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LThkMzQwNDFmYWJl/ZmFkNzMwOGMxMDcz/NDIyYTg4ZTA4YmE5/OTAwN2UuanBn.jpg",
-    "https://img.locservice.fr/3wiiev3atBdLZm1o-OSLJuKyocumvLiWz9Y8ylPKnkc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTE2MzY5YTY2MTQz/ZGMwM2ZjYzg0NDc4/NzY3NmViNDRkZjM2/ZDM0NDkuanBn.jpg",
-    "https://img.locservice.fr/YJ_JNgFo4zteuFw3iBKpTtIV_mqbb2wbj-xwLXCNo6g/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTI2YTViYzIzY2Uw/ZmQ0ZDkyMjJmOGIz/Y2VmNWEzZjU4YjI1/MmE0OTkuanBn.jpg",
-    "https://img.locservice.fr/UzGlkO2bOPR_PJ7__F0Ddu3GZUBcr7QlT_7Pfpr-oE8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjVmMTMtMDQx/Yi03Y2Q0LTk3YTYt/MDhlOThjNWQzN2Q2/LTVkMjM3YmI5OGI4/Mzc5YjFiM2JlOTll/OTc4MWMwNmU3MjJj/Mjg4Y2MuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Floirac - 675 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Floirac Location Floirac Location appartement Floirac Location appartement 2 pièces Floirac Location appartement 40 m² 675 € Appartement T2 à louer à Floirac 675 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -2701,23 +2618,18 @@
    "meuble": false,
    "disponible": "immédiate",
    "publie_le": "2026-10-28",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-16T07:24",
    "vue_le": "2026-11-16T07:24",
    "expiree": null,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "50f0f6ff9805",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/6ae30d07959e2bf0bf4e4bc0/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae30d0b11be9181e8d67b40/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae30d1211be9181e8d67b44/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ae30d1e959e2bf0bf4e4be3/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Rez-de-chaussée d'une résidence sécurisée : entrée, séjour avec cuisine équipée, chambre avec placard, salle de bain, WC, balcon, parking en sous-sol. Chauffage individuel au gaz. Bien soumis à plafond de ressources. Libre."
   },
   {
@@ -2747,8 +2659,10 @@
    "meuble": false,
    "disponible": "immédiatement",
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 33 min"
+   ],
    "points_a_verifier": [
     "loyer 710.0 € légèrement au dessus de 700 €"
    ],
@@ -2758,14 +2672,7 @@
    "contact": "particulier via LocService",
    "signalee": null,
    "id": "533d4b584b7d",
-   "photos_urls": [
-    "https://img.locservice.fr/vHmpPt_UTNFwUNoBPfv8HalBWrcWPNCq2mRdgDTCjl4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItYWU3YS03/ZWYwLWI1OWYtMTRh/ZDU3ODA4ZmMw.jpg",
-    "https://img.locservice.fr/suPp-bogGB2AR181q3lbRO1O9UI9FAKJSQNKTRmIH0w/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItZDkyMC03/Mjk5LTljOGQtYjE1/NjRjMzZkZmEz.jpg",
-    "https://img.locservice.fr/JqIFl1IezTy6bPxIAAcGnG3udD60nmydpKYhoit8cO8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGItZmMyMS03/NjYwLWEzZDMtYWMy/YmUzMzBhNDhj.jpg",
-    "https://img.locservice.fr/sQ460CYtrvOOakF-4rTtO85HtkZX6SfESuh7GPToSCE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtMTVkZi03/YTA0LWIxYzYtNTRi/ZThjYzUzOGYz.jpg",
-    "https://img.locservice.fr/TzHSHXHxvC7TmcFa7ahAnDbQ5z3meSeG23M1vU6s1Ec/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtMzI4NC03/MDI4LWIxNzAtY2E1/MTQ3YWZlZTJk.jpg",
-    "https://img.locservice.fr/xev6BIUngd1383_0_Ptii272QKTexsQTYMBTprmRtto/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8xNjY0OTAvMDFh/MjQyNGMtNjg1MC03/YzkwLWIwMmEtMDNh/OTcyYTRmYWRm.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bordeaux - 710 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 710 € Locat"
   },
   {
@@ -2782,7 +2689,7 @@
    "code_postal": "33440",
    "quartier": null,
    "zone": "Bassens / Ambarès / Artigues / Carbon-Blanc",
-   "trajet_estime_min": 55,
+   "trajet_estime_min": 50,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 50,
@@ -2797,10 +2704,9 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Omnes 50 min, Link 55 min"
+    "trajet estimé Omnes 50 min"
    ],
    "points_a_verifier": [
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-20T14:20",
@@ -2826,7 +2732,7 @@
    "code_postal": "33310",
    "quartier": "La Ramade",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -2839,21 +2745,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-09-24",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-11-16T18:23",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "58d00cf314fd",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e808dd85f771b4f5fcc/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80f2e4ac577729cdcc/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Résidence sécurisée, 1er étage : séjour avec coin cuisine, chambre avec placard, salle de bains avec wc, balcon, parking en sous-sol. Eau comprise, chauffage collectif gaz."
   },
   {
@@ -2870,7 +2773,7 @@
    "code_postal": "33400",
    "quartier": null,
    "zone": "Talence (proche tram B)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 32,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 32,
@@ -2883,12 +2786,13 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 32 min"
+   ],
    "points_a_verifier": [
     "loyer 731 € légèrement au dessus de 700 €",
-    "surface inconnue",
-    "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+    "surface inconnue"
    ],
    "trouvee_le": "2026-12-06T14:21",
    "vue_le": "2026-12-12T04:37",
@@ -2913,7 +2817,7 @@
    "code_postal": "33130",
    "quartier": null,
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon (séjour et chambre donnent dessus)",
    "trajet_omnes_min": 35,
@@ -2926,8 +2830,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 35 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T10:20",
    "vue_le": "2026-12-12T04:37",
@@ -2935,10 +2841,7 @@
    "contact": "particulier via LocService (dépôt de garantie 575 €, sans honoraires)",
    "signalee": null,
    "id": "609d3ec51e2c",
-   "photos_urls": [
-    "https://img.locservice.fr/kz2-65mY4FEXKBu6CL1BVHkyTIqBzQg3zRk1QUA3VtA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTFiMzEt/N2U4YS1iNDcyLTFk/ZWI0MzdjNjZhNQ.jpg",
-    "https://img.locservice.fr/8UoYHvzFsTjTlqy6QXmti8RAFBNZ-fUfnIWaShWhwvc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjQ2ODUyLzAx/YTIzMGU4LTIzZTUt/N2E2NC1iNjBkLWQ5/ZjE4NjBiMjU4OQ.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bègles - 625 € - 38 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bègles Location Bègles Location particulier Bègles Location appartement Bègles Location appartement particulier Bègles Location appartement 2 pièces Bègles Location appartement 38 m² 625 € Appartement T2 proc"
   },
   {
@@ -2955,7 +2858,7 @@
    "code_postal": "33130",
    "quartier": "Rue Pauly",
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon 4 m²",
    "trajet_omnes_min": 35,
@@ -2968,20 +2871,18 @@
    "meuble": false,
    "disponible": "fin septembre (à confirmer)",
    "publie_le": "2026-11-13",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-16T18:22",
    "vue_le": "2026-11-16T18:22",
    "expiree": null,
    "contact": "Avantim Aquitaine",
    "signalee": null,
    "id": "61801dd3298a",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/d5/83/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8wLzgvMi80NjU1ODA4MmEuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wNDowMTowNiYyMDI2MTExMzA3MjExOA_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Agence Avantim Aquitaine, résidence La Scala. 2e et dernier étage sans ascenseur, résidence sécurisée de 2005 : entrée avec placard, séjour de 31 m² avec cuisine équipée, chambre avec placard, salle de bains, WC séparés, balcon de 4 m², place de parking privative. Chauffage électrique. Dépôt 640 €, honoraires 525,58 € plus état des lieux 157,83 €. L'annonce annonce une disponibilité fin septembre, à vérifier."
   },
   {
@@ -2998,7 +2899,7 @@
    "code_postal": "33290",
    "quartier": null,
    "zone": "Blanquefort (tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 30,
@@ -3016,8 +2917,7 @@
     "loyer 758 € > 750 €"
    ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-22T07:21",
    "vue_le": "2026-11-22T07:22",
@@ -3055,11 +2955,12 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-24",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "parking non précisé",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:23",
    "vue_le": "2026-11-25T07:23",
@@ -3067,9 +2968,7 @@
    "contact": "Valority administration de biens",
    "signalee": null,
    "id": "6330783d4e0f",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/33/32/LzY5NDUzOC81NjIxNTA5NzYvcGhvdG9zLzEuanBnPzIwMjYxMTI0MDcyMTA3_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 de 47,95 m² avec balcon, résidence Les Allées de France, proche centre de Mérignac. Parking non mentionné sur la carte."
   },
   {
@@ -3086,7 +2985,7 @@
    "code_postal": "33150",
    "quartier": "Cenon gare",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon sécurisé",
    "trajet_omnes_min": 35,
@@ -3101,11 +3000,10 @@
    "publie_le": "2026-11-25",
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 751 € > 750 €"
+    "loyer 751 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:23",
    "vue_le": "2026-11-25T07:23",
    "expiree": null,
@@ -3132,7 +3030,7 @@
    "code_postal": "33100",
    "quartier": "La Bastide",
    "zone": "Bordeaux Bastide (rive droite)",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "terrasse tropézienne",
    "trajet_omnes_min": 25,
@@ -3181,7 +3079,7 @@
    "code_postal": "33310",
    "quartier": "Gravières",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon 4 m²",
    "trajet_omnes_min": 35,
@@ -3194,20 +3092,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-11-05",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-16T14:28",
    "vue_le": "2026-11-16T14:28",
    "expiree": null,
    "contact": "Citya Belvia Bordeaux",
    "signalee": null,
    "id": "7513ebee7cd1",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/59/f1/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUxBVVJFQS0xODM3Mzg3NzIwNTgwODM4NjcwOC5qcGc_MjAyNjExMDUyMDE2NTQ_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Agence Citya (Belvia Bordeaux). 4e étage avec ascenseur, chambre, kitchenette, salle d'eau, balcon de 4 m², place de parking intérieure. Tram A Gravières à proximité. Dossier soumis à assurance GLI, loi Pinel."
   },
   {
@@ -3224,7 +3120,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -3241,7 +3137,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 715.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-17T07:20",
@@ -3275,7 +3170,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "d'une vue imprenable tout en savourant votre café du matin sur votre balcon ensoleillé",
    "trajet_omnes_min": 35,
@@ -3288,20 +3183,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-25T07:26",
    "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "7a90aa69b983",
-   "photos_urls": [
-    "https://img.locservice.fr/p2ZkDYtBosQrYWWN_hUtpMmsNKLXugaWEJ-2TFtEuXc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWM4NzEtMDMx/Zi03N2U5LThiMGIt/YmMxZWE3N2ZkMmYz/LTMxZGY5NDI5YmNm/N2QzMmFhNzBkZmU5/MmFkZjU4YjU4OGEy/OTYyNDIuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Lormont - 663 € - 43 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Lormont Location Lormont Location appartement Lormont Location appartement 2 pièces Lormont Location appartement 43 m² 663 € Appartement T2 à louer à Lormont 663 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -3318,7 +3211,7 @@
    "code_postal": "33800",
    "quartier": "Belcier / Gare Saint-Jean, rue Léon Jouhaux (près du boulevard Jean-Jacques Bosc)",
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 39,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse privative de 14,82 m² (annoncée aussi comme balcon)",
    "trajet_omnes_min": 35,
@@ -3331,8 +3224,10 @@
    "meuble": false,
    "disponible": "immédiatement",
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 35 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-08T07:20",
    "vue_le": "2026-12-12T04:37",
@@ -3340,9 +3235,7 @@
    "contact": null,
    "signalee": null,
    "id": "7d1fd23ae113",
-   "photos_urls": [
-    "https://img.locservice.fr/XTr9HYENuvgAURsdU7XyOg7dOrirpi8qR-MdP6-GKdE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjUzNDUtYjFh/Zi03NDdmLTg2MmQt/ZDg4MzMzYzc0MjY2/LTBiYjBiYzEzZGE4/ZTNjNTc1MGI3ZDEy/NTEzMjZjZDZiMWI0/YzZkYzYuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bordeaux - 653 € - 45 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 45 m² 653 € Appartement T2 à louer à Bordeaux 653 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px)"
   },
   {
@@ -3359,7 +3252,7 @@
    "code_postal": "33140",
    "quartier": null,
    "zone": "Villenave-d'Ornon / Gradignan",
-   "trajet_estime_min": 55,
+   "trajet_estime_min": 50,
    "trajet_verifie_min": null,
    "exterieur": "COUHINS - QUARTIER CHAMBERY - APPARTEMENT T2 DE 44.75 m² en RDC avec JARDINET privatif de 20 m² dans résidence récente et sécurisée",
    "trajet_omnes_min": 50,
@@ -3374,7 +3267,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Omnes 50 min, Link 55 min"
+    "trajet estimé Omnes 50 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-04T07:20",
@@ -3400,7 +3293,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -3413,11 +3306,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
+   "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "loyer 706.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé"
+    "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-18T18:20",
@@ -3448,7 +3340,7 @@
    "code_postal": "33440",
    "quartier": null,
    "zone": "Bassens / Ambarès / Artigues / Carbon-Blanc",
-   "trajet_estime_min": 60,
+   "trajet_estime_min": 55,
    "trajet_verifie_min": null,
    "exterieur": "balcon de 5,9 m²",
    "trajet_omnes_min": 55,
@@ -3463,7 +3355,7 @@
    "publie_le": "2026-12-03",
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 55 min, Link 60 min"
+    "trajet vérifié Omnes 55 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-03T07:22",
@@ -3489,7 +3381,7 @@
    "code_postal": "33800",
    "quartier": "Nansouty",
    "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
-   "trajet_estime_min": 33,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": "terrasse",
    "trajet_omnes_min": 30,
@@ -3507,7 +3399,7 @@
    "points_a_verifier": [
     "loyer 723 € légèrement au dessus de 700 €",
     "parking non précisé",
-    "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-29T07:22",
    "vue_le": "2026-11-29T07:22",
@@ -3552,12 +3444,11 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:36",
    "vue_le": "2026-11-29T10:24",
    "expiree": true,
@@ -3581,7 +3472,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon sans vis à vis",
    "trajet_omnes_min": 35,
@@ -3596,11 +3487,10 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 790 € > 750 €"
+    "loyer 790 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-26T10:19",
    "vue_le": "2026-11-26T10:19",
    "expiree": null,
@@ -3637,11 +3527,12 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "loyer 720.0 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "loyer 720.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-23T18:21",
@@ -3649,12 +3540,7 @@
    "contact": null,
    "signalee": null,
    "id": "9064cfc381dc",
-   "photos_urls": [
-    "https://img.locservice.fr/3iEdvXaqZMLRCsl6yn4cSa80cSO4pusarRl-um9klCQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMyZGMtYWZk/MS03MDk0LTk1ZjEt/NGI4YTBkNGFiOTcx/LWVmMzgxZWIwYmQ3/YTA2ODY5MDBjOTVi/YmQzMGJkNmQ0YTY5/NWE2MTYuanBn.jpg",
-    "https://img.locservice.fr/-jGEUvYhpQpg12orNKmJIaljpDLnL0Gg3UmGN4V3jng/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMyZGMtYWZk/MS03MDk0LTk1ZjEt/NGI4YTBkNGFiOTcx/LWEwOTg1MDJkY2Uz/YTdiNDUzYWQ0Y2M1/ODlkZDkxMjlhZjUw/YjdmZTYuanBn.jpg",
-    "https://img.locservice.fr/VC4HRWQjjcyUXiGpwC1Au7R7zP0n_3iMsJWPvLfjY7k/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMyZGMtYWZk/MS03MDk0LTk1ZjEt/NGI4YTBkNGFiOTcx/LTYzM2I3OTQyODkz/N2UzMTFmZWRlYTY4/YzNlNjk1NDMxYzhl/MTFmODQuanBn.jpg",
-    "https://img.locservice.fr/cTpY1rJpnK18epY-4he9n5OkOgbXQlt6YEnKvdjVqq0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMyZGMtYWZk/MS03MDk0LTk1ZjEt/NGI4YTBkNGFiOTcx/LTkyM2VmMjI4OGFh/M2Q5M2ZlN2EyNTgx/NmIxMDA2MTI4YTU4/YmE4NDcuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement meublé à Mérignac - 720 € - 47 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Mérignac Location Mérignac Location appartement Mérignac Location appartement 2 pièces Mérignac Location appartement 47 m² 720 € Appartement T2 meublé à louer à Mérignac 720 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (w"
   },
   {
@@ -3671,7 +3557,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon de 7 m²",
    "trajet_omnes_min": 35,
@@ -3684,20 +3570,18 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-27",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-27T14:22",
    "vue_le": "2026-11-27T14:22",
    "expiree": null,
    "contact": "Citya Burdigala",
    "signalee": null,
    "id": "917b3fc0cbd1",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/8c/2b/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjEwNzIyXzEwNTIwMi01MjQzMjMxMzkyOTUxODQ5Mzk2LmpwZz8yMDI2MTEyNzExNDM1Nw_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 de 41 m² au 3e étage avec ascenseur, séjour de 23 m², kitchenette, balcon de 7 m², parking. Logement Pinel (plafonds de ressources probables)."
   },
   {
@@ -3714,7 +3598,7 @@
    "code_postal": "33800",
    "quartier": "Terres Neuves / Belcier, rue Léon Jouhaux, résidence Le Parc de Richelieu",
    "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
-   "trajet_estime_min": 39,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse",
    "trajet_omnes_min": 35,
@@ -3727,8 +3611,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 35 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-09T04:37",
    "vue_le": "2026-12-12T04:37",
@@ -3736,9 +3622,7 @@
    "contact": null,
    "signalee": null,
    "id": "91dc3f431727",
-   "photos_urls": [
-    "https://img.locservice.fr/l0EfVc4oLuIml0mgdhp4xgEuoXid7a4pvHT30DP-S7I/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU4ODctYTE4/NC03MTdjLWFjYjUt/MTM1ZjFmODkyNjg3/LWNmMTk4MjY2MTk4/ZGM4YzNmMjg0OTk2/ZDlkZWFkZDRjOGM1/MzZjYzIuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bordeaux - 689 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 46 m² 689 € Appartement T2 à louer à Bordeaux 689 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px)"
   },
   {
@@ -3768,21 +3652,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-10-14",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T18:23",
    "vue_le": "2026-12-12T04:37",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "927121ed812e",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e805e6c5e2ccf89a562/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80bb8ea657f61b925a/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Résidence récente et sécurisée, rez-de-chaussée : entrée, séjour, cuisine équipée, chambre avec placard, salle d'eau avec wc, terrasse, place de parking. Eau froide incluse, chauffage gaz individuel. Pré-visite virtuelle sur le site Foncia. Trajets à confirmer depuis Mérignac Soleil."
   },
   {
@@ -3799,7 +3680,7 @@
    "code_postal": "33600",
    "quartier": null,
    "zone": "Pessac centre (tram B)",
-   "trajet_estime_min": 45,
+   "trajet_estime_min": 40,
    "trajet_verifie_min": null,
    "exterieur": "ir sur ce bien À LOUER : GRAND APPARTEMENT T2 RECENT ET NON MEUBLE + BALCON + PARKING + CELLIER - PESSAC Un appartement rénové T2 qui vous",
    "trajet_omnes_min": 40,
@@ -3814,7 +3695,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Link 45 min"
+    "trajet estimé Omnes 40 min"
    ],
    "points_a_verifier": [
     "loyer 750.0 € légèrement au dessus de 700 €"
@@ -3857,7 +3738,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 50 min, Link 45 min"
+    "trajet vérifié Omnes 50 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-06T10:20",
@@ -3901,8 +3782,7 @@
     "commune hors zone de trajet"
    ],
    "points_a_verifier": [
-    "loyer 710.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé"
+    "loyer 710.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-21T07:19",
    "vue_le": "2026-11-27T14:25",
@@ -3940,11 +3820,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "loyer 707.0 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+    "loyer 707.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-21T07:19",
    "vue_le": "2026-12-05T07:25",
@@ -3952,9 +3833,7 @@
    "contact": null,
    "signalee": null,
    "id": "982a94b6236c",
-   "photos_urls": [
-    "https://img.locservice.fr/T0xkyq8ZYN3LH7Vn_nL_itekgVHERNsmBj4-2mrrVQ0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWZiZjAtOTYw/Zi03NzE2LWI0YzUt/ZmQ5NmRhZGVjODYx/LWQxMDhjOTRmODdj/MDUxZmU5OWU1OGFh/NTYxMDZjZGY0MDU1/MDc4MWYuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Eysines - 707 € - 43 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Eysines Location Eysines Location appartement Eysines Location appartement 2 pièces Eysines Location appartement 43 m² 707 € Appartement T2 à louer à Eysines 707 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -3984,25 +3863,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-28T14:21",
    "vue_le": "2026-11-28T14:21",
    "expiree": null,
    "contact": "Citya Immobilier Atlantis (via ParuVendu)",
    "signalee": null,
    "id": "98f5ca50382b",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/78/78/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAyLTQzNDM2MDkxNTc4NjIwMjM1OTUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/85/e8/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk3LTcwMjYyMTU5OTk5OTQwODgzMDUuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/9c/4e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk5LTE0MjM2NzI0MDI0ODYyMDc1MzI3LmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/da/ab/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAwLTE2MjY1NDI2MTAxOTk4MzI5NjczLmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/e2/78/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNjAxLTcwODQ5MjkyMDY1NjQwODI1MzAuanBnPzIwMjYxMTI4MTE1MzEx_rct?func=crop&w=1000&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/f3/fb/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk0LTE4MDA4ODM4NDM0NTA1OTk0MTM4LmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 non meublé de 39,64 m² avec parking et balcon : chambre lumineuse, séjour spacieux, cuisine aménagée. 2e étage d'une résidence avec ascenseur, proche commerces et transports. Loyer charges comprises. Agence Citya Immobilier Atlantis."
   },
   {
@@ -4019,7 +3891,7 @@
    "code_postal": "33520",
    "quartier": null,
    "zone": "Bruges",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 22,
    "trajet_verifie_min": null,
    "exterieur": "deux terrasses (14 et 9 m²)",
    "trajet_omnes_min": 22,
@@ -4060,7 +3932,7 @@
    "code_postal": "33270",
    "quartier": "Bas Floirac",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 35,
@@ -4076,12 +3948,9 @@
    "statut": "rejetee",
    "raisons_rejet": [
     "loyer 760 € > 750 €",
-    "32.37 m² < 35 m²"
+    "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-21T14:21",
    "vue_le": "2026-11-21T14:21",
    "expiree": null,
@@ -4105,7 +3974,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -4122,7 +3991,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 742.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-02T07:20",
@@ -4148,7 +4016,7 @@
    "code_postal": "33300",
    "quartier": "Chartrons",
    "zone": "Bordeaux Chartrons / Jardin Public",
-   "trajet_estime_min": 15,
+   "trajet_estime_min": 10,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 10,
@@ -4202,11 +4070,10 @@
    "meuble": false,
    "disponible": "à partir du 11/12",
    "publie_le": null,
-   "statut": "incomplete",
+   "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "loyer 720.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé"
+    "loyer 720.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-08T07:20",
    "vue_le": "2026-12-12T04:37",
@@ -4238,7 +4105,7 @@
    "code_postal": "33520",
    "quartier": null,
    "zone": "Bruges",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 22,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 22,
@@ -4251,11 +4118,9 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
+   "statut": "correspond",
    "raisons_rejet": [],
-   "points_a_verifier": [
-    "extérieur non précisé"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-18T07:22",
    "expiree": true,
@@ -4281,7 +4146,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "Pour profiter des beaux jours, cet appartement possède un balcon",
    "trajet_omnes_min": 25,
@@ -4322,7 +4187,7 @@
    "code_postal": "33270",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "loggia de 5,05 m²",
    "trajet_omnes_min": 35,
@@ -4335,25 +4200,18 @@
    "meuble": null,
    "disponible": "courant novembre (selon l'annonce)",
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-12-07T10:21",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
    "contact": "Avantim Aquitaine (agence)",
    "signalee": null,
    "id": "a61d431e468a",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/80/d4/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2EuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxNyYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/66/a1/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2IuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxNyYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/9e/be/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2MuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOCYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/71/da/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2QuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOCYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/28/7b/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2UuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOCYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto",
-    "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/ee/18/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2YuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOSYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Infos tirées de la carte de la liste ParuVendu ; la fiche détaillée est protégée par un captcha. Adresse précise inconnue, trajets = estimation de la zone Cenon / Lormont / Floirac."
   },
   {
@@ -4431,7 +4289,9 @@
    "raisons_rejet": [
     "loyer 751.6 € > 750 €"
    ],
-   "points_a_verifier": [],
+   "points_a_verifier": [
+    "trajet estimé (Omnes ~30 min), à confirmer"
+   ],
    "trouvee_le": "2026-11-17T18:21",
    "vue_le": "2026-11-17T18:21",
    "expiree": null,
@@ -4468,11 +4328,12 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "surface inconnue",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "surface inconnue"
    ],
    "trouvee_le": "2026-11-16T07:24",
    "vue_le": "2026-11-16T07:24",
@@ -4497,7 +4358,7 @@
    "code_postal": "33140",
    "quartier": "Parc Sourreil",
    "zone": "Villenave-d'Ornon / Gradignan",
-   "trajet_estime_min": 55,
+   "trajet_estime_min": 48,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 48,
@@ -4512,7 +4373,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 48 min, Link 55 min"
+    "trajet vérifié Omnes 48 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-03T14:22",
@@ -4555,7 +4416,9 @@
    "raisons_rejet": [
     "loyer 850 € > 750 €"
    ],
-   "points_a_verifier": [],
+   "points_a_verifier": [
+    "trajet estimé (Omnes ~30 min), à confirmer"
+   ],
    "trouvee_le": "2026-11-20T07:22",
    "vue_le": "2026-11-20T07:22",
    "expiree": true,
@@ -4579,7 +4442,7 @@
    "code_postal": "33600",
    "quartier": "proche pôle universitaire",
    "zone": "Pessac centre (tram B)",
-   "trajet_estime_min": 45,
+   "trajet_estime_min": 40,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 40,
@@ -4594,11 +4457,9 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet estimé Link 45 min"
+    "trajet estimé Omnes 40 min"
    ],
-   "points_a_verifier": [
-    "extérieur non précisé"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-21T14:21",
    "vue_le": "2026-11-21T14:21",
    "expiree": null,
@@ -4625,7 +4486,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -4642,7 +4503,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 713.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-13T14:52",
@@ -4673,7 +4533,7 @@
    "code_postal": "33150",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -4686,11 +4546,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-10-26",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "loyer 748 € légèrement au dessus de 700 €",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "loyer 748 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-16T14:28",
    "vue_le": "2026-11-16T14:28",
@@ -4698,9 +4559,7 @@
    "contact": "Citya Lanaverre",
    "signalee": null,
    "id": "b1137ded1303",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/7d/ac/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLU1FWlpPLTc2NjUwODAxMTEwNTY1ODM1MTQuanBnPzIwMjYxMDI2MTI0MDIz_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Agence Citya Lanaverre. T3 récent de 55 m² au 2e étage, deux chambres, balcon, parking, chauffage individuel au gaz. Proche Lidl et Intermarché."
   },
   {
@@ -4717,7 +4576,7 @@
    "code_postal": "33400",
    "quartier": null,
    "zone": "Talence (proche tram B)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 32,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 32,
@@ -4730,12 +4589,11 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "a_verifier",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 32 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-12-12T04:37",
    "expiree": true,
@@ -4759,7 +4617,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -4776,7 +4634,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 730.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-13T14:52",
@@ -4815,8 +4672,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 33 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-30T18:21",
    "vue_le": "2026-12-12T04:37",
@@ -4824,14 +4683,7 @@
    "contact": "Foncia via LocService, location 100 % en ligne",
    "signalee": null,
    "id": "b397802b5100",
-   "photos_urls": [
-    "https://img.locservice.fr/daKjr8rW5htH-V9PnXKHZuwYr1z1KTvr_KfwcbIKWvs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWFmN2Q4NzQ3ZmY1/MTExNGNiN2E0MmE0/OTk5MDU4MzhiZGI3/NmQyYWQuanBn.jpg",
-    "https://img.locservice.fr/MiHOTvHf_9sBOa7ZvOavBqVKrw_aSfYuTy-p3A2UFgg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTRkZDQ1OGExYzg0/NGNjYzVjMTkxZmZk/MjM0ODg5NTI2ZWFi/ZTZmODcuanBn.jpg",
-    "https://img.locservice.fr/1SoZzQRHO08_85Tv1uFNQceJBszS9HJZWnZhEMrTlk8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LWUyYjI3ZmUwYmI3/MTliNTI3MmFhMDBk/YTI0ZTEwNjBlNzY0/NmI2YTMuanBn.jpg",
-    "https://img.locservice.fr/cL9c3emZTWDnyCIQ-7A5WkHM4YDEZolNkliDi0CnZYM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTUyYjdhMTU4ZWZi/ODM2MTA4Y2JiOGIz/Y2ZkZWVlYTVkODNh/ZTEyNjYuanBn.jpg",
-    "https://img.locservice.fr/4uGDTthqJ0xJ2ryauDNOWX08zoscp2QEOgxQAIUJkPA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTVjZWNmNGYyMjk4/ZjQ1N2UwNWM0Nzcz/Y2NlNzQxZmJmZTBl/Yjg0NDcuanBn.jpg",
-    "https://img.locservice.fr/Uk8spzRA9-lRvcClA0JXHldVzqpelVSwlPMeint3qIE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjJkMmYtNTlh/OS03NWU4LTg5MGEt/NGRjNjFjNzFlY2Fm/LTE5NmE1Mzg3Zjhk/NDZkZjhhZDRjOGVk/Yzc0NzY5YzhkZWM5/MGMzODguanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Bordeaux - 653 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 41 m² 653 € Appartement T2 avec jardin à louer à Bordeaux 653 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (wid"
   },
   {
@@ -4904,25 +4756,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-10-09",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-12-12T04:37",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "bb8ac95bdffe",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/69708f2e2e9ed8fa1427d716/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ad63d4a143980e8e09973a9/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ad63d4e07728eb859616765/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ad63d513345a53feb53eab7/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ad63d553345a53feb53eabd/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/6ada0e87853181114df7ed83/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Domaine du Pinsan, proche rocade, résidence de 2009, 2e étage : séjour avec cuisine américaine, chambre, salle de bains, wc, terrasse, parking sécurisé en sous-sol. Secteur plus éloigné du tram D que le centre d'Eysines : trajet Omnes à confirmer."
   },
   {
@@ -4939,7 +4784,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -4956,7 +4801,6 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 750.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-02T07:20",
@@ -4989,7 +4833,7 @@
    "code_postal": "33600",
    "quartier": "Les Noës",
    "zone": "Pessac centre (tram B)",
-   "trajet_estime_min": 52,
+   "trajet_estime_min": 47,
    "trajet_verifie_min": null,
    "exterieur": "terrasse d'environ 8 m² et jardin d'environ 12 m²",
    "trajet_omnes_min": 47,
@@ -5004,7 +4848,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Omnes 47 min, Link 52 min"
+    "trajet vérifié Omnes 47 min"
    ],
    "points_a_verifier": [
     "loyer 748 € légèrement au dessus de 700 €"
@@ -5032,7 +4876,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 35,
@@ -5045,12 +4889,12 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-12-04T07:20",
    "vue_le": "2026-12-12T04:37",
@@ -5058,9 +4902,7 @@
    "contact": null,
    "signalee": null,
    "id": "bf5271bd3077",
-   "photos_urls": [
-    "https://img.locservice.fr/bEprkKveAutRryNTPmOzH6HaxjpJOjXTR8LUnfd7Hsk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNlYWMtNDZk/OS03YjRiLTg3YTUt/OGE1MjljZWU1OWYy/LTVmYWMwNTI3NzIy/MWMxYTk0OTJmNjYw/NDJjMDA2NjA5NjZk/NWI4NDkuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Lormont - 627 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Lormont Location Lormont Location appartement Lormont Location appartement 2 pièces Lormont Location appartement 41 m² 627 € Appartement T2 à louer à Lormont 627 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -5090,8 +4932,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet vérifié Omnes 35 min"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-02T10:20",
    "vue_le": "2026-12-12T04:37",
@@ -5099,14 +4943,7 @@
    "contact": "Foncia via LocService",
    "signalee": null,
    "id": "c0bd8b9efb27",
-   "photos_urls": [
-    "https://img.locservice.fr/QjbceMj3RHr1CbUDfXwGWhm3BSgXGy5jFkh4JEDPCcs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWU5MGU4NTIwZjlj/NGRmODY0NDYzMTdl/MTJiOTA5MjBlNDJj/MzIwZmQuanBn.jpg",
-    "https://img.locservice.fr/IYRHZ7yfLtg8ndxXjpdua9J7ndXCAb2TSlzPSdROnno/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWRiY2ZkZDk0ZGFl/MmUyYmUyYjFkZjFj/ZGIzOWQyYzUwMTE4/ZTZkZDUuanBn.jpg",
-    "https://img.locservice.fr/iRsOrN6g90en9whT_NYL2NX1Fu6NvhWG3y-yK5SNuOY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LTUxYjkyN2M1MDNj/ZmIzMzY4NDVjOGQ3/ZDVmMzFmM2FhZWJj/MDJkNmQuanBn.jpg",
-    "https://img.locservice.fr/_T3Hxfw9U4bLOsZuPVu4E9kQVsoLM92ua1iWEpreXlo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LTBlMmY0OWYzNzAx/OGY1MGE1ZmU1MDFm/MjQxOTIyNzAzM2Yx/NzQzM2IuanBn.jpg",
-    "https://img.locservice.fr/EDLy_VigNsx7UGpIrxU7IHxdLtTAttjQ54oHowYXNXs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LWM3YTgxM2NjNjBl/ZDk4NjUzNjEzZjdl/NmQ4YjkxNDkyODc3/NWQ0N2IuanBn.jpg",
-    "https://img.locservice.fr/Gf4s8Tym3Nmtl5PNvGybngfiQU5Dvh3osIwHDw1tanc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjM2MzItZTZh/Yi03MWU3LWI3NTMt/N2ZlNDQyNTE0NmEz/LTA3OGQxOWI3YmRl/ZTQ3MjdmMjg0Yjk4/MGRiZTk4YmIxYzE5/YjFhNDcuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Eysines - 600 € - 35 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Eysines Location Eysines Location appartement Eysines Location appartement 2 pièces Eysines Location appartement 35 m² 600 € Location appartement T2 à Eysines 600 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696p"
   },
   {
@@ -5123,7 +4960,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 25,
@@ -5136,11 +4973,10 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
+   "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "loyer 741.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé"
+    "loyer 741.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-04T07:20",
    "vue_le": "2026-12-12T04:37",
@@ -5171,7 +5007,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse et jardin",
    "trajet_omnes_min": 35,
@@ -5184,12 +5020,13 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-25",
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
     "loyer 740 € légèrement au dessus de 700 €",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:23",
    "vue_le": "2026-11-28T14:24",
@@ -5197,9 +5034,7 @@
    "contact": "Directe Location (frais de dossier 220 €)",
    "signalee": null,
    "id": "c1907a17f3bc",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/28/1d/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS05MDY4LTI2XzEuanBnPzIwMjYxMTI1MDUxNTA3_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 bon état, terrasse et jardin. Parking non mentionné."
   },
   {
@@ -5216,7 +5051,7 @@
    "code_postal": "33290",
    "quartier": null,
    "zone": "Blanquefort (tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 30,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 30,
@@ -5233,9 +5068,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [
     "loyer 750.0 € légèrement au dessus de 700 €",
-    "extérieur non précisé",
     "parking non précisé",
-    "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+    "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-13T14:52",
@@ -5267,7 +5101,7 @@
    "code_postal": "33150",
    "quartier": "Haut Cenon, secteur Cypressat",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 42,
+   "trajet_estime_min": 40,
    "trajet_verifie_min": null,
    "exterieur": "balcon donnant sur verdure",
    "trajet_omnes_min": 40,
@@ -5282,7 +5116,7 @@
    "publie_le": "2026-09-21",
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Link 42 min"
+    "trajet vérifié Omnes 40 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
@@ -5321,12 +5155,13 @@
    "meuble": null,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
     "loyer inconnu",
-    "surface inconnue",
-    "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+    "surface inconnue"
    ],
    "trouvee_le": "2026-11-17T07:23",
    "vue_le": "2026-11-17T07:23",
@@ -5351,7 +5186,7 @@
    "code_postal": "33130",
    "quartier": null,
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "Les + de cette location Stationnement possible Balcon ou terrasse Sans vis-à-vis Cuisine équipée Proximité transport",
    "trajet_omnes_min": 35,
@@ -5364,23 +5199,18 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "ca769047a1e2",
-   "photos_urls": [
-    "https://img.locservice.fr/Dpxyite3UB0egacwkfEY7f0aQxpAoMh9zk6E7WuK0Fc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNTQwMTU3LzAx/YTAzYzNhLWYzZWUt/N2VkMy1iYWYxLTgw/NTk5M2M2MzI5MQ.jpg",
-    "https://img.locservice.fr/h3sVj-yFm5JlmIGaU3aKr_Q1Ds1YcKDrAaINh5AZVZU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNTQwMTU3LzAx/YTAzYzNhLWY4NDIt/NzVkMS1iNWNjLTkw/ZjIyMmZiNmRiMA.jpg",
-    "https://img.locservice.fr/YYrJEnWWyCc9sHKu9qJQZIzblUB7GFANFP4lLhujJYI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNTQwMTU3LzAx/YTAzYzNiLTAzMDIt/NzY4My1iMTZiLWVk/YWMyOWRhYzIzNQ.jpg",
-    "https://img.locservice.fr/Miyz08IFETpEJg95MmTe0PPLuoxZzdOrTnAw0vhQfEM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNTQwMTU3LzAx/YTAzYzNiLTA3OGYt/N2NmZi1iOTQ1LTYx/NzZhYjI5MGFmOA.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement meublé à Bègles - 700 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bègles Location Bègles Location particulier Bègles Location appartement Bègles Location appartement particulier Bègles Location appartement 2 pièces Bègles Location appartement 50 m² 700 € Location app"
   },
   {
@@ -5397,7 +5227,7 @@
    "code_postal": "33400",
    "quartier": null,
    "zone": "Talence (proche tram B)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 32,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 32,
@@ -5410,22 +5240,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": "2026-10-01",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "extérieur non précisé",
-    "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 32 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T18:23",
    "vue_le": "2026-11-16T18:23",
    "expiree": true,
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "ce5abd9ade5b",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e8005bde530132ed441/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e801a20dc14194483e0/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Programme neuf : séjour avec cuisine, chambre, salle d'eau avec wc, place de parking. Eau non comprise, chauffage et eau chaude gaz individuel (Loi Pinel). Extérieur non mentionné dans l'annonce : à demander à l'agence."
   },
   {
@@ -5442,7 +5268,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "Un balcon et une terrasse de 6,24 m² de surface sont aussi présents pour",
    "trajet_omnes_min": 25,
@@ -5482,12 +5308,12 @@
    "ville": "Bordeaux",
    "code_postal": "33300",
    "quartier": null,
-   "zone": "Bordeaux Bassins à flot / Bacalan",
-   "trajet_estime_min": 28,
+   "zone": "Bordeaux Grand Parc",
+   "trajet_estime_min": 15,
    "trajet_verifie_min": null,
    "exterieur": "balcon 4,4 m²",
-   "trajet_omnes_min": 12,
-   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_min": 15,
+   "trajet_omnes_itineraire": "tram C (Cours du Médoc)",
    "trajet_omnes_verifie": false,
    "trajet_link_min": 28,
    "trajet_link_itineraire": "tram B puis tram D",
@@ -5526,7 +5352,7 @@
    "code_postal": "33300",
    "quartier": "Chartrons",
    "zone": "Bordeaux Chartrons / Jardin Public",
-   "trajet_estime_min": 20,
+   "trajet_estime_min": 15,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 15,
@@ -5567,7 +5393,7 @@
    "code_postal": "33130",
    "quartier": null,
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse de 28 m²",
    "trajet_omnes_min": 35,
@@ -5580,12 +5406,13 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-24",
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
    "points_a_verifier": [
     "loyer 725 € légèrement au dessus de 700 €",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-25T07:23",
    "vue_le": "2026-11-28T14:24",
@@ -5593,9 +5420,7 @@
    "contact": "Directe Location (frais de dossier 220 €)",
    "signalee": null,
    "id": "dee2489d3579",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/64/9d/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS0wMDk0LTIwXzEuanBnPzIwMjYxMTI0MTQxODEz_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 très bon état 40 m², terrasse 28 m², résidence avec interphone. Parking non mentionné."
   },
   {
@@ -5625,11 +5450,12 @@
    "meuble": false,
    "disponible": "2026-12-06",
    "publie_le": "2026-11-05",
-   "statut": "a_verifier",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
    "points_a_verifier": [
-    "parking non précisé",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-16T07:24",
    "vue_le": "2026-12-12T04:37",
@@ -5637,9 +5463,7 @@
    "contact": "Foncia, dossier sur foncia.com",
    "signalee": null,
    "id": "e1a2f403adb8",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/6aec922b82feb8cde6e81e62/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Résidence neuve (Loi Pinel) : séjour avec cuisine, chambre, salle d'eau, terrasse. Parking non mentionné dans l'annonce : à demander à l'agence."
   },
   {
@@ -5656,7 +5480,7 @@
    "code_postal": "33270",
    "quartier": "allée Francisco de Goya (secteur Dravemont probable, terminus tram A, à confirmer)",
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon",
    "trajet_omnes_min": 35,
@@ -5669,25 +5493,18 @@
    "meuble": false,
    "disponible": "libre de suite",
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-17T14:22",
    "vue_le": "2026-12-12T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "e2b311d176ab",
-   "photos_urls": [
-    "https://img.locservice.fr/Y6kEFsdE-zGRgYjf-4eYdEGiOnX531y8tnlRoh6GVuw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LWUxMzdjM2NmODRk/YzA0MGE2ODliN2Q5/ZjRiMDA4YjdiOTcw/NGE0NjEuanBn.jpg",
-    "https://img.locservice.fr/VAigThPuu4wz-z7iYDnexu7ss3bWFqMiFtH-UmjRfrE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LWU4ZmI2N2VhODZl/ZmNhNTgxYTA5Zjk4/NzIzMjEzNWQ1YmNj/YzBiYWUuanBn.jpg",
-    "https://img.locservice.fr/cGGEToPx3oGXlZlDAj20mxjII01ActYCVpRHZTHQN2k/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LTlhNmRmMjAyMzU5/MTk4NjhiMTY0MDgz/ZTU4N2MwMTM3NzFm/MWYyZGMuanBn.jpg",
-    "https://img.locservice.fr/_0kJTH6G3VNTQdk-Bpa9po3voO5In4a9C_Ej8ypl00k/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LTkwZmVhMWUyZDRm/YTVkMjZhZTU1ZWE1/YmQ4NDdhODQyZTU0/ZTk1ZDQuanBn.jpg",
-    "https://img.locservice.fr/9gmbmR0tRRVL9DDVo0tHkiO1Hz-6rCiW1rl-QqwThUc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LWQ3Y2Q1MjUzMTRh/NGNhZjgzYmRmODMx/YWVmOTFjNjllZjJm/OTk1NWMuanBn.jpg",
-    "https://img.locservice.fr/Z6YwA9STmGLYCYTn5yLXI-3R06t3l-2l-_1Ygwmq8qo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LTNlNDNkZWY1NWEx/ZTU5MzQ5ZDQ5Zjcy/ZjU4NzA0NGNkZmFk/ZDQ4MjIuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Floirac - 680 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Floirac Location Floirac Location appartement Floirac Location appartement 2 pièces Floirac Location appartement 44 m² 680 € Appartement T2 à louer à Floirac 680 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px"
   },
   {
@@ -5704,7 +5521,7 @@
    "code_postal": "33400",
    "quartier": null,
    "zone": "Talence (proche tram B)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 32,
    "trajet_verifie_min": null,
    "exterieur": "Les + de cette location Balcon ou terrasse Jardin Découvrez votre quartier Talence (33400) Dia",
    "trajet_omnes_min": 32,
@@ -5717,12 +5534,13 @@
    "meuble": true,
    "disponible": null,
    "publie_le": null,
-   "statut": "incomplete",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 32 min"
+   ],
    "points_a_verifier": [
     "loyer 750.0 € légèrement au dessus de 700 €",
-    "parking non précisé",
-    "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-28T07:21",
    "vue_le": "2026-12-12T04:37",
@@ -5730,14 +5548,7 @@
    "contact": null,
    "signalee": null,
    "id": "e3319bb12f62",
-   "photos_urls": [
-    "https://img.locservice.fr/PTmjVIjZ7ZnQYyQXec_MsjPVTVt483_8uBTQCzwbvEQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTQxZjQ0NmQwNWE2/MzM4ZDBiMmU3ZmE1/ZmYzYzUzMDI2MzBm/YTcxNDAuanBn.jpg",
-    "https://img.locservice.fr/4HbPhhmS9mD3XTQOlGJAHEWBhi3PozymtsOsMc8WG0Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTY4ODQ4M2Q1Yjdi/ZjE5NzI0ZTU3NzQz/ZjdlZGNmMGQ0YjU5/ODFlNzkuanBn.jpg",
-    "https://img.locservice.fr/occ4mJNZpIxNIUJz6J8-xCc6jdMpjNMzket6heomOJQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTFlNGI0MjcwMjBm/MTZjYjdmOTY4NmIz/NjdjMzBjZGExNmE1/YmI3NzEuanBn.jpg",
-    "https://img.locservice.fr/ZiMs65GZxccJVe7BdCLAALSlnHFI-2XnBKRLSxBYvqg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTIyNDE5MDRjYTgx/MzE3Y2QyOTU1Mjlj/ZDkyZWY3ZmYwOWRj/MDgwOGYuanBn.jpg",
-    "https://img.locservice.fr/u6QMgAPg0T7cZzO5Rh-3LOFPMfGQHY_7boBagxGigwU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LWZmOWU3YWQ4NjJj/NjZjNTEzYzUwMTQ2/OTQ3MWU2N2Y2YjZm/NDE1ZjQuanBn.jpg",
-    "https://img.locservice.fr/x2rhofs9AvnGMYpDsyWrqIv4o-Ly8nQaRlL6ysgT_zw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjIwYTEtZDU5/ZS03ZDM0LTgzNTIt/ZThlYjFkNGQ0Yjky/LTdhNzg2NGNkZmQw/YmZjYTM5MTc2YTFj/MWQwNGQ2NjJjODRj/YWU5YjkuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement meublé à Talence - 750 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Talence Location Talence Location appartement Talence Location appartement 2 pièces Talence Location appartement 44 m² 750 € Appartement T2 meublé avec jardin à louer à Talence 750 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552"
   },
   {
@@ -5754,7 +5565,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "balcon de 18,4 m²",
    "trajet_omnes_min": 35,
@@ -5767,20 +5578,18 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-18",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-25T07:23",
    "vue_le": "2026-11-25T07:23",
    "expiree": null,
    "contact": "Citya Burdigala",
    "signalee": null,
    "id": "e39fcd231ab9",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/0f/2c/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjIwNTA1XzE2MzUyMS04NDI1MDIxMTY1NTY2NDAyMTE3LmpwZz8yMDI2MTExODIwMTY1MQ_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "Lormont, T2 de 42,9 m² au 4e étage, séjour de 23 m², cuisine aménagée et équipée, balcon de 18,4 m², ascenseur, place de parking incluse. Proche écoles, transports et commerces. Infos tirées de la carte ParuVendu (fiche protégée par captcha)."
   },
   {
@@ -5799,7 +5608,7 @@
    "code_postal": "33310",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "6,9 m² de balcon offrent à cet appartement de l'espace supplémentaire bienvenu",
    "trajet_omnes_min": 35,
@@ -5812,11 +5621,11 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:36",
    "vue_le": "2026-11-29T10:24",
    "expiree": true,
@@ -5840,7 +5649,7 @@
    "code_postal": "33000",
    "quartier": null,
    "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
-   "trajet_estime_min": 28,
+   "trajet_estime_min": 25,
    "trajet_verifie_min": null,
    "exterieur": "t savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE ET RECENT + BALCON - BORDEAUX BASTIDE / AVENUE THIERS Appartement neuf T2 à Bordea",
    "trajet_omnes_min": 25,
@@ -5897,23 +5706,18 @@
    "meuble": false,
    "disponible": "immédiate",
    "publie_le": "2026-10-30",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-15T17:42",
    "vue_le": "2026-12-12T04:37",
    "expiree": true,
    "contact": "Foncia Bordeaux, 61 quai Lawton",
    "signalee": null,
    "id": "ec47dd102543",
-   "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e8030c52998e6b77e78/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80254e589269827fa9/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e8050bb3a0e2ac271be/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80deda02594841652d/1/1920/1024"
-   ],
+   "photos_urls": [],
    "description": "Résidence récente (2018), Loi Pinel : entrée, séjour avec cuisine, chambre, salle d'eau avec wc, balcon et parking. Chauffage au gaz. Quartier de Mérignac non précisé : trajet à confirmer."
   },
   {
@@ -5930,7 +5734,7 @@
    "code_postal": "33130",
    "quartier": null,
    "zone": "Bègles (proche tram C)",
-   "trajet_estime_min": 40,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "terrasse en rez-de-chaussée",
    "trajet_omnes_min": 35,
@@ -5943,20 +5747,18 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-26",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-26T14:22",
    "vue_le": "2026-11-26T14:22",
    "expiree": null,
    "contact": "Citya Immobilier Atlantis",
    "signalee": null,
    "id": "ee5a7555d98f",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/box.ics.fr/04/02/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNhcHR1cmVfZF9jcmFuXzIwMjYtMTEtMThfMTgxNzU1LTEwNjY4MjUwMzEwMTc3ODM1ODEzLmpwZz8yMDI2MTEyNjEyMDUxNw_rct?func=crop&w=1000&gravity=auto"
-   ],
+   "photos_urls": [],
    "description": "T2 récent en rez-de-chaussée, 46,5 m², salon de 24,4 m², cuisine aménagée, chambre, salle d'eau, terrasse, cellier et parking, résidence de standing. Infos tirées de la carte ParuVendu (fiche protégée par captcha)."
   },
   {
@@ -5973,7 +5775,7 @@
    "code_postal": "33600",
    "quartier": "Doyen Brus (tram B)",
    "zone": "Pessac centre (tram B)",
-   "trajet_estime_min": 42,
+   "trajet_estime_min": 38,
    "trajet_verifie_min": null,
    "exterieur": "balcon de 8,66 m² (4e et dernier étage, ascenseur)",
    "trajet_omnes_min": 38,
@@ -5988,7 +5790,7 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "trajet vérifié Link 42 min"
+    "trajet vérifié Omnes 38 min"
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-01T07:20",
@@ -6014,7 +5816,7 @@
    "code_postal": "33520",
    "quartier": null,
    "zone": "Bruges",
-   "trajet_estime_min": 30,
+   "trajet_estime_min": 22,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 22,
@@ -6033,7 +5835,6 @@
     "loyer inconnu",
     "nombre de pièces inconnu",
     "surface inconnue",
-    "extérieur non précisé",
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-15T17:35",
@@ -6059,7 +5860,7 @@
    "code_postal": "33150",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": "loggia",
    "trajet_omnes_min": 35,
@@ -6072,11 +5873,11 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-07",
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-22T18:20",
    "vue_le": "2026-11-22T18:20",
    "expiree": null,
@@ -6156,20 +5957,18 @@
    "meuble": false,
    "disponible": null,
    "publie_le": null,
-   "statut": "correspond",
-   "raisons_rejet": [],
-   "points_a_verifier": [
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
    ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
    "vue_le": "2026-11-24T07:23",
    "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "fac20ab1b55e",
-   "photos_urls": [
-    "https://img.locservice.fr/8endgg1eKYXL9F61vizljpYFUWbr4snAzvKDbU148cc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMzOWQtMDM4/My03Y2Y0LWEwOWIt/ZWY3NGQ2OTQyMGY0/LTNkN2U4ZGNhZDhk/ZDYwODQwNTc5MTJi/OWQ0NGQwMmE4MjE3/NmY5M2UuanBn.jpg"
-   ],
+   "photos_urls": [],
    "description": "Location appartement à Mérignac - 686 € - 48 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Mérignac Location Mérignac Location appartement Mérignac Location appartement 2 pièces Mérignac Location appartement 48 m² 686 € Appartement T2 à louer à Mérignac 686 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px)"
   },
   {
@@ -6201,12 +6000,10 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "33.69 m² < 35 m²"
+    "trajet estimé Omnes 38 min"
    ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "parking non précisé",
-    "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-20T14:21",
    "vue_le": "2026-11-20T14:22",
@@ -6231,7 +6028,7 @@
    "code_postal": "33000",
    "quartier": "Chartrons",
    "zone": "Bordeaux Chartrons / Jardin Public",
-   "trajet_estime_min": 15,
+   "trajet_estime_min": 10,
    "trajet_verifie_min": null,
    "exterieur": "terrasse de 6,72 m²",
    "trajet_omnes_min": 10,
@@ -6272,7 +6069,7 @@
    "code_postal": "33150",
    "quartier": null,
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
-   "trajet_estime_min": 38,
+   "trajet_estime_min": 35,
    "trajet_verifie_min": null,
    "exterieur": null,
    "trajet_omnes_min": 35,
@@ -6287,12 +6084,11 @@
    "publie_le": null,
    "statut": "rejetee",
    "raisons_rejet": [
-    "loyer 900 € > 750 €"
+    "loyer 900 € > 750 €",
+    "trajet estimé Omnes 35 min"
    ],
    "points_a_verifier": [
-    "extérieur non précisé",
-    "parking non précisé",
-    "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+    "parking non précisé"
    ],
    "trouvee_le": "2026-11-20T18:20",
    "vue_le": "2026-12-12T04:37",

@@ -5,10 +5,10 @@
   "tolerance_loyer_cc": 750,
   "pieces_min": 2,
   "pieces_max": 3,
-  "surface_min_m2": 35,
-  "exterieur_obligatoire": true,
+  "surface_min_m2": 20,
+  "exterieur_obligatoire": false,
   "parking_obligatoire": true,
-  "trajet_max_minutes": 40,
+  "trajet_max_minutes": 30,
   "lieux_de_travail": [
     {
       "nom": "Omnes",
@@ -18,16 +18,7 @@
         "Tram B Chartrons",
         "Tram C Cours du Médoc"
       ]
-    },
-    {
-      "nom": "Link",
-      "cle": "link",
-      "adresse": "127 rue de Turenne, 33000 Bordeaux",
-      "arrets_proches": [
-        "Tram D Croix de Seguey",
-        "Tram D Fondaudège Muséum"
-      ]
     }
   ],
-  "notes": "Exterieur = balcon, terrasse, loggia ou jardin. Parking = place, box ou garage (inclus ou en option au loyer, dans ce cas l'ajouter au total). Le trajet maximal s'applique aux DEUX trajets : Omnes (quai des Chartrons) et Link (rue de Turenne)."
+  "notes": "Logement pour une personne : T2 ou T3 (chambre séparée), 20 m² minimum. Parking obligatoire (place, box ou garage, inclus ou en option au loyer, dans ce cas l'ajouter au total). Extérieur (balcon, terrasse, loggia ou jardin) apprécié mais pas obligatoire. 30 minutes maximum en transports jusqu'au 136 quai des Chartrons."
 }

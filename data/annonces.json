@@ -15,15 +15,15 @@
         "https://www.123loger.com/location/uploads/properties/images/6985a286eca3/1f5963f06018ea9d79af10fafa489c47@1200x1050.webp"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 32 min"
       ],
-      "raisons_rejet": [],
       "site": "123loger",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 38,
       "titre": "T2 38 m² non meublé avec balcon et parking, Talence",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 32,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -59,7 +59,7 @@
       "statut": "correspond",
       "surface_m2": 47,
       "titre": "T2 47 m² au 3e étage avec balcon et parking, Bordeaux Carle Vernet",
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 28,
       "trajet_link_itineraire": "tram D direct de Carle Vernet à Croix de Seguey, environ 22 min plus marche (estimation réseau)",
       "trajet_link_itineraire_verifie": "tram D direct de Carle Vernet à Croix de Seguey, environ 22 min plus marche (estimation réseau)",
       "trajet_link_min": 30,
@@ -101,7 +101,7 @@
       "statut": "rejetee",
       "surface_m2": 44.8,
       "titre": "T2 44,8 m² rez-de-chaussée Bassin à Flot, balcon et parking",
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 15,
       "trajet_link_itineraire": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 30,
@@ -162,19 +162,18 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/03/9e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNhcHR1cmVfZF9jcmFuXzIwMjYtMTAtMjdfMTEwNzU4LTExNTAwMDkzOTA5MDM3Mjc3MTA2LmpwZz8yMDI2MTIwMjIwMTY0MA_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-12-02",
       "quartier": "Terres Neuves",
       "raisons_rejet": [
-        "loyer 759 € > 750 €"
+        "loyer 759 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "ParuVendu",
       "statut": "rejetee",
       "surface_m2": 46.5,
       "titre": "T2 46,5 m² 7e étage Terres Neuves, balcon et parking",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -207,14 +206,14 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 740.0 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "raisons_rejet": [],
       "site": "LocService",
       "statut": "a_verifier",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -240,14 +239,15 @@
       "photos": [],
       "pieces": 2,
       "points_a_verifier": [
-        "surface inconnue",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "surface inconnue"
       ],
       "publie_le": null,
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "RIB Immobilier",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": null,
       "titre": "T2 avec parking, Mérignac",
       "trajet_estime_min": 38,
@@ -277,13 +277,13 @@
       "points_a_verifier": [],
       "quartier": "La Gardette (limite Carbon-Blanc)",
       "raisons_rejet": [
-        "trajet vérifié Omnes 45 min, Link 50 min"
+        "trajet vérifié Omnes 45 min"
       ],
       "site": "Efficity",
       "statut": "rejetee",
       "surface_m2": 38.54,
       "titre": "T2 38,54 m² avec jardin, terrasse et parking",
-      "trajet_estime_min": 50,
+      "trajet_estime_min": 45,
       "trajet_link_itineraire": "estimation : tram A puis tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram A puis tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 50,
@@ -360,9 +360,11 @@
       "points_a_verifier": [],
       "publie_le": "2026-10-27",
       "quartier": "Eysines sud, limite Caudéran",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 35 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 41.05,
       "titre": "T2 41,05 m² dernier étage avec balcon de 9 m² et parking en sous-sol, Eysines",
       "trajet_estime_min": 35,
@@ -403,16 +405,15 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "quartier": "Nansouty",
       "raisons_rejet": [],
       "site": "ParuVendu",
-      "statut": "a_verifier",
+      "statut": "correspond",
       "surface_m2": 36.51,
       "titre": "T2 37 m² avec parking, Nansouty",
-      "trajet_estime_min": 33,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 33,
       "trajet_link_verifie": false,
@@ -445,7 +446,7 @@
       "statut": "correspond",
       "surface_m2": 41.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 22,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 30,
       "trajet_link_verifie": false,
@@ -471,7 +472,9 @@
       "parking": "place de parking",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [],
+      "points_a_verifier": [
+        "trajet estimé (Omnes ~30 min), à confirmer"
+      ],
       "quartier": "Caudéran",
       "raisons_rejet": [
         "loyer 790 € > 750 €"
@@ -556,17 +559,17 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e804c339c4d44b41ef6/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-29",
       "quartier": "Gare de Cenon / Pont Rouge",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 39.85,
       "titre": "T2 39,85 m² récent (2022) avec balcon et stationnement, Cenon gare",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -592,11 +595,10 @@
         "https://www.123loger.com/location/uploads/properties/images/69ed2305688a/8a5e857de7eaf73fc884c596bdc27d15@1200x1050.webp"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "raisons_rejet": [
-        "loyer 960 € > 750 €"
+        "loyer 960 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "123Loger",
       "statut": "rejetee",
@@ -632,16 +634,17 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 38.9,
       "titre": "T2 38,9 m² en rez-de-chaussée avec loggia (Floirac)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -670,15 +673,15 @@
         "https://img.locservice.fr/nyDZ1cOioLOc_39uEfuJLtxLPZ4Ll0uuGrQttvTleZs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0ZDItNDlj/My03ZjVkLTk0MDYt/OGQ2Mjk4ZGNhMDgw/LTZmOTk0ZGY1NGM2/NjEyODQwZmI4OTQ4/MGE3NjY5OWVjMzdl/NTQxM2YuanBn.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 44.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -703,13 +706,13 @@
       "pieces": 2,
       "points_a_verifier": [],
       "raisons_rejet": [
-        "trajet estimé Link 45 min"
+        "trajet estimé Omnes 40 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 47.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 45,
+      "trajet_estime_min": 40,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 45,
       "trajet_link_verifie": false,
@@ -738,14 +741,15 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 702.59 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "loyer 702.59 € légèrement au dessus de 700 €"
       ],
       "publie_le": "2026-11-07",
       "quartier": "Stade du Jard, résidence Brantôme",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "ParuVendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 45.03,
       "titre": "T2 meublé 45 m² rénové avec loggia et parking, Mérignac stade du Jard",
       "trajet_estime_min": 38,
@@ -781,15 +785,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "a_verifier",
       "surface_m2": 59.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -815,13 +818,11 @@
         "https://www.123loger.com/location/uploads/properties/images/6a523ac3b37b/322fbb936d1d03116992a4a9e5d45eb0@1200x1050.webp"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": "Centre",
       "raisons_rejet": [
         "loyer 810 € > 750 €",
-        "33 m² < 35 m²"
+        "trajet estimé Omnes 38 min"
       ],
       "site": "123Loger",
       "statut": "rejetee",
@@ -893,7 +894,7 @@
         "parking non précisé"
       ],
       "raisons_rejet": [
-        "trajet vérifié Omnes 55 min, Link 55 min"
+        "trajet vérifié Omnes 55 min"
       ],
       "site": "locservice",
       "statut": "rejetee",
@@ -933,17 +934,18 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 750 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "loyer 750 € légèrement au dessus de 700 €"
       ],
       "publie_le": "2026-11-16",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 45,
       "titre": "T2 45 m² rénové avec terrasse, cour privée et parking, Cenon (Directe Location)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -969,15 +971,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 728.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé"
+        "loyer 728.0 € légèrement au dessus de 700 €"
       ],
       "raisons_rejet": [],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "a_verifier",
       "surface_m2": 39.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -1003,13 +1004,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 745 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+        "loyer 745 € légèrement au dessus de 700 €"
       ],
       "publie_le": "2026-11-25",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 55.89,
       "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram D direct",
@@ -1039,15 +1041,15 @@
         "https://img.locservice.fr/zaN9pIYgOgyDI-gTRHySiW6q9lQGNxq4STI2UCOOvpQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDA4MTMvMDE4/ZjU0NjYtZWFiMi03/YjlhLWIxYTctYzI1/ZmFmNzA1YzQz.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1078,13 +1080,13 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+        "parking non précisé"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 46.0,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 35,
@@ -1113,18 +1115,17 @@
         "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5ed12c34-d77c-4a4c-8ffb-b3375b78b175--b55aa570-ecc8-4b78-9e31-008e4e5519ae.jpeg?p=estate-v2&amp;ci_url_encoded=1&amp;ci_sign=150e8138eeda17f464c97cf0581084cdbac4546d"
       ],
       "pieces": 3,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": "Haut Cenon",
       "raisons_rejet": [
-        "loyer 790 € > 750 €"
+        "loyer 790 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "orpi",
       "statut": "rejetee",
       "surface_m2": 62.38,
       "titre": "T3 meublé 62 m² avec balcon et stationnement, Haut Cenon",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1157,17 +1158,16 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [
-        "trajet estimé Omnes 50 min, Link 55 min"
+        "trajet estimé Omnes 50 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 37.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 55,
+      "trajet_estime_min": 50,
       "trajet_link_itineraire": "bus puis tram",
       "trajet_link_min": 55,
       "trajet_link_verifie": false,
@@ -1194,13 +1194,12 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/fa/c2/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTBfMDAwNy0zMjYzNTA3ODQ3NzY3NzkzMzc5LmpwZz8yMDI2MTIwMjIwMTY0MA_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-12-02",
       "quartier": null,
       "raisons_rejet": [
-        "loyer 758 € > 750 €"
+        "loyer 758 € > 750 €",
+        "trajet estimé Omnes 38 min"
       ],
       "site": "ParuVendu",
       "statut": "rejetee",
@@ -1238,7 +1237,7 @@
       "statut": "a_verifier",
       "surface_m2": 37.0,
       "titre": "T2 37 m² en rez-de-chaussée avec terrasse, jardin privatif et parking (Bordeaux, Bassins à flot / Chartrons)",
-      "trajet_estime_min": 25,
+      "trajet_estime_min": 15,
       "trajet_link_itineraire": "tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)",
       "trajet_link_itineraire_verifie": "tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)",
       "trajet_link_min": 25,
@@ -1278,7 +1277,7 @@
       "statut": "a_verifier",
       "surface_m2": 47.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 35,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 35,
@@ -1320,7 +1319,7 @@
       "statut": "a_verifier",
       "surface_m2": 45.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -1345,18 +1344,17 @@
       "parking": "place de parking",
       "photos": [],
       "pieces": 3,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": "Mussonville",
       "raisons_rejet": [
-        "loyer 844.31 € > 750 €"
+        "loyer 844.31 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "Square Habitat",
       "statut": "rejetee",
       "surface_m2": 65.19,
       "titre": "T3 65 m² Bègles Mussonville, balcon et parking",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -1390,16 +1388,15 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "publie_le": "2026-11-05",
       "quartier": "Nansouty",
       "raisons_rejet": [],
       "site": "Foncia",
-      "statut": "a_verifier",
+      "statut": "correspond",
       "surface_m2": 39.72,
-      "trajet_estime_min": 33,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 33,
       "trajet_link_verifie": false,
@@ -1426,7 +1423,6 @@
       "pieces": 3,
       "points_a_verifier": [
         "loyer 729.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -1434,7 +1430,7 @@
       "statut": "incomplete",
       "surface_m2": 59.0,
       "titre": "Appartement T3 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -1463,17 +1459,17 @@
         "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/17/03/LzY5NDUzOC81NTk1ODc4NjAvcGhvdG9zLzEuanBnPzIwMjYxMTEzMDcyMDM4_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-13",
       "quartier": "Morlette / gare de Cenon",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 41.81,
       "titre": "T2 41,81 m² avec terrasse de 7,69 m² et parking, Cenon (tram A Morlette)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1501,17 +1497,17 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/43/3e/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUJBTENPTi02Nzc4OTkxNDY1OTI0NjUyMzMwLmpwZz8yMDI2MTExNTIwMTU1NA_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-15",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 45,
       "titre": "T2 45 m² au 2e étage avec balcon et parking, Lormont",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1541,17 +1537,17 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e80aeac99c478469ad1/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-04",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 43.3,
       "titre": "T2 43,3 m² au 1er étage avec balcon et parking, Lormont",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1586,8 +1582,8 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 731 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
-        "parking non précisé"
+        "parking non précisé",
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "publie_le": "2026-11-10",
       "quartier": "Caudéran (33200)",
@@ -1627,14 +1623,15 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "surface inconnue",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "surface inconnue"
       ],
       "publie_le": "2026-11-16",
       "quartier": "Peychotte",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "ParuVendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": null,
       "titre": "T2 avec balcon et parking sécurisé, Mérignac Peychotte (Directe Location)",
       "trajet_estime_min": 38,
@@ -1662,15 +1659,13 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/6d/cd/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTEtLTI2MzA0ODU0MjU4NTc1NDIyNTUuanBnPzIwMjYxMTI3MTE0NTE4_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé"
-      ],
+      "points_a_verifier": [],
       "publie_le": null,
       "raisons_rejet": [],
       "site": "paruvendu",
-      "statut": "a_verifier",
+      "statut": "correspond",
       "surface_m2": 39.2,
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 22,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 30,
       "trajet_link_verifie": false,
@@ -1704,13 +1699,13 @@
       "points_a_verifier": [],
       "quartier": "Château Pichon",
       "raisons_rejet": [
-        "trajet vérifié Omnes 50 min, Link 55 min"
+        "trajet vérifié Omnes 50 min"
       ],
       "site": "locservice",
       "statut": "rejetee",
       "surface_m2": 39.46,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 55,
+      "trajet_estime_min": 50,
       "trajet_link_itineraire": "estimation : bus 22 puis tram vers le centre et changement pour le tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : bus 22 puis tram vers le centre et changement pour le tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 55,
@@ -1748,7 +1743,7 @@
       "statut": "correspond",
       "surface_m2": 35.21,
       "titre": "T2 35,2 m² avec balcon de 6,9 m² et parking extérieur, près du tram Saint-Nicolas (Bordeaux, Citya)",
-      "trajet_estime_min": 32,
+      "trajet_estime_min": 27,
       "trajet_link_itineraire": "tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)",
       "trajet_link_itineraire_verifie": "tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation)",
       "trajet_link_min": 32,
@@ -1784,16 +1779,16 @@
         "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/df/47/L29mZmljZTEyL2FqcGltbV8yMDA2MjMxMTIxL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi82LzEvNy82LzIvNy8zLzQvNjE3NjI3MzRiLmpwZz9EQVRFTUFKPTI3LzExLzIwMjYtMTI6MDk6MTMmMjAyNjExMjgwNzU4MzY_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 43,
       "titre": "T2 43 m² résidence récente, balcon et parking, Lormont",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1823,16 +1818,16 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 40.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -1900,14 +1895,14 @@
         "https://storage.fonciamillenium.net/thumbnail/6ae30d1e959e2bf0bf4e4be3/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-28",
       "quartier": "Les Eyquems",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 40.31,
       "titre": "T2 40,31 m² avec balcon et parking en sous-sol, Mérignac Les Eyquems",
       "trajet_estime_min": 38,
@@ -1947,9 +1942,11 @@
         "loyer 710.0 € légèrement au dessus de 700 €"
       ],
       "quartier": "Pellegrin (proche CHU)",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 33 min"
+      ],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 50.0,
       "titre": "T2 50 m² proche CHU, balcon et parking",
       "trajet_estime_min": 33,
@@ -1981,17 +1978,16 @@
       "photos": [],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [
-        "trajet estimé Omnes 50 min, Link 55 min"
+        "trajet estimé Omnes 50 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 36.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 55,
+      "trajet_estime_min": 50,
       "trajet_link_itineraire": "bus puis tram",
       "trajet_link_min": 55,
       "trajet_link_verifie": false,
@@ -2021,17 +2017,17 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e80f2e4ac577729cdcc/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-09-24",
       "quartier": "La Ramade",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 38.4,
       "titre": "T2 38,4 m² avec balcon et parking en sous-sol, Lormont La Ramade",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2056,16 +2052,17 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 731 € légèrement au dessus de 700 €",
-        "surface inconnue",
-        "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+        "surface inconnue"
       ],
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 32 min"
+      ],
       "site": "guy-hoquet",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": null,
       "titre": "T2 avec balcon et place de parking, résidence sécurisée (Talence)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 32,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2095,12 +2092,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 35 min"
+      ],
       "site": "locservice",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 38,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 40,
@@ -2133,17 +2132,17 @@
         "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/d5/83/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8wLzgvMi80NjU1ODA4MmEuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wNDowMTowNiYyMDI2MTExMzA3MjExOA_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-13",
       "quartier": "Rue Pauly",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 50.84,
       "titre": "T2 50,84 m² au dernier étage avec balcon et parking privatif, Bègles rue Pauly",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -2176,8 +2175,7 @@
       ],
       "pieces": 3,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "publie_le": "2026-10-27",
       "raisons_rejet": [
@@ -2187,7 +2185,7 @@
       "statut": "rejetee",
       "surface_m2": 49.45,
       "titre": "T3 49 m² Blanquefort, parking",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -2213,13 +2211,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "parking non précisé",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "publie_le": "2026-11-24",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "paruvendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 47.95,
       "trajet_estime_min": 38,
       "trajet_link_itineraire": "tram A puis tram D ou bus",
@@ -2246,18 +2245,17 @@
         "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/04/5b/L2JpZW5zLzM0MjYxODIzL3g2YjA2MDY1Yjk0MjQ2PzIwMjYxMTI1MDc1NDAx_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-25",
       "quartier": "Cenon gare",
       "raisons_rejet": [
-        "loyer 751 € > 750 €"
+        "loyer 751 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "paruvendu",
       "statut": "rejetee",
       "surface_m2": 42,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2302,7 +2300,7 @@
       "statut": "incomplete",
       "surface_m2": 41.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -2330,17 +2328,17 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/59/f1/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUxBVVJFQS0xODM3Mzg3NzIwNTgwODM4NjcwOC5qcGc_MjAyNjExMDUyMDE2NTQ_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-05",
       "quartier": "Gravières",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 40.5,
       "titre": "T2 40,5 m² au 4e étage avec balcon et parking intérieur, Lormont (tram A Gravières)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2371,7 +2369,6 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 715.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -2379,7 +2376,7 @@
       "statut": "incomplete",
       "surface_m2": 43.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -2408,15 +2405,15 @@
         "https://img.locservice.fr/p2ZkDYtBosQrYWWN_hUtpMmsNKLXugaWEJ-2TFtEuXc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWM4NzEtMDMx/Zi03N2U5LThiMGIt/YmMxZWE3N2ZkMmYz/LTMxZGY5NDI5YmNm/N2QzMmFhNzBkZmU5/MmFkZjU4YjU4OGEy/OTYyNDIuanBn.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 43.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2444,12 +2441,14 @@
       "pieces": 2,
       "points_a_verifier": [],
       "quartier": "Belcier / Gare Saint-Jean, rue Léon Jouhaux (près du boulevard Jean-Jacques Bosc)",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 35 min"
+      ],
       "site": "locservice",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 45.0,
       "titre": "T2 45 m² avec terrasse de 14,8 m² et parking, résidence Le Parc de Richelieu (Bordeaux Belcier)",
-      "trajet_estime_min": 39,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey, environ 13 min de marche au total (estimation, à la limite)",
       "trajet_link_itineraire_verifie": "tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey, environ 13 min de marche au total (estimation, à la limite)",
       "trajet_link_min": 39,
@@ -2480,13 +2479,13 @@
       "pieces": 2,
       "points_a_verifier": [],
       "raisons_rejet": [
-        "trajet estimé Omnes 50 min, Link 55 min"
+        "trajet estimé Omnes 50 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 44.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 55,
+      "trajet_estime_min": 50,
       "trajet_link_itineraire": "bus puis tram",
       "trajet_link_min": 55,
       "trajet_link_verifie": false,
@@ -2516,15 +2515,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 706.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé"
+        "loyer 706.0 € légèrement au dessus de 700 €"
       ],
       "raisons_rejet": [],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "a_verifier",
       "surface_m2": 41.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -2555,13 +2553,13 @@
       "publie_le": "2026-12-03",
       "quartier": null,
       "raisons_rejet": [
-        "trajet vérifié Omnes 55 min, Link 60 min"
+        "trajet vérifié Omnes 55 min"
       ],
       "site": "ParuVendu",
       "statut": "rejetee",
       "surface_m2": 42.4,
       "titre": "T2 42,4 m² résidence neuve, balcon et parking",
-      "trajet_estime_min": 60,
+      "trajet_estime_min": 55,
       "trajet_link_itineraire": "estimation : car ou TER puis deux trams",
       "trajet_link_itineraire_verifie": "estimation : car ou TER puis deux trams",
       "trajet_link_min": 60,
@@ -2601,7 +2599,7 @@
       "points_a_verifier": [
         "loyer 723 € légèrement au dessus de 700 €",
         "parking non précisé",
-        "trajets estimés (Omnes ~30 min, Link ~33 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "quartier": "Nansouty",
       "raisons_rejet": [],
@@ -2609,7 +2607,7 @@
       "statut": "incomplete",
       "surface_m2": 42.39,
       "titre": "T2 meublé 42 m² avec terrasse, Nansouty",
-      "trajet_estime_min": 33,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 33,
       "trajet_link_verifie": false,
@@ -2633,13 +2631,12 @@
       "parking": "Une place de parking aérienne",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 40.0,
       "titre": "Appartement T2 meublé à louer",
       "trajet_estime_min": 35,
@@ -2670,16 +2667,15 @@
         "https://www.squarehabitat.fr/medias/biens/m/5dacc6ac-84c3-4f69-8560-4d20c9aa037d.webp"
       ],
       "pieces": 3,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "raisons_rejet": [
-        "loyer 790 € > 750 €"
+        "loyer 790 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "squarehabitat",
       "statut": "rejetee",
       "surface_m2": 63.21,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2708,12 +2704,13 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 720.0 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "loyer 720.0 € légèrement au dessus de 700 €"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 47.0,
       "titre": "Appartement T2 meublé à louer",
       "trajet_estime_min": 38,
@@ -2741,15 +2738,15 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/8c/2b/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjEwNzIyXzEwNTIwMi01MjQzMjMxMzkyOTUxODQ5Mzk2LmpwZz8yMDI2MTEyNzExNDM1Nw_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-27",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 41,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -2776,12 +2773,14 @@
       "pieces": 2,
       "points_a_verifier": [],
       "quartier": "Terres Neuves / Belcier, rue Léon Jouhaux, résidence Le Parc de Richelieu",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 35 min"
+      ],
       "site": "locservice",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 46.0,
       "titre": "T2 46 m² avec terrasse et parking extérieur, résidence Le Parc de Richelieu (Bordeaux Terres Neuves / Belcier)",
-      "trajet_estime_min": 39,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation, à la limite)",
       "trajet_link_itineraire_verifie": "tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey (estimation, à la limite)",
       "trajet_link_min": 39,
@@ -2815,14 +2814,14 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e80bb8ea657f61b925a/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-14",
       "quartier": "Mérignac Soleil",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 42.46,
       "titre": "T2 42,46 m² en RDC avec terrasse et parking, Mérignac Soleil",
       "trajet_estime_min": 38,
@@ -2853,13 +2852,13 @@
         "loyer 750.0 € légèrement au dessus de 700 €"
       ],
       "raisons_rejet": [
-        "trajet estimé Link 45 min"
+        "trajet estimé Omnes 40 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 50.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 45,
+      "trajet_estime_min": 40,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 45,
       "trajet_link_verifie": false,
@@ -2887,7 +2886,7 @@
       "pieces": 2,
       "points_a_verifier": [],
       "raisons_rejet": [
-        "trajet vérifié Omnes 50 min, Link 45 min"
+        "trajet vérifié Omnes 50 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
@@ -2926,8 +2925,7 @@
       ],
       "pieces": 3,
       "points_a_verifier": [
-        "loyer 710.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé"
+        "loyer 710.0 € légèrement au dessus de 700 €"
       ],
       "raisons_rejet": [
         "commune hors zone de trajet"
@@ -2963,12 +2961,13 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 707.0 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+        "loyer 707.0 € légèrement au dessus de 700 €"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 43.0,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 35,
@@ -3005,13 +3004,13 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/f3/fb/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR18wNTk0LTE4MDA4ODM4NDM0NTA1OTk0MTM4LmpwZz8yMDI2MTEyODExNTMxMQ_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 39.64,
       "titre": "T2 40 m² avec balcon et parking, Eysines",
       "trajet_estime_min": 35,
@@ -3045,7 +3044,7 @@
       "site": "paruvendu",
       "statut": "correspond",
       "surface_m2": 41.57,
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 22,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 30,
       "trajet_link_verifie": false,
@@ -3073,20 +3072,17 @@
         "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/246f05b3-2844-4d74-aec2-021c24cdc066--a8677f93-54ac-4da0-9fb9-c0344db48577.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": "Bas Floirac",
       "raisons_rejet": [
         "loyer 760 € > 750 €",
-        "32.37 m² < 35 m²"
+        "trajet estimé Omnes 35 min"
       ],
       "site": "Orpi",
       "statut": "rejetee",
       "surface_m2": 32.37,
       "titre": "T2 meublé 32 m² Bas Floirac, parking",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -3111,7 +3107,6 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 742.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -3119,7 +3114,7 @@
       "statut": "incomplete",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -3156,7 +3151,7 @@
       "statut": "a_verifier",
       "surface_m2": 45,
       "titre": "T2 45 m² Chartrons avec balcon et parking",
-      "trajet_estime_min": 15,
+      "trajet_estime_min": 10,
       "trajet_link_itineraire": "à pied ou bus",
       "trajet_link_min": 15,
       "trajet_link_verifie": false,
@@ -3188,13 +3183,12 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 720.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé"
+        "loyer 720.0 € légèrement au dessus de 700 €"
       ],
       "quartier": "Rue de Canolle, résidence Lescure (Saint-Augustin)",
       "raisons_rejet": [],
       "site": "locservice",
-      "statut": "incomplete",
+      "statut": "a_verifier",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 15,
@@ -3223,15 +3217,13 @@
         "https://img.locservice.fr/8uJ8krV8C4gazZfwhCJ6BWhMhjWUoxbaST5mCEjRX7k/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWE0N2YtZWMw/Ni03MTI2LTlkZTIt/NmNkYzM5MjY4MWVl/LTUzOWY3YTdjZTZh/YmY4MzFjZjRlMjJh/NmJlODJjY2E5ZTVi/MWM4ZDMuanBn.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé"
-      ],
+      "points_a_verifier": [],
       "raisons_rejet": [],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "correspond",
       "surface_m2": 45.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 22,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 30,
       "trajet_link_verifie": false,
@@ -3263,7 +3255,7 @@
       "statut": "a_verifier",
       "surface_m2": 37.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -3295,16 +3287,16 @@
         "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/ee/18/L29mZmljZTEyL2F2YW50aV8wNzA3MjAyMS9jYXRhbG9nL2ltYWdlcy9wcl9wLzQvNi81LzUvOC8yLzEvMy80NjU1ODIxM2YuanBnP0RBVEVNQUo9MjMvMDMvMjAyNS0wMzo0NjoxOSYyMDI2MTIwNjA4NDcxOA_rct?func=crop&w=1024&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 45.5,
       "titre": "T2 45,5 m² avec loggia et parking en sous-sol, résidence sécurisée (Floirac)",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -3366,7 +3358,9 @@
         "https://www.squarehabitat.fr/medias/biens/m/06232849-65de-45ff-80c5-53c12bb95322.webp"
       ],
       "pieces": 2,
-      "points_a_verifier": [],
+      "points_a_verifier": [
+        "trajet estimé (Omnes ~30 min), à confirmer"
+      ],
       "quartier": "Caudéran",
       "raisons_rejet": [
         "loyer 751.6 € > 750 €"
@@ -3401,14 +3395,15 @@
       "photos": [],
       "pieces": 2,
       "points_a_verifier": [
-        "surface inconnue",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "surface inconnue"
       ],
       "publie_le": null,
       "quartier": "Capeyron",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "Capifrance",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": null,
       "titre": "T2 avec balcon et parking, résidence sécurisée, Mérignac Capeyron",
       "trajet_estime_min": 38,
@@ -3443,13 +3438,13 @@
       "points_a_verifier": [],
       "quartier": "Parc Sourreil",
       "raisons_rejet": [
-        "trajet vérifié Omnes 48 min, Link 55 min"
+        "trajet vérifié Omnes 48 min"
       ],
       "site": "Square Habitat",
       "statut": "rejetee",
       "surface_m2": 36.96,
       "titre": "T2 36,96 m² 1er étage, balcon et parking, résidence avec piscine",
-      "trajet_estime_min": 55,
+      "trajet_estime_min": 48,
       "trajet_link_itineraire": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram C jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 55,
@@ -3480,7 +3475,9 @@
         "https://www.123loger.com/location/uploads/properties/images/6a44d1a79573/7a52e53e66f7d8aeebaaf2507a932956@1200x1050.webp"
       ],
       "pieces": 2,
-      "points_a_verifier": [],
+      "points_a_verifier": [
+        "trajet estimé (Omnes ~30 min), à confirmer"
+      ],
       "quartier": "Caudéran",
       "raisons_rejet": [
         "loyer 850 € > 750 €"
@@ -3514,18 +3511,16 @@
       "parking": "place de parking privative",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé"
-      ],
+      "points_a_verifier": [],
       "quartier": "proche pôle universitaire",
       "raisons_rejet": [
-        "trajet estimé Link 45 min"
+        "trajet estimé Omnes 40 min"
       ],
       "site": "Square Habitat",
       "statut": "rejetee",
       "surface_m2": 35,
       "titre": "T2 35 m² Pessac proche université, parking",
-      "trajet_estime_min": 45,
+      "trajet_estime_min": 40,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 45,
       "trajet_link_verifie": false,
@@ -3559,7 +3554,6 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 713.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -3567,7 +3561,7 @@
       "statut": "incomplete",
       "surface_m2": 44.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -3596,17 +3590,18 @@
       ],
       "pieces": 3,
       "points_a_verifier": [
-        "loyer 748 € légèrement au dessus de 700 €",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "loyer 748 € légèrement au dessus de 700 €"
       ],
       "publie_le": "2026-10-26",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "ParuVendu",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 56,
       "titre": "T3 56 m² au 2e étage avec balcon et parking, Cenon",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -3630,16 +3625,15 @@
       "parking": "e des services tels qu'une salle de fitness, une laverie ainsi qu'un parking",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 32 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 39.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 32,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -3665,7 +3659,6 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 730.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -3673,7 +3666,7 @@
       "statut": "incomplete",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -3709,9 +3702,11 @@
       "pieces": 2,
       "points_a_verifier": [],
       "quartier": "Pellegrin (proche CHU)",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 33 min"
+      ],
       "site": "locservice",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 41,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 33,
@@ -3792,14 +3787,14 @@
         "https://storage.fonciamillenium.net/thumbnail/6ada0e87853181114df7ed83/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-09",
       "quartier": "Domaine du Pinsan",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 43.45,
       "titre": "T2 43,45 m² avec terrasse et parking sécurisé, Eysines Pinsan",
       "trajet_estime_min": 35,
@@ -3834,7 +3829,6 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 750.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "raisons_rejet": [],
@@ -3842,7 +3836,7 @@
       "statut": "incomplete",
       "surface_m2": 38.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -3875,13 +3869,13 @@
       ],
       "quartier": "Les Noës",
       "raisons_rejet": [
-        "trajet vérifié Omnes 47 min, Link 52 min"
+        "trajet vérifié Omnes 47 min"
       ],
       "site": "Bien'ici",
       "statut": "rejetee",
       "surface_m2": 56.37,
       "titre": "T2 56 m² rez-de-jardin, terrasse, jardin et parking",
-      "trajet_estime_min": 52,
+      "trajet_estime_min": 47,
       "trajet_link_itineraire": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 52,
@@ -3911,16 +3905,16 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 41.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -3954,9 +3948,11 @@
       ],
       "pieces": 2,
       "points_a_verifier": [],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet vérifié Omnes 35 min"
+      ],
       "site": "locservice",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 35,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 35,
@@ -3993,15 +3989,14 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "loyer 741.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé"
+        "loyer 741.0 € légèrement au dessus de 700 €"
       ],
       "raisons_rejet": [],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "a_verifier",
       "surface_m2": 41.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -4031,15 +4026,16 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 740 € légèrement au dessus de 700 €",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "publie_le": "2026-11-25",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 36,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4073,16 +4069,15 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 750.0 € légèrement au dessus de 700 €",
-        "extérieur non précisé",
         "parking non précisé",
-        "trajets estimés (Omnes ~30 min, Link ~40 min), à confirmer"
+        "trajet estimé (Omnes ~30 min), à confirmer"
       ],
       "raisons_rejet": [],
       "site": "LocService",
       "statut": "incomplete",
       "surface_m2": 40.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 30,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -4126,13 +4121,13 @@
       "publie_le": "2026-09-21",
       "quartier": "Haut Cenon, secteur Cypressat",
       "raisons_rejet": [
-        "trajet vérifié Link 42 min"
+        "trajet vérifié Omnes 40 min"
       ],
       "site": "Foncia",
       "statut": "rejetee",
       "surface_m2": 41.23,
       "titre": "T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon",
-      "trajet_estime_min": 42,
+      "trajet_estime_min": 40,
       "trajet_link_itineraire": "10 min à pied jusqu'au tram A Palmer, tram A jusqu'à Porte de Bourgogne puis tram D jusqu'à Croix de Seguey",
       "trajet_link_itineraire_verifie": "10 min à pied jusqu'au tram A Palmer, tram A jusqu'à Porte de Bourgogne puis tram D jusqu'à Croix de Seguey",
       "trajet_link_min": 42,
@@ -4163,14 +4158,15 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer inconnu",
-        "surface inconnue",
-        "trajets estimés (Omnes ~35 min, Link ~25 min), à confirmer"
+        "surface inconnue"
       ],
       "publie_le": null,
       "quartier": "limite Bordeaux Caudéran",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "Dolce Immo",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": null,
       "titre": "T2 lumineux avec terrasse et parking, résidence récente, Eysines limite Caudéran",
       "trajet_estime_min": 35,
@@ -4201,15 +4197,15 @@
         "https://img.locservice.fr/Miyz08IFETpEJg95MmTe0PPLuoxZzdOrTnAw0vhQfEM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNTQwMTU3LzAx/YTAzYzNiLTA3OGYt/N2NmZi1iOTQ1LTYx/NzZhYjI5MGFmOA.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 50.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -4239,18 +4235,17 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e801a20dc14194483e0/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "extérieur non précisé",
-        "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-01",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 32 min"
+      ],
       "site": "Foncia",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 41.75,
       "titre": "T2 41,75 m² programme neuf avec parking, Talence",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 32,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4282,7 +4277,7 @@
       "statut": "a_verifier",
       "surface_m2": 43.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -4320,18 +4315,18 @@
       "statut": "a_verifier",
       "surface_m2": 46,
       "titre": "T2 46 m² au 1er étage avec balcon et place de stationnement, Bordeaux 33300",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 15,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
-      "trajet_omnes_itineraire": "tram B direct",
-      "trajet_omnes_min": 12,
+      "trajet_omnes_itineraire": "tram C (Cours du Médoc)",
+      "trajet_omnes_min": 15,
       "trajet_omnes_verifie": false,
       "trouvee_le": "2026-11-16T14:28",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297103108A1KILHAP000",
       "ville": "Bordeaux",
       "vue_le": "2026-11-16T14:28",
-      "zone": "Bordeaux Bassins à flot / Bacalan"
+      "zone": "Bordeaux Grand Parc"
     },
     "dcceccae7aa6": {
       "charges": null,
@@ -4355,7 +4350,7 @@
       "statut": "correspond",
       "surface_m2": 55.4,
       "titre": "T2 55 m² avec balcon et garage, Chartrons",
-      "trajet_estime_min": 20,
+      "trajet_estime_min": 15,
       "trajet_link_itineraire": "tram B puis tram D ou à pied, 20 min environ",
       "trajet_link_itineraire_verifie": "tram B puis tram D ou à pied, 20 min environ",
       "trajet_link_min": 20,
@@ -4387,15 +4382,16 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 725 € légèrement au dessus de 700 €",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
+        "parking non précisé"
       ],
       "publie_le": "2026-11-24",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 40,
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -4425,14 +4421,15 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "parking non précisé",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "publie_le": "2026-11-05",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "Foncia",
-      "statut": "a_verifier",
+      "statut": "rejetee",
       "surface_m2": 41.5,
       "titre": "T2 41,5 m² résidence neuve avec terrasse, Mérignac",
       "trajet_estime_min": 38,
@@ -4467,16 +4464,16 @@
         "https://img.locservice.fr/Z6YwA9STmGLYCYTn5yLXI-3R06t3l-2l-_1Ygwmq8qo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWU5MmEtMTAy/Zi03ZDFkLWJhZGEt/YWEzZWIxMGU4ZGRk/LTNlNDNkZWY1NWEx/ZTU5MzQ5ZDQ5Zjcy/ZjU4NzA0NGNkZmFk/ZDQ4MjIuanBn.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "quartier": "allée Francisco de Goya (secteur Dravemont probable, terminus tram A, à confirmer)",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 44.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4510,15 +4507,16 @@
       "pieces": 2,
       "points_a_verifier": [
         "loyer 750.0 € légèrement au dessus de 700 €",
-        "parking non précisé",
-        "trajets estimés (Omnes ~32 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 32 min"
+      ],
       "site": "LocService",
-      "statut": "incomplete",
+      "statut": "rejetee",
       "surface_m2": 44.0,
       "titre": "Appartement T2 meublé à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 32,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4545,16 +4543,16 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/0f/2c/L2NpdF9DSVRZQV9CRUxWSUFCT1JERUFVWF90aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTIwMjIwNTA1XzE2MzUyMS04NDI1MDIxMTY1NTY2NDAyMTE3LmpwZz8yMDI2MTExODIwMTY1MQ_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-18",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 42.9,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4581,15 +4579,15 @@
       "parking": "s : parmi les emplacements disponibles dans l'immeuble, une place de parking est réservée pour l'appartement",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 42.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4624,7 +4622,7 @@
       "statut": "incomplete",
       "surface_m2": 44.0,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 28,
+      "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram B puis tram D",
       "trajet_link_min": 28,
       "trajet_link_verifie": false,
@@ -4656,14 +4654,14 @@
         "https://storage.fonciamillenium.net/thumbnail/64850e80deda02594841652d/1/1920/1024"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-10-30",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
       "site": "Foncia",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 46.49,
       "titre": "T2 46,49 m² résidence récente avec balcon et parking, Mérignac",
       "trajet_estime_min": 38,
@@ -4691,15 +4689,15 @@
         "https://img.paruvendu.fr/media_ext/box.ics.fr/04/02/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUNhcHR1cmVfZF9jcmFuXzIwMjYtMTEtMThfMTgxNzU1LTEwNjY4MjUwMzEwMTc3ODM1ODEzLmpwZz8yMDI2MTEyNjEyMDUxNw_rct?func=crop&w=1000&gravity=auto"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~40 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-26",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "paruvendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 46.5,
-      "trajet_estime_min": 40,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram C puis tram D",
       "trajet_link_min": 40,
       "trajet_link_verifie": false,
@@ -4729,13 +4727,13 @@
       "points_a_verifier": [],
       "quartier": "Doyen Brus (tram B)",
       "raisons_rejet": [
-        "trajet vérifié Link 42 min"
+        "trajet vérifié Omnes 38 min"
       ],
       "site": "locservice",
       "statut": "rejetee",
       "surface_m2": 40.26,
       "titre": "Appartement T2 à louer",
-      "trajet_estime_min": 42,
+      "trajet_estime_min": 38,
       "trajet_link_itineraire": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey, 5 min à pied",
       "trajet_link_itineraire_verifie": "estimation : tram B jusqu'à Quinconces puis tram D jusqu'à Croix de Seguey, 5 min à pied",
       "trajet_link_min": 42,
@@ -4766,7 +4764,6 @@
         "loyer inconnu",
         "nombre de pièces inconnu",
         "surface inconnue",
-        "extérieur non précisé",
         "parking non précisé"
       ],
       "quartier": null,
@@ -4776,7 +4773,7 @@
       "statut": "incomplete",
       "surface_m2": null,
       "titre": "Appartement à louer à Bruges (signalé à la main)",
-      "trajet_estime_min": 30,
+      "trajet_estime_min": 22,
       "trajet_link_itineraire": "tram C puis bus",
       "trajet_link_min": 30,
       "trajet_link_verifie": false,
@@ -4803,16 +4800,16 @@
       "parking": "parking",
       "photos": [],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
-      ],
+      "points_a_verifier": [],
       "publie_le": "2026-11-07",
       "quartier": null,
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
       "site": "PAP",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 40,
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,
@@ -4877,12 +4874,12 @@
         "https://img.locservice.fr/8endgg1eKYXL9F61vizljpYFUWbr4snAzvKDbU148cc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMWMzOWQtMDM4/My03Y2Y0LWEwOWIt/ZWY3NGQ2OTQyMGY0/LTNkN2U4ZGNhZDhk/ZDYwODQwNTc5MTJi/OWQ0NGQwMmE4MjE3/NmY5M2UuanBn.jpg"
       ],
       "pieces": 2,
-      "points_a_verifier": [
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
       ],
-      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 48.0,
       "titre": "Appartement T2 à louer",
       "trajet_estime_min": 38,
@@ -4916,12 +4913,10 @@
       ],
       "pieces": 2,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "parking non précisé",
-        "trajets estimés (Omnes ~38 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "raisons_rejet": [
-        "33.69 m² < 35 m²"
+        "trajet estimé Omnes 38 min"
       ],
       "site": "Foncia",
       "statut": "rejetee",
@@ -4963,7 +4958,7 @@
       "statut": "rejetee",
       "surface_m2": 43,
       "titre": "T2 meublé 43 m² près des Chartrons, terrasse et parking",
-      "trajet_estime_min": 15,
+      "trajet_estime_min": 10,
       "trajet_link_itineraire": "à pied ou bus",
       "trajet_link_min": 15,
       "trajet_link_verifie": false,
@@ -4995,18 +4990,17 @@
       ],
       "pieces": 3,
       "points_a_verifier": [
-        "extérieur non précisé",
-        "parking non précisé",
-        "trajets estimés (Omnes ~35 min, Link ~38 min), à confirmer"
+        "parking non précisé"
       ],
       "raisons_rejet": [
-        "loyer 900 € > 750 €"
+        "loyer 900 € > 750 €",
+        "trajet estimé Omnes 35 min"
       ],
       "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 81.64,
       "titre": "Appartement T3 meublé à louer",
-      "trajet_estime_min": 38,
+      "trajet_estime_min": 35,
       "trajet_link_itineraire": "tram A puis tram D",
       "trajet_link_min": 38,
       "trajet_link_verifie": false,

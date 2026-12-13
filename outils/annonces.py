@@ -95,20 +95,25 @@ def evaluer(a):
     elif s < c["surface_min_m2"]:
         raisons.append(f"{s} m² < {c['surface_min_m2']} m²")
 
-    for champ, libelle in (("exterieur", "extérieur"), ("parking", "parking")):
+    champs = [("parking", "parking", c.get("parking_obligatoire", True)),
+              ("exterieur", "extérieur", c.get("exterieur_obligatoire", True))]
+    for champ, libelle, obligatoire in champs:
+        if not obligatoire:
+            continue
         v = a.get(champ)
         if v in (None, "", "inconnu"):
             manques.append(f"{libelle} non précisé")
         elif v is False or normaliser(str(v)) in ("non", "aucun", "false"):
-            manques.append(f"sans {libelle}")
+            raisons.append(f"sans {libelle}")
 
     notes = []
     z = zone_de(a)
     a["zone"] = z["nom"] if z else None
     cps_connus = {cp for zone in ZONES for cp in zone["codes_postaux"]}
-    noms = {"omnes": "Omnes", "link": "Link"}
+    lieux = [(l["cle"], l["nom"]) for l in c["lieux_de_travail"]]
+    noms = dict(lieux)
     trajets, verifies = {}, True
-    for p in ("omnes", "link"):
+    for p, _ in lieux:
         verifie = a.get(f"trajet_{p}_verifie_min") or a.get("trajet_verifie_min")
         estime = (z.get(p) or {}).get("minutes") if z else None
         a[f"trajet_{p}_min"] = verifie or estime
@@ -120,14 +125,14 @@ def evaluer(a):
     a["trajet_estime_min"] = max(connus) if connus else None
     if not connus and z is None and a.get("code_postal") and str(a["code_postal"]) not in cps_connus:
         raisons.append("commune hors zone de trajet")
-    elif len(connus) < 2:
+    elif len(connus) < len(lieux):
         manques.append("trajet à vérifier")
     else:
         trop = [f"{noms[p]} {m} min" for p, m in trajets.items() if m > c["trajet_max_minutes"]]
         if trop:
             raisons.append(("trajet vérifié " if verifies else "trajet estimé ") + ", ".join(trop))
-        elif not verifies and max(connus) > 30:
-            notes.append(f"trajets estimés (Omnes ~{trajets['omnes']} min, Link ~{trajets['link']} min), à confirmer")
+        elif not verifies and max(connus) > c["trajet_max_minutes"] - 5:
+            notes.append("trajet estimé (" + ", ".join(f"{noms[p]} ~{m} min" for p, m in trajets.items()) + "), à confirmer")
 
     if raisons:
         statut = "rejetee"
@@ -204,8 +209,7 @@ def bloc(a, nouveau):
         f"- Loyer total : **{f(a.get('loyer_total'), ' €')}** (CC, parking inclus si en supplément)",
         f"- Surface : {f(a.get('surface_m2'), ' m²')}, {f(a.get('pieces'))} pièce(s)",
         f"- Localisation : {f(a.get('ville'))} {a.get('code_postal') or ''} {('(' + a['quartier'] + ')') if a.get('quartier') else ''}".rstrip(),
-        f"- Trajet Omnes (quai des Chartrons) : {f(a.get('trajet_omnes_min'), ' min')}, {a.get('trajet_omnes_itineraire') or 'itinéraire à vérifier'}",
-        f"- Trajet Link (rue de Turenne) : {f(a.get('trajet_link_min'), ' min')}, {a.get('trajet_link_itineraire') or 'itinéraire à vérifier'}",
+        f"- Trajet jusqu'au quai des Chartrons : {f(a.get('trajet_omnes_min'), ' min')}, {a.get('trajet_omnes_itineraire') or 'itinéraire à vérifier'}",
         f"- Extérieur : {f(a.get('exterieur'))}",
         f"- Parking : {f(a.get('parking'))}",
         f"- Disponible : {f(a.get('disponible'))}, publiée le {f(a.get('publie_le'))}",
@@ -240,8 +244,8 @@ def rapport():
         "## Critères\n",
         f"- Location, loyer charges comprises max {c['loyer_max_cc']} € (tolérance {c['tolerance_loyer_cc']} €)",
         f"- T{c['pieces_min']} ou T{c['pieces_max']}, {c['surface_min_m2']} m² minimum",
-        "- Extérieur (balcon, terrasse, jardin) et parking",
-        f"- Max {c['trajet_max_minutes']} min en transports pour chacun : Omnes (136 quai des Chartrons) et Link (127 rue de Turenne)\n",
+        "- Parking obligatoire" + (", extérieur obligatoire" if c.get("exterieur_obligatoire") else ", extérieur apprécié mais pas obligatoire"),
+        f"- Max {c['trajet_max_minutes']} min en transports jusqu'au 136 quai des Chartrons\n",
     ]
     for titre, statut in sections:
         liste = sorted([a for a in actives if a.get("statut") == statut], key=tri)

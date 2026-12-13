@@ -1,5 +1,5 @@
 {
-  "_description": "Temps de trajet porte à porte estimés en transports TBM (tram, bus, marche) aux heures de pointe, pour chaque personne : Omnes (136 quai des Chartrons, tram B Chartrons, tram C Cours du Médoc) et Link (127 rue de Turenne, tram D Croix de Seguey ou Fondaudège Muséum). 'minutes' = le plus long des deux. Valeurs indicatives : vérifier les cas 'limite' sur infotbm.com.",
+  "_description": "Temps de trajet porte à porte estimés en transports TBM (tram, bus, marche) aux heures de pointe jusqu'au 136 quai des Chartrons (tram B Chartrons, tram C Cours du Médoc). 'minutes' = ce trajet. Valeurs indicatives : vérifier les cas 'limite' sur infotbm.com.",
   "zones": [
     {
       "nom": "Bordeaux Chartrons / Jardin Public",
@@ -7,7 +7,7 @@
         "33300",
         "33000"
       ],
-      "minutes": 15,
+      "minutes": 10,
       "statut": "ok",
       "omnes": {
         "minutes": 10,
@@ -55,7 +55,7 @@
       "codes_postaux": [
         "33000"
       ],
-      "minutes": 18,
+      "minutes": 15,
       "statut": "ok",
       "omnes": {
         "minutes": 15,
@@ -71,7 +71,7 @@
       "codes_postaux": [
         "33300"
       ],
-      "minutes": 28,
+      "minutes": 12,
       "statut": "ok",
       "omnes": {
         "minutes": 12,
@@ -88,7 +88,7 @@
         "33200"
       ],
       "minutes": 30,
-      "statut": "ok",
+      "statut": "limite",
       "omnes": {
         "minutes": 30,
         "itineraire": "bus Lianes puis tram"
@@ -104,7 +104,7 @@
         "33800",
         "33000"
       ],
-      "minutes": 28,
+      "minutes": 25,
       "statut": "ok",
       "omnes": {
         "minutes": 25,
@@ -120,7 +120,7 @@
       "codes_postaux": [
         "33100"
       ],
-      "minutes": 28,
+      "minutes": 25,
       "statut": "ok",
       "omnes": {
         "minutes": 25,
@@ -136,7 +136,7 @@
       "codes_postaux": [
         "33800"
       ],
-      "minutes": 33,
+      "minutes": 30,
       "statut": "limite",
       "omnes": {
         "minutes": 30,
@@ -168,7 +168,7 @@
       "codes_postaux": [
         "33520"
       ],
-      "minutes": 30,
+      "minutes": 22,
       "statut": "ok",
       "omnes": {
         "minutes": 22,
@@ -185,7 +185,7 @@
         "33320"
       ],
       "minutes": 35,
-      "statut": "limite",
+      "statut": "trop_loin",
       "omnes": {
         "minutes": 35,
         "itineraire": "tram D puis tram C"
@@ -200,8 +200,8 @@
       "codes_postaux": [
         "33400"
       ],
-      "minutes": 38,
-      "statut": "limite",
+      "minutes": 32,
+      "statut": "trop_loin",
       "omnes": {
         "minutes": 32,
         "itineraire": "tram B direct"
@@ -217,7 +217,7 @@
         "33700"
       ],
       "minutes": 38,
-      "statut": "limite",
+      "statut": "trop_loin",
       "omnes": {
         "minutes": 38,
         "itineraire": "tram A puis tram B"
@@ -232,8 +232,8 @@
       "codes_postaux": [
         "33130"
       ],
-      "minutes": 40,
-      "statut": "limite",
+      "minutes": 35,
+      "statut": "trop_loin",
       "omnes": {
         "minutes": 35,
         "itineraire": "tram C direct (Cours du Médoc)"
@@ -250,8 +250,8 @@
         "33310",
         "33270"
       ],
-      "minutes": 38,
-      "statut": "limite",
+      "minutes": 35,
+      "statut": "trop_loin",
       "omnes": {
         "minutes": 35,
         "itineraire": "tram A puis tram B"
@@ -266,7 +266,7 @@
       "codes_postaux": [
         "33290"
       ],
-      "minutes": 40,
+      "minutes": 30,
       "statut": "limite",
       "omnes": {
         "minutes": 30,
@@ -282,7 +282,7 @@
       "codes_postaux": [
         "33600"
       ],
-      "minutes": 45,
+      "minutes": 40,
       "statut": "trop_loin",
       "omnes": {
         "minutes": 40,
@@ -316,7 +316,7 @@
         "33140",
         "33170"
       ],
-      "minutes": 55,
+      "minutes": 50,
       "statut": "trop_loin",
       "omnes": {
         "minutes": 50,
@@ -335,7 +335,7 @@
         "33370",
         "33560"
       ],
-      "minutes": 55,
+      "minutes": 50,
       "statut": "trop_loin",
       "omnes": {
         "minutes": 50,

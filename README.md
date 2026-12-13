@@ -13,12 +13,10 @@ Voir [rapports/DERNIER.md](rapports/DERNIER.md). Chaque exécution ajoute aussi 
 ## Critères actuels
 
 - Location, 700 € charges comprises maximum (les annonces jusqu'à 750 € sont signalées à part)
-- T2 ou T3, 35 m² minimum
-- Extérieur obligatoire : balcon, terrasse, loggia ou jardin
+- T2 ou T3 (chambre séparée), 20 m² minimum
 - Parking obligatoire : place, box ou garage
-- Bordeaux et métropole, à 40 minutes maximum en transports en commun pour chacun :
-  - Omnes : 136 quai des Chartrons, Bordeaux
-  - Link : 127 rue de Turenne, Bordeaux
+- Extérieur apprécié mais pas obligatoire
+- 30 minutes maximum en transports en commun jusqu'au 136 quai des Chartrons, Bordeaux
 
 Pour modifier un critère, éditer `config/criteres.json`. Les temps de trajet estimés par commune sont dans `config/zones.json`.
 

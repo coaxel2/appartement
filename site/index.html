@@ -213,7 +213,7 @@ dt, dd { padding: 9px 0; border-bottom: 1px solid var(--line); }
 dt { color: var(--muted); }
 dd { margin: 0; min-width: 0; overflow-wrap: anywhere; color: var(--fg-2); }
 dd .clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.trajets { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.trajets { display: grid; grid-template-columns: 1fr; gap: 8px; }
 .tj { background: var(--elev); border-radius: var(--r-md); padding: 10px 12px; display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .tj .who { font-size: 12px; color: var(--muted); font-weight: 600; display: flex; align-items: center; gap: 6px; }
 .tj .who::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
@@ -309,8 +309,8 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
     </div>
     <div class="lieux" id="lieux"></div>
     <details>
-      <summary>Temps de trajet par secteur, pour Omnes et Link</summary>
-      <div class="tbl-wrap"><table id="zones"><thead><tr><th>Secteur</th><th>Omnes</th><th>Link</th><th>Verdict</th></tr></thead><tbody></tbody></table></div>
+      <summary>Temps de trajet par secteur jusqu'aux Chartrons</summary>
+      <div class="tbl-wrap"><table id="zones"><thead><tr><th>Secteur</th><th>Trajet</th><th>Verdict</th></tr></thead><tbody></tbody></table></div>
     </details>
     <details>
       <summary>Sites surveillés</summary>
@@ -338,8 +338,6 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
           <option value="loyer">Loyer croissant</option>
           <option value="surface">Surface décroissante</option>
           <option value="trajet">Trajet le plus court (les deux)</option>
-          <option value="omnes">Trajet Omnes le plus court</option>
-          <option value="link">Trajet Link le plus court</option>
           <option value="recent">Plus récentes</option>
         </select>
       </label>
@@ -393,13 +391,13 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
       ["Surface", (k.surface_min_m2 || "?") + " m²", "minimum"],
       ["Extérieur", k.exterieur_obligatoire ? "Obligatoire" : "Souhaité", "balcon, terrasse, loggia ou jardin"],
       ["Parking", k.parking_obligatoire ? "Obligatoire" : "Souhaité", "place, box ou garage"],
-      ["Trajet", (k.trajet_max_minutes || "?") + " min", "max en transports, pour Omnes et pour Link"],
+      ["Trajet", (k.trajet_max_minutes || "?") + " min", "max en transports jusqu'aux Chartrons"],
     ];
     $("crit-grid").innerHTML = items.map(i => `<div class="crit"><span class="lbl">${esc(i[0])}</span><span class="val">${esc(i[1])}</span><span class="det">${esc(i[2])}</span></div>`).join("");
     $("lieux").innerHTML = (k.lieux_de_travail || []).map(l => `<div class="lieu"><span class="pin">${esc((l.nom || "?").slice(0, 1))}</span><div><b>${esc(l.nom || "")} · ${esc(l.adresse)}</b><small>Arrêts proches : ${esc((l.arrets_proches || []).join(", "))}</small></div></div>`).join("");
     const verdict = { ok: "Dans la limite", limite: "Limite, à confirmer", trop_loin: "Trop loin" };
     const cel = t => t ? `<b class="num">${esc(t.minutes)} min</b><small>${esc(t.itineraire || "")}</small>` : "?";
-    $("zones").querySelector("tbody").innerHTML = (c.zones || []).map(z => `<tr><td>${esc(z.nom)}<small>${esc((z.codes_postaux || []).join(", "))}</small></td><td>${cel(z.omnes)}</td><td>${cel(z.link)}</td><td>${esc(verdict[z.statut] || z.statut)}</td></tr>`).join("");
+    $("zones").querySelector("tbody").innerHTML = (c.zones || []).map(z => `<tr><td>${esc(z.nom)}<small>${esc((z.codes_postaux || []).join(", "))}</small></td><td>${cel(z.omnes)}</td><td>${esc(verdict[z.statut] || z.statut)}</td></tr>`).join("");
     $("sites").innerHTML = (c.sites || []).map(s => `<span class="chip ${s.lecture_directe ? "direct" : ""}"><span class="dot"></span>${esc(s.nom)}</span>`).join("");
     if (c.mise_a_jour) {
       const d = new Date(c.mise_a_jour);
@@ -410,11 +408,11 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
   function renderLiens() {
     const k = (state.config && state.config.criteres) || {};
     const max = k.loyer_max_cc || 700, surf = k.surface_min_m2 || 35, pmin = k.pieces_min || 2, pmax = k.pieces_max || 3;
-    const lbcVilles = ["Bordeaux_33000", "Le Bouscat_33110", "Bruges_33520", "Talence_33400", "Mérignac_33700", "Bègles_33130", "Eysines_33320", "Cenon_33150", "Lormont_33310", "Floirac_33270", "Blanquefort_33290"].join(",");
-    const insee = [330063, 330069, 330075, 330522, 330281, 330039, 330162, 330119, 330249, 330167, 330056];
+    const lbcVilles = ["Bordeaux_33000", "Le Bouscat_33110", "Bruges_33520", "Blanquefort_33290"].join(",");
+    const insee = [330063, 330069, 330075, 330056];
     const liens = [
-      ["Leboncoin", "location, prix, surface, pièces, 11 communes", `https://www.leboncoin.fr/recherche?category=10&real_estate_type=2&locations=${encodeURIComponent(lbcVilles)}&price=min-${max}&square=${surf}-max&rooms=${pmin}-${pmax}`],
-      ["SeLoger", "location, prix, surface, pièces, 11 communes", `https://www.seloger.com/list.htm?projects=1&types=1&places=${encodeURIComponent("[" + insee.map(ci => '{"ci":' + ci + "}").join("|") + "]")}&price=NaN%2F${max}&surface=${surf}%2FNaN&rooms=${pmin}%2C${pmax}&enterprise=0&qsVersion=1.0`],
+      ["Leboncoin", "location, prix, surface, pièces, 4 communes", `https://www.leboncoin.fr/recherche?category=10&real_estate_type=2&locations=${encodeURIComponent(lbcVilles)}&price=min-${max}&square=${surf}-max&rooms=${pmin}-${pmax}`],
+      ["SeLoger", "location, prix, surface, pièces, 4 communes", `https://www.seloger.com/list.htm?projects=1&types=1&places=${encodeURIComponent("[" + insee.map(ci => '{"ci":' + ci + "}").join("|") + "]")}&price=NaN%2F${max}&surface=${surf}%2FNaN&rooms=${pmin}%2C${pmax}&enterprise=0&qsVersion=1.0`],
       ["PAP", "locations d'appartements à Bordeaux", "https://www.pap.fr/annonce/locations-appartement-bordeaux-33-g43588"],
       ["PAP Bruges", "locations d'appartements à Bruges", "https://www.pap.fr/annonce/locations-appartement-bruges-33520-g20129"],
       ["Bien'ici", "location, prix, surface, Bordeaux", `https://www.bienici.com/recherche/location/bordeaux-33000/appartement?prix-max=${max}&surface-min=${surf}`],
@@ -513,7 +511,7 @@ footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line)
       <div class="body">
         <div class="prix"><span class="eur">${eur(a.loyer_total)} <small>/ mois CC</small></span><span class="meta">${a.surface_m2 ? Math.round(a.surface_m2) + " m²" : "? m²"} · T${esc(a.pieces || "?")}${a.meuble ? " meublé" : ""}</span></div>
         <div class="lieu-l">${esc(a.ville || "Commune inconnue")} <small>${esc(a.code_postal || "")}${a.quartier ? " · " + esc(a.quartier) : ""}</small></div>
-        <div class="trajets">${blocTrajet(a, "omnes", "Omnes")}${blocTrajet(a, "link", "Link")}</div>
+        <div class="trajets">${blocTrajet(a, "omnes", "Trajet jusqu'aux Chartrons")}</div>
         <dl>
           <dt>Extérieur</dt><dd><span class="clamp">${esc(oui(a.exterieur))}</span></dd>
           <dt>Parking</dt><dd><span class="clamp">${esc(oui(a.parking))}</span></dd>

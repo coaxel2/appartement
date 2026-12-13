@@ -18,8 +18,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 CRITERES = json.loads((RACINE / "config" / "criteres.json").read_text(encoding="utf-8"))
-COMMUNES = ["bordeaux", "le-bouscat", "bruges", "talence", "merignac", "begles", "eysines",
-            "cenon", "lormont", "floirac", "blanquefort", "pessac"]
+COMMUNES = ["bordeaux", "le-bouscat", "bruges", "blanquefort"]
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 

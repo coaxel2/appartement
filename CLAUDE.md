@@ -12,7 +12,7 @@ Ce dépôt est piloté par une tâche planifiée Claude. A chaque exécution, Cl
 ## Fichiers
 
 - `config/criteres.json` : critères de recherche (source de vérité, les lire à chaque exécution).
-- `config/zones.json` : temps de trajet estimés par commune ou quartier vers les deux lieux de travail.
+- `config/zones.json` : temps de trajet estimés par commune ou quartier jusqu'au quai des Chartrons.
 - `config/sites.json` : sites à couvrir, requêtes types, communes à balayer.
 - `config/a_ajouter.md` : annonces signalées à la main par l'utilisateur, à traiter en priorité.
 - `data/annonces.json` : toutes les annonces déjà vues (ne pas éditer à la main, passer par l'outil).
@@ -42,10 +42,10 @@ Viser une dizaine d'étapes par exécution, pas davantage.
 3. Recherche large avec WebSearch : pour chaque site de `config/sites.json` et chaque commune de la liste, combiner les requêtes types (au moins 25 requêtes au total, en variant T2 / T3, balcon / terrasse / jardin, parking / garage, et en ajoutant le mois en cours pour favoriser les annonces récentes). Ajouter quelques requêtes sans site imposé pour découvrir d'autres sources (agences locales, sites de particuliers, résidences).
 4. Ecarter tout de suite les résultats manifestement hors critères (vente, colocation, loyer nettement trop élevé, studio, commune trop éloignée).
 5. Pour chaque candidat restant non présent dans `data/annonces.json` : ouvrir la page avec WebFetch (ou `curl` si WebFetch échoue) et extraire loyer, charges, surface, pièces, adresse ou quartier, extérieur, parking, disponibilité, date de publication, toutes les URLs de photos, contact. Si la page est inaccessible (site protégé par un anti robot comme Leboncoin, SeLoger, PAP), utiliser uniquement les informations de l'extrait de recherche et laisser les champs inconnus à null. Ne jamais contourner une protection anti robot, un captcha ou une API non publique.
-6. Trajets : on est deux. Omnes travaille au 136 quai des Chartrons (tram B Chartrons, tram C Cours du Médoc) et Link au 127 rue de Turenne (tram D Croix de Seguey ou Fondaudège Muséum). Chaque trajet doit faire 40 minutes maximum. Les estimations par secteur sont dans `config/zones.json`. Pour les annonces en zone `limite` ou hors table, établir le trajet réel de chacun (recherche web d'itinéraire TBM ou connaissance du réseau), renseigner `ville`, `quartier` et `code_postal` le plus précisément possible, puis noter `trajet_omnes_verifie_min`, `trajet_omnes_itineraire_verifie`, `trajet_link_verifie_min` et `trajet_link_itineraire_verifie` (ex. "tram C direct, 6 min à pied").
+6. Trajet : une seule personne, qui travaille au 136 quai des Chartrons (tram B Chartrons, tram C Cours du Médoc). Le trajet doit faire 30 minutes maximum. Les estimations par secteur sont dans `config/zones.json`. Pour les annonces en zone `limite` ou hors table, établir le trajet réel (recherche web d'itinéraire TBM ou connaissance du réseau), renseigner `ville`, `quartier` et `code_postal` le plus précisément possible, puis noter `trajet_omnes_verifie_min` et `trajet_omnes_itineraire_verifie` (ex. "tram B direct, 6 min à pied").
 7. Ecrire les annonces dans un fichier JSON temporaire (liste d'objets au format décrit en tête de `outils/annonces.py`) puis lancer `python3 outils/annonces.py ajouter <fichier>`.
 8. Si une annonce déjà connue n'existe plus (page 404 ou mention louée), la marquer `"expiree": true` en la réajoutant avec ce champ.
 8 bis. Lancer `python3 outils/photos.py` : il complète les photos des annonces lisibles (Foncia, LocService, og:image) et marque comme expirées les fiches retirées.
 9. Lancer `python3 outils/annonces.py rapport`.
 10. Commit des fichiers `data/`, `rapports/`, `config/a_ajouter.md` et `site/donnees.json` avec un message du type `Recherche du AAAA-MM-JJ : N nouvelles annonces pertinentes`, puis push. Ensuite lancer `python3 outils/statut.py fin --resume "..."`.
-11. Terminer par un résumé court : nombre d'annonces nouvelles qui correspondent, les 3 meilleures avec lien, loyer, surface, ville, trajet Omnes et trajet Link, et une photo chacune.
+11. Terminer par un résumé court : nombre d'annonces nouvelles qui correspondent, les 3 meilleures avec lien, loyer, surface, ville, trajet jusqu'aux Chartrons, et une photo chacune.
