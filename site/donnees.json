@@ -482,13 +482,13 @@
   "stats": {
    "total": 131,
    "par_statut": {
-    "rejetee": 92,
-    "correspond": 11,
+    "rejetee": 93,
+    "correspond": 10,
     "a_verifier": 14,
     "incomplete": 14
    }
   },
-  "mise_a_jour": "2026-12-13T01:59"
+  "mise_a_jour": "2026-12-13T02:03"
  },
  "annonces": [
   {
@@ -615,7 +615,7 @@
    "description": "T2 de 45 m² en rez-de-chaussée au Bassin à Flot (construction 2005) : pièce à vivre avec cuisine aménagée, salle de bain avec WC, chambre donnant sur un balcon, place de parking. Disponible immédiatement. Zone d'encadrement des loyers. Honoraires 582,40 €. Square Habitat, réf. C2C.96424."
   },
   {
-   "titre": null,
+   "titre": "Chambre en colocation 580 € CC, Le Bouscat",
    "site": "paruvendu",
    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296806741A1KILHAP000",
    "autres_urls": null,
@@ -623,7 +623,7 @@
    "loyer_cc": 580,
    "charges": null,
    "surface_m2": 70,
-   "pieces": 3,
+   "pieces": 1,
    "ville": "Le Bouscat",
    "code_postal": "33110",
    "quartier": null,
@@ -641,19 +641,19 @@
    "meuble": null,
    "disponible": null,
    "publie_le": "2026-11-25",
-   "statut": "correspond",
-   "raisons_rejet": [],
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "1 pièce(s)"
+   ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T10:22",
-   "vue_le": "2026-11-25T10:22",
+   "vue_le": "2026-12-13T02:02",
    "expiree": null,
    "contact": "Directe Location (service payant, frais de dossier 220 €)",
    "signalee": null,
    "id": "056b6a73bd97",
-   "photos_urls": [
-    "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/68/b6/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS0wMDEwLTI2XzEuanBnPzIwMjYxMTI1MDk0MTMy_rct?func=crop&w=1000&gravity=auto"
-   ],
-   "description": "T3 très bon état 70 m², balcon, parking, entrée, salon, cuisine aménagée, 2 chambres. Caution 2 mois. Loyer très bas pour le secteur : prudence, publiée par un service de mise en relation payant. Aussi en ligne sous la référence 1296803531."
+   "photos_urls": [],
+   "description": "Chambre dans un appartement de 100 m² en colocation, avec balcon et parking. 580 € charges comprises."
   },
   {
    "titre": "T2 46,5 m² 7e étage Terres Neuves, balcon et parking",
@@ -863,8 +863,8 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-21T07:20",
-   "vue_le": "2026-12-12T04:37",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Citya Burdigala, 05 57 14 30 73",
    "signalee": null,
    "id": "0a5421e327ba",
@@ -947,8 +947,8 @@
     "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-29T07:22",
-   "vue_le": "2026-11-29T07:22",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Citya Immobilier Atlantis (via ParuVendu)",
    "signalee": null,
    "id": "0d56999e2845",
@@ -1376,8 +1376,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-21T07:19",
-   "vue_le": "2026-12-02T18:20",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "195530fbdb43",
@@ -2064,8 +2064,8 @@
     "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-24T18:22",
-   "vue_le": "2026-11-24T18:23",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Foncia, dossier en ligne",
    "signalee": null,
    "id": "374920658a80",
@@ -2280,8 +2280,8 @@
     "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-19T07:21",
-   "vue_le": "2026-11-19T07:22",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "4312f492bd3e",
@@ -2369,8 +2369,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-27T14:22",
-   "vue_le": "2026-11-27T14:22",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Citya Lanaverre",
    "signalee": null,
    "id": "476e228fa842",
@@ -2581,8 +2581,8 @@
     "trajet à vérifier"
    ],
    "trouvee_le": "2026-11-25T10:22",
-   "vue_le": "2026-11-25T10:22",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Directe Location (frais de dossier 220 €)",
    "signalee": null,
    "id": "4f9a4bf26c8f",
@@ -3050,8 +3050,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-26T07:20",
-   "vue_le": "2026-12-12T04:37",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "ERA Bordeaux Rive Droite",
    "signalee": null,
    "id": "74c7cc7c481c",
@@ -3140,8 +3140,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-17T07:20",
-   "vue_le": "2026-11-30T14:25",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "799c184db56b",
@@ -3312,8 +3312,8 @@
     "loyer 706.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-18T18:20",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "8a0d1f644ead",
@@ -3908,8 +3908,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-25T14:20",
-   "vue_le": "2026-11-25T14:20",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": "Citya Lanaverre",
    "signalee": null,
    "id": "9b53a2bc2dd0",
@@ -4506,8 +4506,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-13T14:52",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "b07a5dd84b1b",
@@ -5072,8 +5072,8 @@
     "trajet estimé (Omnes ~30 min), à confirmer"
    ],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-11-13T14:52",
-   "expiree": null,
+   "vue_le": "2026-12-13T02:03",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "c21e22863806",

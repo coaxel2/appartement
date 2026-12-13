@@ -121,7 +121,7 @@
     "056b6a73bd97": {
       "code_postal": "33110",
       "contact": "Directe Location (service payant, frais de dossier 220 €)",
-      "description": "T3 très bon état 70 m², balcon, parking, entrée, salon, cuisine aménagée, 2 chambres. Caution 2 mois. Loyer très bas pour le secteur : prudence, publiée par un service de mise en relation payant. Aussi en ligne sous la référence 1296803531.",
+      "description": "Chambre dans un appartement de 100 m² en colocation, avec balcon et parking. 580 € charges comprises.",
       "exterieur": "balcon",
       "loyer_cc": 580,
       "loyer_total": 580,
@@ -129,13 +129,16 @@
       "photos": [
         "https://img.paruvendu.fr/media_ext/_https_/photos.lesannoncesdesproprietaires.com/68/b6/L0RMX3Bob3Rvcy9QaG90b3NSZWR1aXRlcy8yOS8yOS0wMDEwLTI2XzEuanBnPzIwMjYxMTI1MDk0MTMy_rct?func=crop&w=1000&gravity=auto"
       ],
-      "pieces": 3,
+      "pieces": 1,
       "points_a_verifier": [],
       "publie_le": "2026-11-25",
-      "raisons_rejet": [],
+      "raisons_rejet": [
+        "1 pièce(s)"
+      ],
       "site": "paruvendu",
-      "statut": "correspond",
+      "statut": "rejetee",
       "surface_m2": 70,
+      "titre": "Chambre en colocation 580 € CC, Le Bouscat",
       "trajet_estime_min": 25,
       "trajet_link_itineraire": "tram D direct",
       "trajet_link_min": 12,
@@ -146,7 +149,7 @@
       "trouvee_le": "2026-11-25T10:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296806741A1KILHAP000",
       "ville": "Le Bouscat",
-      "vue_le": "2026-11-25T10:22",
+      "vue_le": "2026-12-13T02:02",
       "zone": "Le Bouscat"
     },
     "05cc3e4075cb": {
@@ -304,6 +307,7 @@
       "code_postal": null,
       "contact": "Citya Burdigala, 05 57 14 30 73",
       "description": "À Bordeaux, charmant appartement T2 de 43 m² au 3e étage d'une résidence sécurisée avec ascenseur. Grand séjour, cuisine équipée, chambre, salle d'eau. Terrasse de 17 m² et place de parking. Agence Citya Burdigala. La liste ParuVendu indique 48 m², la description 43 m². Fiche détaillée protégée par captcha : quartier inconnu.",
+      "expiree": true,
       "exterieur": "terrasse de 17 m²",
       "loyer_cc": 666,
       "loyer_total": 666,
@@ -332,7 +336,7 @@
       "trouvee_le": "2026-11-21T07:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678052A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-12T04:37",
+      "vue_le": "2026-12-13T02:03",
       "zone": null
     },
     "0c654dd493f2": {
@@ -390,6 +394,7 @@
       "contact": "Citya Immobilier Atlantis (via ParuVendu)",
       "date_publication": "2026-11-28",
       "description": "T2 non meublé de 36,51 m² à Nansouty avec parking, ascenseur. Aucun extérieur mentionné. Citya Immobilier Atlantis.",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 584,
       "loyer_total": 584,
@@ -423,7 +428,7 @@
       "trouvee_le": "2026-11-29T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019080A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-29T07:22",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "0d65e36897b8": {
@@ -768,6 +773,7 @@
     "195530fbdb43": {
       "code_postal": "33000",
       "description": "Location appartement à Bordeaux - 695 € - 59 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 59 m² 695 € Location appartement T2 à Bordeaux 695 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°11\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°12\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°13\" loading=\"lazy\" decoding=\"async",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 695.0,
       "loyer_total": 695.0,
@@ -802,7 +808,7 @@
       "trouvee_le": "2026-11-21T07:19",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-114760653629",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-02T18:20",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "1bf6d2893167": {
@@ -1373,6 +1379,7 @@
       "contact": "Foncia, dossier en ligne",
       "description": "T2 au 1er étage près de la place Nansouty, rue calme, rénové : entrée, séjour, coin cuisine séparée, chambre, salle d'eau, WC. Place de parking. Aucun balcon ni terrasse mentionné.",
       "disponible": "2026-12-04",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 651,
       "loyer_hc": 621,
@@ -1406,7 +1413,7 @@
       "trouvee_le": "2026-11-24T18:22",
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331727701.htm",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-24T18:23",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "376f420a1e95": {
@@ -1565,6 +1572,7 @@
       "code_postal": "33200",
       "description": "Dans joli cadre de verdure, belle résidence de standing (1998). Entrée, séjour, cuisine, salle de bains, WC, chambre. Balcon et parking non mentionnés dans l'annonce, à demander à l'agence.",
       "disponible": "03/12/2026",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 731,
       "loyer_total": 731,
@@ -1602,7 +1610,7 @@
       "trouvee_le": "2026-11-19T07:21",
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331729245.htm",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-19T07:22",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Caudéran"
     },
     "4380a930abd3": {
@@ -1651,6 +1659,7 @@
       "code_postal": "33520",
       "contact": "Citya Lanaverre",
       "description": "T2 de 39,2 m² avec ascenseur, cuisine américaine équipée, parking inclus. Extérieur non mentionné.",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 640,
       "loyer_total": 640,
@@ -1675,7 +1684,7 @@
       "trouvee_le": "2026-11-27T14:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297678106A1KILHAP000",
       "ville": "Bruges",
-      "vue_le": "2026-11-27T14:22",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bruges"
     },
     "4b77e0ceaaff": {
@@ -1845,6 +1854,7 @@
       "code_postal": null,
       "contact": "Directe Location (frais de dossier 220 €)",
       "description": "T2 très bon état 51 m² avec balcon. Parking non mentionné.",
+      "expiree": true,
       "exterieur": "balcon",
       "loyer_cc": 710,
       "loyer_hc": 640,
@@ -1874,7 +1884,7 @@
       "trouvee_le": "2026-11-25T10:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297874434A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-25T10:22",
+      "vue_le": "2026-12-13T02:03",
       "zone": null
     },
     "50f0f6ff9805": {
@@ -2276,6 +2286,7 @@
       "code_postal": "33100",
       "contact": "ERA Bordeaux Rive Droite",
       "description": "T1 bis en duplex à La Bastide, séjour avec cuisine équipée, coin nuit à l'étage avec terrasse tropézienne. Pas de parking mentionné. Disponible immédiatement.",
+      "expiree": true,
       "exterieur": "terrasse tropézienne",
       "loyer_cc": 720.0,
       "loyer_total": 720.0,
@@ -2310,7 +2321,7 @@
       "trouvee_le": "2026-11-26T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-115306744084",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-12T04:37",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Bastide (rive droite)"
     },
     "7513ebee7cd1": {
@@ -2354,6 +2365,7 @@
     "799c184db56b": {
       "code_postal": "33000",
       "description": "Location appartement meublé à Bordeaux - 715 € - 43 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 43 m² 715 € Appartement T2 meublé à louer à Bordeaux 715 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos Récent Bordeaux (33000) 43 m² 2 pièces Meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-114321573598 À propos du prix Loyer (charges comprises) 715 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (43 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? NA Le DPE n’a pas été renseigné. Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : NA Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 715.0,
       "loyer_total": 715.0,
@@ -2386,7 +2398,7 @@
       "trouvee_le": "2026-11-17T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-114321573598",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-30T14:25",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "7a90aa69b983": {
@@ -2501,6 +2513,7 @@
     "8a0d1f644ead": {
       "code_postal": "33000",
       "description": "Location appartement à Bordeaux - 706 € - 41 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 41 m² 706 € Location appartement T2 à Bordeaux 706 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos Récent Bordeaux (33000) 41 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-113103007824 Description de l'appartement cours Henri Brunet, à louer, appartement T2 situé au 3ème étage d'une résidence de 2018. Il se compose d'une entrée avec placard, d'une pièce de vie avec cuisine ouverte (plaques et hotte), d'une chambre avec placard, d'une salle d'eau et d'un WC. Place de parking. Chauffage collectif. Loyer 706€ cc, (communs eau et chauffage). Honoraires de location 417.32 frais d'état des lieux 125.32€ dépôt de garantie 563€. Dossier soumis à plafond de revenus loi PINEL. ERA immobilier 06.22.66.09.25 L'Etat des Risques et Pollution peut être consulté sur https://www.georisques.gouv.fr Voir la suite À propos du prix Loyer (charges comprises) 706 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (41 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? B Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : B Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de ga",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 706.0,
       "loyer_total": 706.0,
@@ -2532,7 +2545,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-113103007824",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-18T18:20",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -3030,6 +3043,7 @@
       "code_postal": "33520",
       "contact": "Citya Lanaverre",
       "description": "T2 de 41,57 m² au dernier étage, séjour avec cuisine américaine, une chambre, salle d'eau, deux terrasses, place de parking intérieure incluse. Même bien que l'annonce LocService p-cf-115205253671.",
+      "expiree": true,
       "exterieur": "deux terrasses (14 et 9 m²)",
       "loyer_cc": 637,
       "loyer_total": 637,
@@ -3054,7 +3068,7 @@
       "trouvee_le": "2026-11-25T14:20",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297881861A1KILHAP000",
       "ville": "Bruges",
-      "vue_le": "2026-11-25T14:20",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bruges"
     },
     "9c24fbc64403": {
@@ -3540,6 +3554,7 @@
       ],
       "code_postal": "33000",
       "description": "Location appartement à Bordeaux - 713 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 44 m² 713 € Location appartement T2 à Bordeaux 713 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 4 photos Récent Bordeaux (33000) 44 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-113053569229 Description de l'appartement Bordeaux tram François Mitterrand, à louer, appartement T2 d'environ 44m2 situé au 1er et dernier étage d'une petite résidence. Il se compose d'une entrée avec placards, d'un séjour, d'une cuisine séparée, aménagée et équipée (plaques hotte), d'une chambre, d'une salle d'eau, WC séparés. Loyer 713€ CC. Chauffage électrique, eau individuelle. Dépôt de garantie 698€, honoraires de location 443.96€ frais d'état des lieux 133.32€. A 2 pas du CHU. ERA Immobilier 06.22.66.09.25. L'Etat des Risques et Pollution peut être consulté sur https://www.georisques.gouv.fr Voir la suite À propos du prix Loyer (charges comprises) 713 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (44 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? D Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : D Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logeme",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 713.0,
       "loyer_total": 713.0,
@@ -3571,7 +3586,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-113053569229",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-13T14:52",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "b1137ded1303": {
@@ -4051,6 +4066,7 @@
     "c21e22863806": {
       "code_postal": "33290",
       "description": "Location appartement meublé à Parempuyre - 750 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Parempuyre Location Parempuyre Location appartement Parempuyre Location appartement 2 pièces Parempuyre Location appartement 40 m² 750 € Appartement T2 meublé à louer à Parempuyre 750 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 10 photos 🔥 Moins de 7 jours Parempuyre (33290) 40 m² 2 pièces Meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-113592213649 Description de l'appartement Idéalement situé dans une copropriété agréable, calme, dans un environnement verdoyant, cet appartement T2 de 40m² LOUE MEUBLE . Situé au 2e étage sur 2, en angle d'immeuble, il se compose d'une entrée avec placards et WC séparés, d'une pièce de vie avec kitchenette de près de 19m², d'une chambre avec placards et salle de b",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 750.0,
       "loyer_total": 750.0,
@@ -4087,7 +4103,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-113592213649",
       "ville": "Parempuyre",
-      "vue_le": "2026-11-13T14:52",
+      "vue_le": "2026-12-13T02:03",
       "zone": "Blanquefort (tram C)"
     },
     "c4ff432d464a": {

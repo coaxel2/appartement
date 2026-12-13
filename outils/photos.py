@@ -3,6 +3,9 @@
 
 Usage : python3 outils/photos.py [--toutes]
 
+Avec --toutes, chaque annonce affichée (non écartée, non expirée) est revisitée,
+ce qui sert aussi à repérer toutes les annonces retirées.
+
 Pour chaque annonce active qui a moins de 3 photos (ou toutes avec --toutes),
 sur un site lisible (Foncia, LocService, et les autres via og:image), ouvre la
 fiche, récupère les photos de l'annonce et les enregistre avec annonces.py.
@@ -17,6 +20,7 @@ import sys
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -83,6 +87,8 @@ def main(toutes):
         url = a.get("url") or ""
         if a.get("expiree") or any(d in url for d in BLOQUES):
             continue
+        if toutes and a.get("statut") == "rejetee":
+            continue
         if not toutes and len(a.get("photos") or []) >= 3:
             continue
         vues += 1
@@ -103,6 +109,9 @@ def main(toutes):
             photos, expiree = locservice(url, final, page)
         else:
             photos, expiree = generique(page)
+            # une annonce retirée redirige souvent vers une page de recherche (ParuVendu, etc.)
+            if urllib.parse.urlparse(final).path.rstrip("/") != urllib.parse.urlparse(url).path.rstrip("/") or "showError404" in final:
+                expiree, photos = True, []
         entree = {"url": url}
         if expiree:
             entree["expiree"] = True
