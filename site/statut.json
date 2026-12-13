@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-13T05:34:53+01:00",
  "fin": null,
- "etape": "Recherche web 6 / 25 : T2 parking au Bouscat, à Bruges et à Blanquefort",
+ "etape": "Lecture de 30 fiches Foncia : T2 et T3 à Bordeaux, Bruges, Eysines",
  "etapes": [
   {
    "heure": "2026-12-13T05:34:53+01:00",
@@ -22,6 +22,11 @@
    "heure": "2026-12-13T05:37:17+01:00",
    "texte": "Recherche web 6 / 25 : T2 parking au Bouscat, à Bruges et à Blanquefort",
    "detail": "Foncia, Orpi, Square Habitat, ParuVendu"
+  },
+  {
+   "heure": "2026-12-13T05:38:39+01:00",
+   "texte": "Lecture de 30 fiches Foncia : T2 et T3 à Bordeaux, Bruges, Eysines",
+   "detail": "Foncia"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 1 à vérifier",
@@ -30,5 +35,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-13T05:37:17+01:00"
+ "maj": "2026-12-13T05:38:39+01:00"
 }
