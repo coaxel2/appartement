@@ -57,7 +57,12 @@ def nombre(motif, s):
 def detecter(desc, mots):
     d = desc.lower()
     for m in mots:
-        i = d.find(m)
+        if m == "box":
+            # un box de garage, pas la « box internet » ni « boxe »
+            r = re.search(r"\bbox\b(?!\s*(internet|adsl|fibre|tv|wifi|wi-fi))", d)
+            i = r.start() if r else -1
+        else:
+            i = d.find(m)
         if i >= 0:
             avant = d[max(0, i - 25): i]
             if re.search(r"(pas de|sans|aucun|ni)\s+(place de |d'|de )?\S*\s*$", avant):
