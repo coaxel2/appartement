@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-14T05:34:58+01:00",
  "fin": null,
- "etape": "Recherche web 14 / 25 : requêtes libres, agences locales et particuliers, T2 avec parking près des trams B et C",
+ "etape": "Recherche web 21 / 25 : T2 avec parking rive droite (Bastide, Brazza) et Bruges, trajet vérifié vers les Chartrons",
  "etapes": [
   {
    "heure": "2026-12-14T05:34:58+01:00",
@@ -32,6 +32,11 @@
    "heure": "2026-12-14T05:38:57+01:00",
    "texte": "Recherche web 14 / 25 : requêtes libres, agences locales et particuliers, T2 avec parking près des trams B et C",
    "detail": "toutes sources"
+  },
+  {
+   "heure": "2026-12-14T05:39:58+01:00",
+   "texte": "Recherche web 21 / 25 : T2 avec parking rive droite (Bastide, Brazza) et Bruges, trajet vérifié vers les Chartrons",
+   "detail": "123loger, LocService, Foncia"
   }
  ],
  "resume": "2 nouvelles annonces qui correspondent, 9 à vérifier",
@@ -40,5 +45,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-14T05:38:57+01:00"
+ "maj": "2026-12-14T05:39:58+01:00"
 }
