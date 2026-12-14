@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-14T05:34:58+01:00",
  "fin": null,
- "etape": "Recherche web 21 / 25 : T2 avec parking rive droite (Bastide, Brazza) et Bruges, trajet vérifié vers les Chartrons",
+ "etape": "Vérification des annonces affichées : photos et fiches retirées",
  "etapes": [
   {
    "heure": "2026-12-14T05:34:58+01:00",
@@ -37,6 +37,11 @@
    "heure": "2026-12-14T05:39:58+01:00",
    "texte": "Recherche web 21 / 25 : T2 avec parking rive droite (Bastide, Brazza) et Bruges, trajet vérifié vers les Chartrons",
    "detail": "123loger, LocService, Foncia"
+  },
+  {
+   "heure": "2026-12-14T05:40:31+01:00",
+   "texte": "Vérification des annonces affichées : photos et fiches retirées",
+   "detail": "photos.py --toutes"
   }
  ],
  "resume": "2 nouvelles annonces qui correspondent, 9 à vérifier",
@@ -45,5 +50,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-14T05:39:58+01:00"
+ "maj": "2026-12-14T05:40:31+01:00"
 }
