@@ -2,11 +2,16 @@
  "en_cours": true,
  "debut": "2026-12-16T05:34:48+01:00",
  "fin": null,
- "etape": "Démarrage de la recherche",
+ "etape": "Collecte directe LocService : T2 et T3 à Bordeaux, Le Bouscat, Bruges, Blanquefort",
  "etapes": [
   {
    "heure": "2026-12-16T05:34:48+01:00",
    "texte": "Démarrage de la recherche"
+  },
+  {
+   "heure": "2026-12-16T05:34:58+01:00",
+   "texte": "Collecte directe LocService : T2 et T3 à Bordeaux, Le Bouscat, Bruges, Blanquefort",
+   "detail": "LocService"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 2 à vérifier",
@@ -15,5 +20,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-16T05:34:48+01:00"
+ "maj": "2026-12-16T05:34:58+01:00"
 }
