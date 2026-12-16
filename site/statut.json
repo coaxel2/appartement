@@ -1,52 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-15T05:34:55+01:00",
- "fin": "2026-12-15T05:41:14+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-16T05:34:48+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-15T05:34:55+01:00",
+   "heure": "2026-12-16T05:34:48+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-15T05:35:06+01:00",
-   "texte": "Collecte directe LocService : T2 et T3 à Bordeaux, Le Bouscat, Bruges, Blanquefort",
-   "detail": "LocService"
-  },
-  {
-   "heure": "2026-12-15T05:36:34+01:00",
-   "texte": "Lecture des listes Foncia : T2 et T3 à Bordeaux, Le Bouscat, Bruges, Blanquefort",
-   "detail": "Foncia"
-  },
-  {
-   "heure": "2026-12-15T05:37:16+01:00",
-   "texte": "Recherche web 1 / 25 : T2 et T3 avec parking à Bordeaux Chartrons, Bacalan, Lac",
-   "detail": "Leboncoin, SeLoger, PAP, Bien'ici"
-  },
-  {
-   "heure": "2026-12-15T05:37:40+01:00",
-   "texte": "Recherche web 7 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, à Blanquefort, rive droite",
-   "detail": "Orpi, Square Habitat, 123loger, ParuVendu"
-  },
-  {
-   "heure": "2026-12-15T05:38:37+01:00",
-   "texte": "Recherche web 20 / 25 : requêtes libres et résidences, T2 et T3 avec parking près des trams B, C et D",
-   "detail": "toutes sources"
-  },
-  {
-   "heure": "2026-12-15T05:38:52+01:00",
-   "texte": "Vérification des annonces affichées : photos et fiches retirées",
-   "detail": "photos.py --toutes"
-  },
-  {
-   "heure": "2026-12-15T05:40:56+01:00",
-   "texte": "Rédaction du rapport et mise à jour du site",
-   "detail": "annonces.py rapport"
-  },
-  {
-   "heure": "2026-12-15T05:41:14+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond, 2 à vérifier"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 2 à vérifier",
@@ -55,5 +15,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-15T05:41:14+01:00"
+ "maj": "2026-12-16T05:34:48+01:00"
 }
