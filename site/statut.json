@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-17T05:34:46+01:00",
  "fin": null,
- "etape": "Recherche web 7 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, à Blanquefort et rive droite",
+ "etape": "Recherche web 13 / 25 : T2 et T3 avec parking à Bacalan, Ginko, au Lac et à Caudéran",
  "etapes": [
   {
    "heure": "2026-12-17T05:34:46+01:00",
@@ -27,6 +27,11 @@
    "heure": "2026-12-17T05:37:06+01:00",
    "texte": "Recherche web 7 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, à Blanquefort et rive droite",
    "detail": "Orpi, Laforêt, Century 21, Square Habitat, ParuVendu"
+  },
+  {
+   "heure": "2026-12-17T05:39:18+01:00",
+   "texte": "Recherche web 13 / 25 : T2 et T3 avec parking à Bacalan, Ginko, au Lac et à Caudéran",
+   "detail": "Foncia, Nexity, Citya, agences locales"
   }
  ],
  "resume": "1 nouvelle annonce qui correspond",
@@ -35,5 +40,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-17T05:37:06+01:00"
+ "maj": "2026-12-17T05:39:18+01:00"
 }
