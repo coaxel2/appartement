@@ -42,6 +42,7 @@
       "contact": "Citya Immobilier Atlantis",
       "description": "Agence Citya Immobilier Atlantis. T2 moderne de 47 m² au 3e étage : séjour lumineux, cuisine, chambre, salle de bain, balcon, parking extérieur inclus. Chauffage électrique individuel. Proche école Carle Vernet et JUNIA.",
       "disponible": null,
+      "expiree": true,
       "exterieur": "balcon",
       "loyer_cc": 659,
       "loyer_total": 659,
@@ -73,7 +74,7 @@
       "trouvee_le": "2026-11-16T14:28",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297470374A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-16T14:28",
+      "vue_le": "2026-12-17T04:42",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "02388ea2dd29": {
@@ -391,6 +392,50 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
+    },
+    "06d52b52e4ae": {
+      "charges": 33.0,
+      "code_postal": "33000",
+      "contact": "Foncia",
+      "description": "Fondaudège, proche commerces et tram ligne DVenez découvrir cet appartement lumineux, doté de belles hauteurs sous plafond.Il comprend un séjour, une cuisine aménagée, une chambre, une salle d'eau avec WC.Équipements et chargesChauffage et eau chaude individuels électrique.Eau froide comprise dans les chargesIntéressé(e) par ce logement ? Déposez sans attendre votre dossier de candidature sur www.foncia.com.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-10-28",
+      "exterieur": null,
+      "loyer_hc": 732.0,
+      "loyer_total": 765.0,
+      "meuble": false,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6ae3550985c6102ddc561e55/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80067a44140161f9b8/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e806b7676e7f9ed370e/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e807620b322fa7e5675/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80b8f8dff56befd1a1/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ae1ee22121d0be31256f84e/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ae3550d54df7cb5846c1ba4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ae355122ec57aabb59b0b24/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "publie_le": "2026-10-01",
+      "quartier": "11 Rue Lacroix",
+      "raisons_rejet": [
+        "loyer 765.0 € > 750 €"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 43.53,
+      "titre": "Appartement T2 43.53 m² Bordeaux",
+      "trajet_estime_min": 25,
+      "trajet_omnes_itineraire": "tram B direct",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331705045.htm",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "073346788d7d": {
       "charges": 130.0,
@@ -1581,7 +1626,7 @@
       "trouvee_le": "2026-12-11T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "282554c70849": {
@@ -1654,6 +1699,40 @@
       "ville": "Cenon",
       "vue_le": "2026-11-23T10:20",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
+    },
+    "2a988ca9eb11": {
+      "code_postal": "33440",
+      "description": "Location appartement à Ambarès-et-Lagrave - 568 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Ambarès-et-Lagrave Location Ambarès-et-Lagrave Location appartement Ambarès-et-Lagrave Location appartement 2 pièces Ambarès-et-Lagrave Location appartement 40 m² 568 € Location appartement T2 à Ambarès et Lagrave 568 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos 🔥 Moins de 7 jours Ambarès-et-Lagrave (33440) 40 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-118214548340 Description de l'appartement SECTEUR PAVILLONAIRE CALME PETIT IMMEUBLE D'UN ETAGE ENVIRONNEMENT VERDOYANT BALCON PARKINGS Entrée avec placards, séjour sur balcon cuisine, salle de bains/WC, chambre. La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 568 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (40 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Découvrez votre quartier Ambarès-et-Lagrave (33440) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? D Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : D Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Éc",
+      "exterieur": "PAVILLONAIRE CALME PETIT IMMEUBLE D'UN ETAGE ENVIRONNEMENT VERDOYANT BALCON PARKINGS Entrée avec placards, séjour sur balcon cuisine, salle",
+      "loyer_cc": 568.0,
+      "loyer_total": 568.0,
+      "meuble": false,
+      "parking": "NAIRE CALME PETIT IMMEUBLE D'UN ETAGE ENVIRONNEMENT VERDOYANT BALCON PARKINGS Entrée avec placards, séjour sur balcon cuisine, salle de bai",
+      "photos": [
+        "https://img.locservice.fr/IoZRBqrCxOtyA0_it0AtwGb7mDBBR9ds2PRN4WAxny8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWUw/Mi03MmMyLWFhMTUt/ZjkzNGNhY2NkNmNj/LTcyZWYzZGQ4Nzhl/NDE2ZGY1MDM5MWJj/MzFhYjc3OWZlZDZi/NmJjNGIuanBn.jpg",
+        "https://img.locservice.fr/RwFv6F1w450g4M6_ghLmUW2ob7zBPqnGNrh-Dvf4t9c/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWUw/Mi03MmMyLWFhMTUt/ZjkzNGNhY2NkNmNj/LTYyNGQ1NzkwNDRm/YTk0MWI4NzkzMDAw/ZDBlNWRiNTBiNjNm/YWQ0MDAuanBn.jpg",
+        "https://img.locservice.fr/pOV8WhKA9R8tBglA8PhUrCjWQBZyK4RCnnSNDAMHZos/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWUw/Mi03MmMyLWFhMTUt/ZjkzNGNhY2NkNmNj/LWUyNjY2OTYzYzlh/Njg5MWFjODM2ZWYz/NjZjZjdjZTBhMDYz/NzBhNjguanBn.jpg",
+        "https://img.locservice.fr/y-6FHGVUaregwf3-Kj4HPNggUNwjmdCqcU0c2Ee56KA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWUw/Mi03MmMyLWFhMTUt/ZjkzNGNhY2NkNmNj/LTNjY2Y1NjFlYTlh/ZDUyNzkzNmZkZmVl/YTM1N2Q2YzQzZTc2/NTUzNzkuanBn.jpg",
+        "https://img.locservice.fr/xI5WjTHcROXCtk2jrqpWxWh-0F6ZJc_ryggyOztvWHI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWUw/Mi03MmMyLWFhMTUt/ZjkzNGNhY2NkNmNj/LWU5ZmU5MTc1Y2Ey/OTZhNjVkYWMwZTg5/ZTYyMDhkMGUxOTMy/MGZjYjcuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 50 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 40.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 50,
+      "trajet_omnes_itineraire": "bus puis tram",
+      "trajet_omnes_min": 50,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-ambares-et-lagrave/p-cf-118214548340",
+      "ville": "Ambarès-et-Lagrave",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bassens / Ambarès / Artigues / Carbon-Blanc"
     },
     "2b66ed829479": {
       "code_postal": "33320",
@@ -1847,7 +1926,7 @@
       "trouvee_le": "2026-12-15T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117382563685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3030c837e250": {
@@ -1894,7 +1973,7 @@
       "trouvee_le": "2026-12-12T04:37",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116985213714",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Chartrons / Jardin Public"
     },
     "31591244ccf5": {
@@ -1975,7 +2054,7 @@
       "trouvee_le": "2026-12-03T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-116048223625",
       "ville": "Bruges",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bruges"
     },
     "3331658056fe": {
@@ -2168,7 +2247,7 @@
       "trouvee_le": "2026-12-08T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116639433703",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3a7fb74a2d8e": {
@@ -2330,6 +2409,46 @@
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331738057.htm",
       "ville": "Bordeaux",
       "vue_le": "2026-12-16T04:36",
+      "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "40f748245969": {
+      "autres_urls": [
+        "https://fr.foncia.com/location/bordeaux-33/appartement/331738319.htm"
+      ],
+      "code_postal": "33000",
+      "description": "Location appartement à Bordeaux - 650 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 650 € Appartement T2 à louer à Bordeaux 650 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 7 photos 🔥 Moins de 7 jours Bordeaux (33000) 50 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-118214548334 Description de l'appartement Proche CHU et FACULTÉ DE MÉDECINE, à louer T2 comprenant une entrée, un séjour, une cuisine, une chambre, une salle de bains, un wc, un BALCON et une CAVE.Eau froide comprise dans les charges La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 650 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (50 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Cave ou local Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? E Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : E Le Diagnostic de ",
+      "exterieur": "un séjour, une cuisine, une chambre, une salle de bains, un wc, un BALCON et une CAVE.Eau froide comprise dans les charges La location po",
+      "loyer_cc": 650.0,
+      "loyer_total": 650.0,
+      "meuble": false,
+      "parking": null,
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6501c9a9d8bc2c34d2692710/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084be5388efff95714d8c1/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084bee388efff95714db29/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084bf9388efff95714deb9/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084c03388efff95714e2d0/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084c0e7dc04aea192dc070/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/65084c18388efff95714e9c8/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "quartier": "Pellegrin (proche CHU), résidence Le Caducée rue de Mahéla",
+      "raisons_rejet": [],
+      "site": "LocService",
+      "statut": "a_verifier",
+      "surface_m2": 50.0,
+      "titre": "T2 50 m² balcon et cave près du CHU",
+      "trajet_estime_min": 25,
+      "trajet_omnes_itineraire": "tram B direct",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118214548334",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4190951dc430": {
@@ -2767,6 +2886,51 @@
       "vue_le": "2026-12-14T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "4e0e0e640a25": {
+      "charges": 113.0,
+      "code_postal": "33300",
+      "contact": "Foncia",
+      "description": "Situé dans une rue calme à proximité de la place Paul Doumer et du tramway C, ce charmant duplex atypique  se présentant comme un appartement de type 4 se trouve au sein d'une petite copropriété agréable. Il offre une belle distribution avec une entrée, un séjour convivial et une cuisine indépendante.L'espace nuit se compose de deux chambres confortables, complétées par deux bureaux parfaits pour le télétravail ou les activités personnelles. Une salle de bains vient parfaire cet ensemble fonctionnel et bien pensé.Un bien idéal pour allier tranquillité résidentielle et proximité des commodités.N'hésitez pas à déposer votre dossier sur notre site internet Foncia.com afin de le visiter rapidement  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-10-19",
+      "exterieur": null,
+      "loyer_hc": 1040.0,
+      "loyer_total": 1153.0,
+      "meuble": false,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6ad9faae7ae6ad914fc95389/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9fa9e0b0f903305b1376b/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9faa6cd29666d8dd056eb/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9fab7203b86377d34af20/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9fabbf82c23c695913230/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9fac3f82c23c695913236/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9faf772695bff928a8e96/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6ad9fd6f01ca1caa86655a71/1/1920/1024"
+      ],
+      "pieces": 1,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "publie_le": "2026-10-28",
+      "quartier": "43 Rue Marsan",
+      "raisons_rejet": [
+        "loyer 1153.0 € > 750 €",
+        "1 pièce(s)"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 79.78,
+      "titre": "Appartement T1 79.78 m² Bordeaux",
+      "trajet_estime_min": 15,
+      "trajet_omnes_itineraire": "tram C (Cours du Médoc)",
+      "trajet_omnes_min": 15,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331694205.htm",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bordeaux Grand Parc"
+    },
     "4ebd70525677": {
       "code_postal": "33270",
       "description": "Location appartement à Floirac - 675 € - 40 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Floirac Location Floirac Location appartement Floirac Location appartement 2 pièces Floirac Location appartement 40 m² 675 € Appartement T2 à louer à Floirac 675 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos 🔥 Moins de 7 jours Floirac (33270) 40 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116828433710 À propos du prix Loyer (charges comprises) 675 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (40 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Floirac (33270) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? E Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : E Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 ",
@@ -2888,7 +3052,7 @@
     "533d4b584b7d": {
       "code_postal": "33000",
       "contact": "particulier via LocService",
-      "description": "Location appartement à Bordeaux - 710 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 710 € Location appartement T2 proche transports à Bordeaux entre particuliers 710 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 7 photos 🔥 Moins de 7 jours Bordeaux (33000) 50 m² 2 pièces Non meublé Disponible immédiatement Particulier Réf. 166490 Le mot du propriétaire A LOUER T2 BORDEAUX CHU DANS RESIDENCE - 50M2 - 2EME ETAGE - PETITE CUISINE SEPAREE AVEC PLACARDS ET HOTTE ASPIRANTE- GRAND SEJOUR AVEC BALCON - ENTREE - 1 CHAMBRE - SDB AVEC WC - LOCAL A VELOS - PARKING - TRES PROCHE CHU ET FAC DE MEDECINE. ARRÊT DE BUS DEVANT RÉSIDENCE. Voir la suite À propos du prix Loyer (charges comprises) 710 € / mois Charges locatives 70 € / mois Montant du dépôt de garantie 640 € Honoraires ? 650 € 0 € Frais d'agence estimés pour un appartement d’une surface moyenne (50 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Ascenseur Stationnement possible Balcon ou terrasse Baignoire Proximité transport Cuisin",
+      "description": "Location appartement à Bordeaux - 710 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 50 m² 710 € Location appartement T2 proche transports à Bordeaux entre particuliers 710 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 7 photos Récent Bordeaux (33000) 50 m² 2 pièces Non meublé Disponible immédiatement Particulier Réf. 166490 Le mot du propriétaire A LOUER T2 BORDEAUX CHU DANS RESIDENCE - 50M2 - 2EME ETAGE - PETITE CUISINE SEPAREE AVEC PLACARDS ET HOTTE ASPIRANTE- GRAND SEJOUR AVEC BALCON - ENTREE - 1 CHAMBRE - SDB AVEC WC - LOCAL A VELOS - PARKING - TRES PROCHE CHU ET FAC DE MEDECINE. ARRÊT DE BUS DEVANT RÉSIDENCE. Voir la suite À propos du prix Loyer (charges comprises) 710 € / mois Charges locatives 70 € / mois Montant du dépôt de garantie 640 € Honoraires ? 650 € 0 € Frais d'agence estimés pour un appartement d’une surface moyenne (50 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Ascenseur Stationnement possible Balcon ou terrasse Baignoire Proximité transport Cuisine indépendan",
       "disponible": "immédiatement",
       "exterieur": "CUISINE SEPAREE AVEC PLACARDS ET HOTTE ASPIRANTE- GRAND SEJOUR AVEC BALCON - ENTREE - 1 CHAMBRE - SDB AVEC WC - LOCAL A VELOS - PARKING",
       "loyer_cc": 710.0,
@@ -2930,7 +3094,7 @@
       "trouvee_le": "2026-12-04T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "53d79384cab3": {
@@ -3127,7 +3291,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/190503",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "5a7e998bfa7f": {
@@ -4226,7 +4390,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -4532,7 +4696,7 @@
       "trouvee_le": "2026-12-09T04:37",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116723493585",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "927121ed812e": {
@@ -4764,7 +4928,7 @@
     },
     "96e195e13c7d": {
       "code_postal": "33000",
-      "description": "Location appartement meublé à Bordeaux - 720 € - 32 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 32 m² 720 € Location appartement T2 meublé proche commerces à Bordeaux entre particuliers 720 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 4 photos 🔥 Moins de 7 jours Bordeaux (33000) 32 m² 2 pièces Meublé Réservé aux étudiants Disponible à partir du 15 janvier 2027 Particulier Réf. 90792 Le mot du propriétaire Situé dans une petite copropriété de 3 logements , dans une rue calme du quartier de la Bastide à Bordeaux. Près du Tram Galin (ligne A) ,des commerces. Pratique pour les étudiants du Pôle Gestion, du Campus Victoire, ou des Quais (Inseec..) L'appartement est en bon état et très clair avec du double vitrage. Il se compose : * D'un séjour équipé d'une kitchenette et d'un petit balcon * Une grande chambre avec lit en 140 *200 * Salle de bains avec baignoire et branchement pour lave-linge Il est entièrement équipé et, meublé Ikea Ne manque que vos effets personnels ! LOYER : 650 € + 70 € de provision pour charges (eau, chauffage gaz, taxe des ordures ménagères) Idéal pour étudiants APL possible Garanties sérieuses et caution demandées. Merci Consommation énergétique D Émissions de gaz à effet de serre D Voir la suite À propos du prix Loyer (charges comprises) 720 € / mois Charges locatives 70 € / mois Montant du dépôt de garantie 1 300 € Honoraires ? 416 € 0 € Frais d'agence estimés pour un appartement d’une surface moyenne (32 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Baignoire Proximité transport Proximité commerce Découv",
+      "description": "Location appartement meublé à Bordeaux - 720 € - 32 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 32 m² 720 € Location appartement T2 meublé proche commerces à Bordeaux entre particuliers 720 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 4 photos Récent Bordeaux (33000) 32 m² 2 pièces Meublé Réservé aux étudiants Disponible à partir du 15 janvier 2027 Particulier Réf. 90792 Le mot du propriétaire Situé dans une petite copropriété de 3 logements , dans une rue calme du quartier de la Bastide à Bordeaux. Près du Tram Galin (ligne A) ,des commerces. Pratique pour les étudiants du Pôle Gestion, du Campus Victoire, ou des Quais (Inseec..) L'appartement est en bon état et très clair avec du double vitrage. Il se compose : * D'un séjour équipé d'une kitchenette et d'un petit balcon * Une grande chambre avec lit en 140 *200 * Salle de bains avec baignoire et branchement pour lave-linge Il est entièrement équipé et, meublé Ikea Ne manque que vos effets personnels ! LOYER : 650 € + 70 € de provision pour charges (eau, chauffage gaz, taxe des ordures ménagères) Idéal pour étudiants APL possible Garanties sérieuses et caution demandées. Merci Consommation énergétique D Émissions de gaz à effet de serre D Voir la suite À propos du prix Loyer (charges comprises) 720 € / mois Charges locatives 70 € / mois Montant du dépôt de garantie 1 300 € Honoraires ? 416 € 0 € Frais d'agence estimés pour un appartement d’une surface moyenne (32 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Baignoire Proximité transport Proximité commerce Découvrez votre qu",
       "exterieur": "Il se compose : * D'un séjour équipé d'une kitchenette et d'un petit balcon * Une grande chambre avec lit en 140 *200 * Salle de bains avec",
       "loyer_cc": 720.0,
       "loyer_total": 720.0,
@@ -4793,7 +4957,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "982a94b6236c": {
@@ -6656,7 +6820,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -7166,7 +7330,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116736963685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e2b311d176ab": {
@@ -7240,7 +7404,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/204360",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-16T04:36",
+      "vue_le": "2026-12-17T04:36",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e3319bb12f62": {
@@ -7285,6 +7449,48 @@
       "ville": "Talence",
       "vue_le": "2026-12-12T04:37",
       "zone": "Talence (proche tram B)"
+    },
+    "e38f55e86518": {
+      "charges": 80.0,
+      "code_postal": "33100",
+      "contact": "Foncia",
+      "description": "BORDEAUX BASTIDE PONT SAINT JEANDans résidence neuve appartement T2 avec loggia comprenant une entrée, une pièce de vie avec cuisine aménagée et équipée, une salle d'eau, wc séparé, une chambre avec placards.Chauffage et eau froide comprises.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-12-16",
+      "exterieur": "BORDEAUX BASTIDE PONT SAINT JEANDans résidence neuve appartement T2 avec loggia comprenant une entrée, une pièce de vie avec cuisine aménagée et équipée, une salle d'eau, wc séparé, une chambre avec p",
+      "loyer_hc": 755.0,
+      "loyer_total": 835.0,
+      "meuble": false,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b229255575a2839ba5c6226/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b22924cbd574cd188060f27/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b22925028f960612ce6e53f/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b22925abd574cd188060f4a/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b22926f9a76d19a409e9d3d/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b229274575a2839ba5c6266/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "publie_le": "2026-12-16",
+      "quartier": "47 Rue De Cenac Residence Esprit Bastide",
+      "raisons_rejet": [
+        "loyer 835.0 € > 750 €"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 48.4,
+      "titre": "Appartement T2 48.4 m² Bordeaux",
+      "trajet_estime_min": 25,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331738285.htm",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bordeaux Bastide (rive droite)"
     },
     "e39fcd231ab9": {
       "code_postal": "33310",
@@ -7386,6 +7592,41 @@
       "ville": "Bruges",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bruges"
+    },
+    "e8cbf8ec7489": {
+      "code_postal": "33000",
+      "description": "Location appartement à Bordeaux - 429 € - 27 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 27 m² 429 € Appartement T2 à louer à Bordeaux 429 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 3 photos 🔥 Moins de 7 jours Bordeaux (33000) 27 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-117719009509 Description de l'appartement BORDEAUX BACALAN dans petite copropriété appartement type 1 comprenant séjour, cuisine individuelle, salle de l'eau et WC. Proche commodités et tram B \"New York\" disponible de suite Conditions de solvabilité exigées, 3 fois le montant du loyer en ressources nettes Voir la suite À propos du prix Loyer (charges comprises) 429 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (27 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? D Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : D Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement très énergivore",
+      "exterieur": null,
+      "loyer_cc": 429.0,
+      "loyer_total": 429.0,
+      "meuble": false,
+      "parking": null,
+      "photos": [
+        "https://img.locservice.fr/htVJjgQoOLU-9EIxVl0Nqu0mwI_8PTQPTIipt7Hn_Do/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjdlMTQtOTVm/MC03ZDk5LTk5YmEt/NjkzMzdmMjQwOTRh/LTMwMDFmMDVlN2Fm/ZTBmNjc0ZjE2N2Zi/Zjg0ZjdjOGI4YzRi/M2M4ZWIuanBn.jpg",
+        "https://img.locservice.fr/5BiCQqdG5zQkE_E_RqNVnN_g7teVtcUfKYDnRRCI4m8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjdlMTQtOTVm/MC03ZDk5LTk5YmEt/NjkzMzdmMjQwOTRh/LWU4MWYzMzgyZTc1/M2NjNDI0YTQ3YjBi/ZTFjNGNiZmM2YTU1/MzEzNTguanBn.jpg",
+        "https://img.locservice.fr/od_DzO3HT5FDniV2Ww72zM7IzJq-jRCoSOmYBw5e7Gc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjdlMTQtOTVm/MC03ZDk5LTk5YmEt/NjkzMzdmMjQwOTRh/LTQwNmMwZjQ2MjAz/NjQxOWIyNjA3MjUx/MWQ1ZGMyZmE4Nzcy/ODI2MzMuanBn.jpg"
+      ],
+      "pieces": 1,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "quartier": "Bacalan",
+      "raisons_rejet": [
+        "1 pièce(s)"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 27.0,
+      "titre": "T1 27 m² à Bacalan",
+      "trajet_estime_min": 25,
+      "trajet_omnes_itineraire": "tram B direct",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117719009509",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e970227fa170": {
       "autres_urls": [
@@ -7611,6 +7852,41 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-13T04:43",
       "zone": "Bordeaux Grand Parc"
+    },
+    "f3564e2149c2": {
+      "code_postal": "33000",
+      "description": "Location appartement à Bordeaux - 675 € - 45 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 45 m² 675 € Location appartement T2 à Bordeaux 675 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos 🔥 Moins de 7 jours Bordeaux (33000) 45 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-118101361041 Description de l'appartement A 2 pas de la gare Saint jean, à louer, appartement situé au 2e étage d'un immeuble pierre. Il se compose d'une entrée, d'une pièce de vie avec cuisine ouverte, aménagée (plaques de cuisson et hotte), d'une chambre, d'une salle de bains et d'un WC. Disponible de suite. Loyer 675€ cc (eau froide et communs) , dépôt de garantie 650€ honoraires de location 454.05€ frais d'état des lieux 136.35€. ERA IMMOBILIER 06.22.66.09.25 L'Etat des Risques et Pollution peut être consulté sur https://www.georisques.gouv.fr Voir la suite À propos du prix Loyer (charges comprises) 675 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (45 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Découvrez votre quartier Bordeaux (33000) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? E Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : E Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très éco",
+      "exterieur": null,
+      "loyer_cc": 675.0,
+      "loyer_total": 675.0,
+      "meuble": false,
+      "parking": null,
+      "photos": [
+        "https://img.locservice.fr/zNC1w9jSK7usMOLglhrkiyLMRL1PXHFIskjydHQn5MY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgxNjctZmQ0/ZC03OWRjLWJmZmMt/MjFiOWIyZTE3ZjE4/LTQ2ZjZjZTk2MjYx/MWI3NjBlODg0NjM1/ZDliNDc3YzQyYzg0/OTFmMmYuanBn.jpg",
+        "https://img.locservice.fr/5W70YZ54_dZuPXIIUqwQJzUzn1jTxR1ISFeU0ILi7wE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgxNjctZmQ0/ZC03OWRjLWJmZmMt/MjFiOWIyZTE3ZjE4/LWQyYmVjYjI2OGY0/ZDM5MDI0ZTlkMjEx/YWI5MDNiZjQzOThl/ZjA5MmEuanBn.jpg",
+        "https://img.locservice.fr/00Mbz2EfLHW7EqbUVoVDtkP8s6lbIuQ6tXrcmeCoJtc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgxNjctZmQ0/ZC03OWRjLWJmZmMt/MjFiOWIyZTE3ZjE4/LTQyODQ2NzIyNmJl/MmI0YWYxZTk4OTll/ODMyMWFmNThhNjcy/ZDE0MmUuanBn.jpg",
+        "https://img.locservice.fr/KaafSHwaC-fTdIM0q4K5ke_bkNiQFcnm0k6hCOA5w9Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgxNjctZmQ0/ZC03OWRjLWJmZmMt/MjFiOWIyZTE3ZjE4/LTllNmQxODMzMDVl/YzczNTFhZmRlNWVi/MTk2MTUwODMyN2Y4/NGE5NDkuanBn.jpg",
+        "https://img.locservice.fr/WDild6jPKQFKRpBQEF8UOJFADvx8PGvPwy-4JSmgONk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgxNjctZmQ0/ZC03OWRjLWJmZmMt/MjFiOWIyZTE3ZjE4/LTY3MWQ4Y2U2Njcy/NmQ4YjNmYzMwNTRh/NzIxNTMwMjdhOTVj/YWM0NTMuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "quartier": "Gare Saint-Jean",
+      "raisons_rejet": [],
+      "site": "LocService",
+      "statut": "a_verifier",
+      "surface_m2": 45.0,
+      "titre": "T2 45 m² près de la gare Saint-Jean",
+      "trajet_estime_min": 15,
+      "trajet_omnes_itineraire": "tram D puis à pied",
+      "trajet_omnes_min": 15,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118101361041",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "f47aa97dfe88": {
       "charges": 85.0,
@@ -7925,6 +8201,45 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
+    },
+    "fbbccc08720b": {
+      "code_postal": "33130",
+      "description": "Location appartement à Bègles - 750 € - 45 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bègles Location Bègles Location appartement Bègles Location appartement 2 pièces Bègles Location appartement 45 m² 750 € Location appartement T2 à Bègles 750 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 10 photos 🔥 Moins de 7 jours Bègles (33130) 45 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-118214548352 Description de l'appartement Situé au sein d'une résidence sécurisée, ce lumineux appartement bénéficie d'un emplacement privilégié, à proximité immédiate des commodités : supermarché à 300 m, bus à 230 m et tramway à 300 m.Vous apprécierez sa terrasse, idéale pour profiter des beaux jours.Stationnement sécurisé disponible en supplément.Un cadre de vie pratique et agréable, à découvrir sa",
+      "exterieur": "ermarché à 300 m, bus à 230 m et tramway à 300 m.Vous apprécierez sa terrasse, idéale pour profiter des beaux jours.Stationnement sécurisé",
+      "loyer_cc": 750.0,
+      "loyer_total": 750.0,
+      "meuble": false,
+      "parking": "m.Vous apprécierez sa terrasse, idéale pour profiter des beaux jours.Stationnement sécurisé disponible en supplément.Un cadre de vie pratiq",
+      "photos": [
+        "https://img.locservice.fr/ngMcFAPF7Mfq9w7Nd61kluiuXBjSy1FrdBZaV-x8CzQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LTdkZTJlZWJkMDhj/ODc2OTQ5YzMyZDJk/NzkzMTNkODA1MGYx/ZTkyMDIuanBn.jpg",
+        "https://img.locservice.fr/dI9CqmnTwCOeCLtC9C5EBvn44UzEdHDOcNICV3BQvAU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LWM5ZjZjZWUxNDM3/NzM4NDA1OGNmMWQ3/ODY2M2FhODUyYjE2/ZGVhYzguanBn.jpg",
+        "https://img.locservice.fr/ACY2zjEyIZzRkUB5Y2b9C8c2bCmF58_bTyzKyMnwL20/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LWY2YWVmNmUyMDVi/Y2JhOTdkZWQ2ODQz/YWQ0MTk5NWNkMjlh/Y2I2NmMuanBn.jpg",
+        "https://img.locservice.fr/HFi59nBmYLXcxHNuhcLORa4YygD4TwW8r4CRgtTGZYA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LWMyODFjZjhjM2Ez/MjU4MmJkN2FjM2M3/NmMwNjhjMWM3OWRl/OGE2ZGUuanBn.jpg",
+        "https://img.locservice.fr/5hRteUTJeGG3YgJiP6TekCDFamyHmsbWAKCYF-itNE8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LTBlY2Q0NmI5NmI0/YWFlYzY0OTU2NWZl/MjExZjhlNzNmZTZm/MjdlYWMuanBn.jpg",
+        "https://img.locservice.fr/bygyEBwlLQIQ-bL0uyzWJ5QPI0ZUeh6w0RcviywzAL8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LTRiNGQyMjc0MGM1/OTVmODU1ODljZGJh/ZDg4NTRkYmY1YmY3/MDI2MjYuanBn.jpg",
+        "https://img.locservice.fr/Cp84-wcdovY9oe3HTS3wYu3cXOOVZP8_bRv2gvWmevg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LWQ4N2QwNjJkZTUx/ZGQ1OTU2ZWIyNTU2/ZWM4YzY4ZjEyNTll/NTA5MDQuanBn.jpg",
+        "https://img.locservice.fr/KyMuT1KpIBH4sgJL-UnNGKKCGidXoDy22eAxc2KkU6Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNTZh/ZS03OTExLWJmOWUt/NjQ3NzE2ZGQ3MGE3/LTdhZWFkYWM3MmE0/Zjc1NWI5OWNhZTZl/NjUwNWI5YWNjOTM1/MGIyM2MuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "loyer 750.0 € légèrement au dessus de 700 €"
+      ],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 45.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-17T04:36",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-118214548352",
+      "ville": "Bègles",
+      "vue_le": "2026-12-17T04:36",
+      "zone": "Bègles (proche tram C)"
     },
     "fce85ed1f4a4": {
       "charges": 50,
