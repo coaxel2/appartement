@@ -117,6 +117,50 @@
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "027f09eceaa8": {
+      "charges": 54.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "Mérignac proche du Parc de bourran dans un quartier calme, Appartement de type 3 piéces en duplex avec une terrasse de 29 m2 et un garage proche des commerces et des transports - Appartement entièrement rafraîchi comprenant une entrée, un séjour donnant sur la terrasse de 29 m2, une cuisine, deux chambres avec placards, une salle de bains et un wc.Merci de déposer votre dossier sur le site Foncia.com pour organiser une visite  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-22",
+      "expiree": null,
+      "exterieur": "Mérignac proche du Parc de bourran dans un quartier calme, Appartement de type 3 piéces en duplex avec une terrasse de 29 m2 et un garage proche des commerces et des transports - Appartement entièreme",
+      "loyer_cc": 1000.0,
+      "loyer_total": 1000.0,
+      "meuble": false,
+      "parking": "Mérignac proche du Parc de bourran dans un quartier calme, Appartement de type 3 piéces en duplex avec une terrasse de 29 m2 et un garage proche des commerces et des transports - Appartement entièreme",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b1abdd566842314dcf2f3e8/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68db9e11e3024a0a7e2760bb/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1abe0ded04ddb5a56da8cb/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1abe1d793f6f54c408c4c9/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1abe279b21a031d10efe3c/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1abe32ed04ddb5a56da901/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1abe42ff020cb8b161fab3/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-11",
+      "quartier": "43 Allee Du Moulin",
+      "raisons_rejet": [
+        "loyer 1000.0 € > 750 €",
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 56.39,
+      "titre": "Appartement T3 56.39 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331724679.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "044efbe5be96": {
       "charges": 120,
       "code_postal": "33300",
@@ -319,6 +363,7 @@
       "contact": "Foncia",
       "description": " A LOUER - BORDEAUX BASSINS A FLOTSAppartement 2 pièces situé au quatrième étage avec balcon, comprenant un séjour/cuisine, une chambre, une salle de bains et wc. une place de stationnement complète le tout. Eau comprise dans les charges, chauffage individuel électrique, eau chaude comprise dans les charges.Merci de déposer votre dossier sur le site Foncia.com pour organiser une visite  La location pourra être déléguée à Foncia Développement et Location.",
       "disponible": "2026-11-19",
+      "expiree": true,
       "exterieur": "A LOUER - BORDEAUX BASSINS A FLOTSAppartement 2 pièces situé au quatrième étage avec balcon, comprenant un séjour/cuisine, une chambre, une salle de bains et wc",
       "loyer_cc": 668.0,
       "loyer_total": 668.0,
@@ -346,7 +391,7 @@
       "trouvee_le": "2026-12-13T04:41",
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/330699636.htm",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-13T04:41",
+      "vue_le": "2026-12-18T04:41",
       "zone": "Bordeaux Bassins à flot / Bacalan"
     },
     "069c8aed7300": {
@@ -1287,6 +1332,47 @@
       "vue_le": "2026-11-18T18:20",
       "zone": "Bègles (proche tram C)"
     },
+    "15f2915bb9ab": {
+      "charges": 36.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "Dans une résidence récente latitude 40 propose un bien de 3 pièces comprenant une entrée, une pièce de vie donnant sur une terrasse, deux chambres, une salle de bains et un wc séparés une place de parking. Bien soumis à plafonds de ressources de type PINEL.&g; Vous êtes intéressés par ce logement? Déposez sans attendre votre dossier de candidature sur le site de notre agence FONCIA,COM et nous vous contacterons pour organiser la visite du bien.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2027-01-05",
+      "expiree": null,
+      "exterieur": "Dans une résidence récente latitude 40 propose un bien de 3 pièces comprenant une entrée, une pièce de vie donnant sur une terrasse, deux chambres, une salle de bains et un wc séparés une place de par",
+      "loyer_cc": 797.34,
+      "loyer_total": 797.34,
+      "meuble": false,
+      "parking": "Dans une résidence récente latitude 40 propose un bien de 3 pièces comprenant une entrée, une pièce de vie donnant sur une terrasse, deux chambres, une salle de bains et un wc séparés une place de par",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/698b61a1cc5f554ac63e0466/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/698b34bd9627fe17f5c7d1ca/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b17bf570690b7b69dc148d9/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b17bf6362656b39140e017d/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-07",
+      "quartier": "40 Avenue Fustel De Coulanges",
+      "raisons_rejet": [
+        "loyer 797.34 € > 750 €",
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 62.68,
+      "titre": "Appartement T3 62.68 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331736191.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "175e5bd98043": {
       "code_postal": "33600",
       "description": "Location appartement à Pessac - 690 € - 47 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 2 pièces Pessac Location appartement 47 m² 690 € Location appartement T2 à Pessac 690 € / mois charges comprises Récent Pessac (33600) 47 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-115513143605 Description de l'appartement A LOUER PESSAC - Face au stade Bellegrave - Appartement de type 2 dans résidence récente comprenant une entrée, un Wc, une salle de bains, une chambre avec placard, une cuisine indépendante aménagée et équipée, un séjour donnant sur un balcon. Place de parking privative en sous-sol. Disponible de suite. LAFORET PESSAC Voir la suite À propos du prix Loyer (charges comprises) 690 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (47 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Ascenseur Stationnement possible Découvrez votre quartier Pessac (33600) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement très énergivore Émission de Gaz à Effet de Serre : NA L’indicateur GES (Gaz à Effet de Serre) mesure la quantité de gaz à effet de serre émise par le logement, principalement liée au chauffage, à l’eau chaude et à la production d’énergie. La note va de A (peu d’émissions) à G (fortes émissions). Cette information vous permet d’évaluer l’impact environnemental du logement. Échelle GES à partir de 2024 Faible émission de GES A ≤ 6 kg CO²/m²/an B 7 à 11 kg CO²/m²/an C 12 à 30 kg ",
@@ -1434,6 +1520,36 @@
       "ville": "Mérignac",
       "vue_le": "2026-11-21T18:21",
       "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
+    "1cc0e94b2ae8": {
+      "code_postal": "33160",
+      "description": "Location appartement à Saint-Médard-en-Jalles - 590 € - 44 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Saint-Médard-en-Jalles Location Saint-Médard-en-Jalles Location appartement Saint-Médard-en-Jalles Location appartement 2 pièces Saint-Médard-en-Jalles Location appartement 44 m² 590 € Appartement T2 avec jardin à louer à St Médard en Jalles 590 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo 🔥 Moins de 7 jours Saint-Médard-en-Jalles (33160) 44 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-118736281509 Description de l'appartement Proche du centre équestre, forêt, écoles et commerces. Le bien se compose d'une entrée, d'un séjour-cuisine, d'une chambre, d'un WC séparé, d'une salle d'eau, d'une terrasse et d'un jardin privatif. 1 place de parking n° 2 au sous sol La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 590 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (44 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Jardin Stationnement possible Découvrez votre quartier Saint-Médard-en-Jalles (33160) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement très énergivore Émission de Gaz à Effet de Serre : NA L’indicateur GES (Gaz à Effet de Serre) mesure la quantité de gaz à effet de serre émise par le logement, principalem",
+      "exterieur": "Les + de cette location Balcon ou terrasse Jardin Stationnement possible Découvrez votre quart",
+      "loyer_cc": 590.0,
+      "loyer_total": 590.0,
+      "meuble": false,
+      "parking": "1 place de parking n° 2 au sous sol La location pourra être déléguée à Foncia Dév",
+      "photos": [
+        "https://img.locservice.fr/tfvxI8dNQh9scOScI2rrpMfj2odRGTgKSAT7k8MKULk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjg2YzUtNjUx/MS03ZWE4LWIxNzMt/YzQ0ZTFkNzZhYjM4/LWY5YjA1NGJkZDk5/N2EzMDkyZTA0NGQ5/MDQ1NDhjNDU2YTg1/NmRkZjcuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 50 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 44.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 50,
+      "trajet_omnes_itineraire": "bus puis tram",
+      "trajet_omnes_min": 50,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-st-medard-en-jalles/p-cf-118736281509",
+      "ville": "Saint-Médard-en-Jalles",
+      "vue_le": "2026-12-18T04:35",
+      "zone": "Le Haillan / Saint-Médard-en-Jalles"
     },
     "1f65a9e265ab": {
       "code_postal": "33126",
@@ -1598,7 +1714,7 @@
     },
     "27eff22a2382": {
       "code_postal": "33000",
-      "description": "Location appartement à Bordeaux - 728 € - 39 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 39 m² 728 € Appartement T2 à louer à Bordeaux 728 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo 🔥 Moins de 7 jours Bordeaux (33000) 39 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116866323571 Description de l'appartement Tout savoir sur ce bien EXCLUSIVITÉ - EN BON ÉTAT GÉNÉRAL À louer : à BORDEAUX (33000), près de la Place de la Victoire, venez découvrir cet appartement en duplex de 2 pièces de 39,74 m². Cet appartement est agencé comme suit : un séjour de 21 m², une chambre, une cuisine américaine et une salle de bains. Voir plus Le logement bénéficie d'un chauffage individuel électrique. Cet appartement de 2 pièces est en bon état général. Pour vos véhicules, ce bien est mis en location avec une place de parking, véritable atout pour le quartier. Le bien est situé à proximité des commerces. On trouve des écoles (de la maternelle au lycée) à moins de 10 minutes du bien. L'aéroport Bordeaux-Merignac est situé à moins de 12 km. Le cinéma d'art et d'essai Utopia vous accueille non loin du logement pour vos loisirs, ainsi que quatre théâtres. Il y a également tout un panel de restaurants, trois bureaux de poste et un institut universitaire. Enfin 4 marchés animent le quartier. Le bien est soumis au statut de la copropriété. Loyer de 728,16 euros par mois charges comprises dont 83,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 750,58 euros. Les honoraires charge locataire sont de 516,62 euros ( soit 13,00 euros/m² ) dont 120,41 euros pour état des lieux ( soit 3,03 euros/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : https://www.citya.com/agences-immobilieres/talence-33400/184#bareme-location Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 590 et 850 euros. Prix moyens des énergies indexés en 2021. Zone soumise à encadrement des loyers. Le loyer de base du bien proposé est de 645,16 euros, le loyer de référence majoré (fixé par arrêté préfectoral) est de 695,45 eurosLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr. *Service facultatif. Contribution annuelle \"attentats\" non",
+      "description": "Location appartement à Bordeaux - 728 € - 39 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 39 m² 728 € Appartement T2 à louer à Bordeaux 728 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo Récent Bordeaux (33000) 39 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116866323571 Description de l'appartement Tout savoir sur ce bien EXCLUSIVITÉ - EN BON ÉTAT GÉNÉRAL À louer : à BORDEAUX (33000), près de la Place de la Victoire, venez découvrir cet appartement en duplex de 2 pièces de 39,74 m². Cet appartement est agencé comme suit : un séjour de 21 m², une chambre, une cuisine américaine et une salle de bains. Voir plus Le logement bénéficie d'un chauffage individuel électrique. Cet appartement de 2 pièces est en bon état général. Pour vos véhicules, ce bien est mis en location avec une place de parking, véritable atout pour le quartier. Le bien est situé à proximité des commerces. On trouve des écoles (de la maternelle au lycée) à moins de 10 minutes du bien. L'aéroport Bordeaux-Merignac est situé à moins de 12 km. Le cinéma d'art et d'essai Utopia vous accueille non loin du logement pour vos loisirs, ainsi que quatre théâtres. Il y a également tout un panel de restaurants, trois bureaux de poste et un institut universitaire. Enfin 4 marchés animent le quartier. Le bien est soumis au statut de la copropriété. Loyer de 728,16 euros par mois charges comprises dont 83,00 euros par mois de provision pour charges (soumis à la régularisation annuelle). Soit avec Assurance Habitation et Assistance* ( 22.42 euros ) : 750,58 euros. Les honoraires charge locataire sont de 516,62 euros ( soit 13,00 euros/m² ) dont 120,41 euros pour état des lieux ( soit 3,03 euros/m² ). Vous pouvez consulter les barèmes d'honoraires à l'adresse suivante : https://www.citya.com/agences-immobilieres/talence-33400/184#bareme-location Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 590 et 850 euros. Prix moyens des énergies indexés en 2021. Zone soumise à encadrement des loyers. Le loyer de base du bien proposé est de 645,16 euros, le loyer de référence majoré (fixé par arrêté préfectoral) est de 695,45 eurosLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr. *Service facultatif. Contribution annuelle \"attentats\" non comprise. V",
       "exterieur": null,
       "loyer_cc": 728.0,
       "loyer_total": 728.0,
@@ -1626,7 +1742,7 @@
       "trouvee_le": "2026-12-11T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "282554c70849": {
@@ -1774,6 +1890,52 @@
       "vue_le": "2026-11-19T18:19",
       "zone": "Eysines (proche tram D)"
     },
+    "2b7119964f4e": {
+      "charges": 50.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "Situé à proximité de la place Capeyron et de toutes les commodités, ce bien saura séduire ceux qui recherchent confort et praticité au quotidien.Une entrée dessert un séjour avec cuisine ouverte, véritable espace de vie convivial, ainsi que deux chambres et une salle de bains. Un wc indépendant complète cette disposition fonctionnelle.Prolongé par une loggia, l'appartement offre un espace extérieur privatif . Une place de parking en sous-sol complète ce bien.N'hésitez pas à déposer votre dossier sur notre site foncia.com afin de programmer une visite .Bien soumis à la loi Pinel.Si vous êtes intéressés par ce logement, il vous faudra déposer votre dossier de candidature en ligne et nous vous recontacterons ensuite pour la visite.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-10-01",
+      "expiree": null,
+      "exterieur": "Prolongé par une loggia, l'appartement offre un espace extérieur privatif",
+      "loyer_cc": 710.0,
+      "loyer_total": 710.0,
+      "meuble": false,
+      "parking": "Une place de parking en sous-sol complète ce bien",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6acfb4b92a492da675b59327/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acf34de316647f550bb0b81/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb4f1d28cbdcbb1e9404b/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb4f61e5b0f4181541dbf/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb4fa5a59a90c3d84e6b4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb50384f062da61e398e3/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb509026ed2a6791066dd/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6acfb5a6be5378fa5cc485d9/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [
+        "loyer 710.0 € légèrement au dessus de 700 €"
+      ],
+      "publie_le": "2026-10-13",
+      "quartier": "Rce Les Terrasses De Capeyron 4 Avenue Leon Blum",
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 59.8,
+      "titre": "Appartement T3 59.8 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331709463.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "2d5f1517e6c1": {
       "charges": 50,
       "code_postal": "33150",
@@ -1809,6 +1971,51 @@
       "ville": "Cenon",
       "vue_le": "2026-12-12T04:37",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
+    },
+    "2dee14ddd1aa": {
+      "charges": 38.33,
+      "code_postal": "33400",
+      "contact": "Foncia",
+      "description": "Talence : à louer ce bien de 3 pieces en duplex comprenant une pièce de vie de 35m² donnant sur une terrasse et jardin privatif, cuisine ouverte aménagée.A l'étage deux chambres avec des placards, salle d'eau et wc et possède un stationnement privé extérieurEau chaude et chauffage electrique individuelsLibre de suite Merci de déposer votre dossier sur foncia.com pour organiser une visite  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-04",
+      "expiree": null,
+      "exterieur": "Talence : à louer ce bien de 3 pieces en duplex comprenant une pièce de vie de 35m² donnant sur une terrasse et jardin privatif, cuisine ouverte aménagée",
+      "loyer_cc": 1075.29,
+      "loyer_total": 1075.29,
+      "meuble": false,
+      "parking": "A l'étage deux chambres avec des placards, salle d'eau et wc et possède un stationnement privé extérieurEau chaude et chauffage electrique individuelsLibre de suite Merci de déposer votre dossier sur ",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/67851fa84be66719ece2b105/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e805692d13c955f975b/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80654aa27f7fb23fb5/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e808d16560181d46810/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80cf137438bee37545/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/67851f9f4be66719ece2aee4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/67851fb93d179916c63efbe4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/67851fc4c118c1c08dcbc092/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "publie_le": "2026-11-04",
+      "quartier": "Domaine De Raba _ Apt D8 37 Rue Remi Belleau",
+      "raisons_rejet": [
+        "loyer 1075.29 € > 750 €",
+        "trajet estimé Omnes 32 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 63.41,
+      "titre": "Appartement T3 63.41 m² Talence",
+      "trajet_estime_min": 32,
+      "trajet_omnes_itineraire": "tram B direct",
+      "trajet_omnes_min": 32,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/talence-33400/appartement/331649305.htm",
+      "ville": "Talence",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Talence (proche tram B)"
     },
     "2ebcda8a88c4": {
       "code_postal": "33140",
@@ -1926,7 +2133,7 @@
       "trouvee_le": "2026-12-15T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117382563685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3030c837e250": {
@@ -1973,7 +2180,7 @@
       "trouvee_le": "2026-12-12T04:37",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116985213714",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Chartrons / Jardin Public"
     },
     "31591244ccf5": {
@@ -2022,6 +2229,7 @@
       "contact": "via LocService (gestion déléguée possible à Foncia)",
       "description": "Location appartement à Bruges - 729 € - 47 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bruges Location Bruges Location appartement Bruges Location appartement 2 pièces Bruges Location appartement 47 m² 729 € Appartement T2 à louer à Bruges 729 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > 1 photo Récent Bruges (33520) 47 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-116048223625 Description de l'appartement Bruges, proche du Lac, appartement T2 au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec coin cuisine équipée donnant sur un balcon, une chambre avec placards et une salle d'eau attenante, un wc séparé. Le logement bénéficie d'un parking.Eau froide non comprise dans les charges. Chauffage et eau chaude: individuel, au gaz.Disponible de suite. La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 729 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (47 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Ascenseur Stationnement possible Découvrez votre quartier Bruges (33520) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement très énergivore Émission de Gaz à Effet de Serre : NA L’indicateur GES (Gaz à Effet de Serre) mesure la quantité de gaz à effet de serre émise par le logement, principalement lié",
       "disponible": "de suite",
+      "expiree": true,
       "exterieur": "rée avec placard, un séjour avec coin cuisine équipée donnant sur un balcon, une chambre avec placards et une salle d'eau attenante, un wc",
       "loyer_cc": 729.0,
       "loyer_total": 729.0,
@@ -2054,7 +2262,7 @@
       "trouvee_le": "2026-12-03T07:21",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bruges/p-cf-116048223625",
       "ville": "Bruges",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:41",
       "zone": "Bruges"
     },
     "3331658056fe": {
@@ -2247,7 +2455,7 @@
       "trouvee_le": "2026-12-08T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116639433703",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3a7fb74a2d8e": {
@@ -2370,6 +2578,50 @@
       "vue_le": "2026-12-13T04:41",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "3d15e8f54e6e": {
+      "charges": 113.0,
+      "code_postal": "33130",
+      "contact": "Foncia",
+      "description": "A proximité du tram C \\\"TERRES NEUVES\\\", Dans résidence récente sécurisée et calme, un appartement type 2 au 2eme étage comprenant un séjour avec cuisine, une salle d'eau avec WC, une chambre et un balcon grand filant. Chauffage et eau inclus.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2027-01-03",
+      "expiree": null,
+      "exterieur": "A proximité du tram C \\\"TERRES NEUVES\\\", Dans résidence récente sécurisée et calme, un appartement type 2 au 2eme étage comprenant un séjour avec cuisine, une salle d'eau avec WC, une chambre et un ba",
+      "loyer_cc": 793.0,
+      "loyer_total": 793.0,
+      "meuble": false,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/64850e80a2820afcf4d04945/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e809d5c0d47669493c0/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80c9443a1da829d757/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80cb557b91984b5221/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80cfc0908eb49009da/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "publie_le": "2026-12-17",
+      "quartier": "Rce Le Belem - Appt 205, 45 Rue Des Muriers",
+      "raisons_rejet": [
+        "loyer 793.0 € > 750 €",
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 54.85,
+      "titre": "Appartement T2 54.85 m² Bègles",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/begles-33130/appartement/331736492.htm",
+      "ville": "Bègles",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Bègles (proche tram C)"
+    },
     "3fd6035c98fd": {
       "charges": 110.0,
       "code_postal": "33000",
@@ -2423,13 +2675,13 @@
       "meuble": false,
       "parking": null,
       "photos": [
-        "https://storage.fonciamillenium.net/thumbnail/6501c9a9d8bc2c34d2692710/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084be5388efff95714d8c1/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084bee388efff95714db29/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084bf9388efff95714deb9/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084c03388efff95714e2d0/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084c0e7dc04aea192dc070/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/65084c18388efff95714e9c8/1/1920/1024"
+        "https://img.locservice.fr/aWBadNGrbEYdbOpAhxh-iH0rA04fhsRB5OitUqTWYow/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LTJkMzFlZmI1MTM5/YWFkM2UyY2Q0MDY5/ZGM2ODExZWRkMjFl/OTBkOWYuanBn.jpg",
+        "https://img.locservice.fr/pqIl7nvH7BN23g7n1ozBSXum0IwfOmFdaniI1NZESX8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LTEyMmEzZDhiMTM3/NjJkZDlmNWJlMTIz/NDk3OThjZDc1ZDc2/YzdjODcuanBn.jpg",
+        "https://img.locservice.fr/pg5WvjmF-y9G30bgT1YXSpQsoxulr7W6nFJvG4ulRdI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LWZlYmI3MjY2OWUz/MzUyYjA4ZGUyZGQz/NjM1ZWExMzIwMzEx/OGNiYWUuanBn.jpg",
+        "https://img.locservice.fr/xFuP3oCPzgq8-ZJIwNZIjYcqqdfti0nvlL0RTjX7g9s/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LTlmNGU0NGY5MTRh/MjA0NDJlZTFjZDQ5/NTgwZWFmMGU0YTFh/NWJkZjQuanBn.jpg",
+        "https://img.locservice.fr/ZQP1Ed3oilxubeC8DkbtBuociQr6PCAT-7GACW7dKhw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LWRiMTBkYTk5YmZl/MTQ0N2IxM2U1ZmRk/M2ZjZjcwZDNmYWY3/Zjk5ZWQuanBn.jpg",
+        "https://img.locservice.fr/nLIXT5xAmYeJDddNofYvIdnqkB0qzsroOWEiDZeRols/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LWVjYjkwOTljZDE5/Mjc4YjRjNmYwZDgz/Mjc2NDgzYTVhOGIw/NTVlZmMuanBn.jpg",
+        "https://img.locservice.fr/Pk6w_nZzpTpYd2HquofTBBmxXok6m50Gt_rDk811Mg0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjgyMjgtNWQ2/YS03MDIyLWI1ZjEt/ZWU5ZDQyZTY3NDJk/LThlMTkyZGFiYTRm/NDhkMzEyYzMwMjg4/YjIyMGJhZWZkMGUz/OWJmZDkuanBn.jpg"
       ],
       "pieces": 2,
       "points_a_verifier": [
@@ -2440,7 +2692,7 @@
       "site": "LocService",
       "statut": "a_verifier",
       "surface_m2": 50.0,
-      "titre": "T2 50 m² balcon et cave près du CHU",
+      "titre": "Appartement T2 à louer",
       "trajet_estime_min": 25,
       "trajet_omnes_itineraire": "tram B direct",
       "trajet_omnes_min": 25,
@@ -2448,7 +2700,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118214548334",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4190951dc430": {
@@ -3094,7 +3346,7 @@
       "trouvee_le": "2026-12-04T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "53d79384cab3": {
@@ -3291,7 +3543,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/190503",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "5a7e998bfa7f": {
@@ -3878,6 +4130,50 @@
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "6ba141b2600c": {
+      "charges": 60.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "LOCATION 100% EN LIGNE Mérignac Soleil, dans une résidence neuve proche commerces et tram ligne A, loue T2 de 46m2 au 4ème étage avec ascenseur.Ce logement est composé d'une entrée avec placard, d'une pièce de vie avec cuisine équipée et aménagée donnant sur un balcon, d'une chambre et d'une salle d'eau avec WC.1 place de parking vient compléter ce bien.N'hésitez pas à déposer votre dossier sur notre site internet Foncia au plus vite.Cette location se fera uniquement par le biais de notre nouveau service MA LOCATION FACILE 100% en ligne (dépôt du dossier / visite en ligne / signature du bail à distance).",
+      "disponible": "2027-01-08",
+      "expiree": null,
+      "exterieur": "Ce logement est composé d'une entrée avec placard, d'une pièce de vie avec cuisine équipée et aménagée donnant sur un balcon, d'une chambre et d'une salle d'eau avec WC",
+      "loyer_cc": 775.43,
+      "loyer_total": 775.43,
+      "meuble": false,
+      "parking": "1 place de parking vient compléter ce bien",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/68b011c676642f93e4a2199a/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b0119194b1aec2b40f2d64/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b011a487c9cad011604eaf/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b011b056305deb2c1db9e7/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b011d1683cfb31c6777e40/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b011e394b1aec2b40f3ccf/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/68b011ea94b1aec2b40f3e45/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-15",
+      "quartier": "6 Rue Germaine Tillion",
+      "raisons_rejet": [
+        "loyer 775.43 € > 750 €",
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 46.7,
+      "titre": "Appartement T2 46.7 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331736981.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "6d1914c2c376": {
       "charges": 287.42,
       "code_postal": "33100",
@@ -3920,6 +4216,50 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Bastide (rive droite)"
+    },
+    "6df9994e8bd6": {
+      "charges": 40.0,
+      "code_postal": "33130",
+      "contact": "Foncia",
+      "description": "Centre ville de Bègles entre le TRAM et la mairie, à proximité des  commerces, dans une résidence récente et sécurisée, appartement fonctionnel disposant d'une entrée avec placard, d'un séjour avec son espace cuisine donnant sur un balcon, deux chambres (avec placard de rangement), un cellier, une salle de bain et un wc séparé.L'appartement dispose de son emplacement de parking privatif ainsi que d'un local vélo.Vous êtes interessé? déposez directement votre dossier sur le site FONCIA.COM vous serez ensuite recontacté afin d'effectuer une visite de ce bien.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-29",
+      "expiree": null,
+      "exterieur": "Centre ville de Bègles entre le TRAM et la mairie, à proximité des  commerces, dans une résidence récente et sécurisée, appartement fonctionnel disposant d'une entrée avec placard, d'un séjour avec so",
+      "loyer_cc": 830.0,
+      "loyer_total": 830.0,
+      "meuble": false,
+      "parking": "L'appartement dispose de son emplacement de parking privatif ainsi que d'un local vélo",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf21e9f80548a4b7b7931/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80d248162ed79baa0a/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf217f52fa1360018cdb4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf227493c54cdffbf12d2/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf230be2c1f7cd5fb2d31/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf23fff2ba350894e9725/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1bf246493c54cdffbf12e3/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "publie_le": "2026-11-24",
+      "quartier": "1 Place Du Bicentenaire",
+      "raisons_rejet": [
+        "loyer 830.0 € > 750 €",
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 60.38,
+      "titre": "Appartement T3 60.38 m² Bègles",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/begles-33130/appartement/331726159.htm",
+      "ville": "Bègles",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Bègles (proche tram C)"
     },
     "7078acc17e3b": {
       "charges": 0,
@@ -4209,6 +4549,95 @@
       "vue_le": "2026-12-16T04:36",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
+    "7e2929dd7d49": {
+      "charges": 29.0,
+      "code_postal": "33400",
+      "contact": "Foncia",
+      "description": "Proche de l'arrêt de TRAMWAY PEIXOTTO et de ses commerces. Dans une résidence récente avec PISCINE et un gardien. Un appartement T2 MEUBLÉ au 4éme étage comprenant une entrée, un séjour avec une cuisine équipée, une chambre avec placards,  une salle de bain avec WC . Un BALCON et une place de parking sécurisée. Eau et chauffage au GAZ INDIVIDUELS.  Libre le 8/01/2027 *** DEPOSEZ VOTRE DOSSIER EN LIGNE SUR FONCI@.COM AFIN D'ETRE RECONTACTÉ POUR UNE VISITE ***   La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2027-01-08",
+      "expiree": null,
+      "exterieur": "Un BALCON et une place de parking sécurisée",
+      "loyer_cc": 765.0,
+      "loyer_total": 765.0,
+      "meuble": true,
+      "parking": "Un BALCON et une place de parking sécurisée",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b1a63c50560e55ff69b646f/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1a63d2f4c95c00fc77a3b5/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1a63d6c4eae8a817934ae5/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1a63d9f4c95c00fc77a3bf/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1a63dcdbb44579e889bf61/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1a650edbb44579e889c138/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1ad49e007687d294e11bc1/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b1ad4a6ba83280f67fb19d1/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-09",
+      "quartier": "Residence Pur - Bat B - Apt 402 10 Avenue Georges Lasserre",
+      "raisons_rejet": [
+        "loyer 765.0 € > 750 €",
+        "trajet estimé Omnes 32 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 42.61,
+      "titre": "Appartement T2 42.61 m² Talence",
+      "trajet_estime_min": 32,
+      "trajet_omnes_itineraire": "tram B direct",
+      "trajet_omnes_min": 32,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/talence-33400/appartement/331736606.htm",
+      "ville": "Talence",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Talence (proche tram B)"
+    },
+    "8038c2e8cc23": {
+      "charges": 70.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "MERIGNAC proche du Parc Bourran, Dans une résidence calme et bien entretenue, Appartement spacieux de deux pièces composé d'une entrée avec nombreux rangements, d'une vaste pièce principale donnant sur une belle terrasse et un balcon, d'une cuisine, une salle de bains, un W.C séparé., une chambre donnant sur un balcon - une place de parkingVous êtes interessé? déposez directement votre dossier de location sur l'annonce du site FONCIA.COM vous serez ensuite contacté afin d'effectuer la visite.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-16",
+      "expiree": null,
+      "exterieur": "MERIGNAC proche du Parc Bourran, Dans une résidence calme et bien entretenue, Appartement spacieux de deux pièces composé d'une entrée avec nombreux rangements, d'une vaste pièce principale donnant su",
+      "loyer_cc": 742.0,
+      "loyer_total": 742.0,
+      "meuble": false,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b068d49664ab35a10fecaef/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afdbfb425fc6bdf46f6aee6/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afdbfb8bae1f66e4a892805/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b068d4a98d0b4345a2bd5c6/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b068d605fb042e02580a3e6/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "loyer 742.0 € légèrement au dessus de 700 €",
+        "parking non précisé"
+      ],
+      "publie_le": "2026-11-19",
+      "quartier": "13 Rue De Perigueux",
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 55.0,
+      "titre": "Appartement T2 55.0 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331723621.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "84f80760b11a": {
       "charges": 230.0,
       "code_postal": "33000",
@@ -4390,7 +4819,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -4957,7 +5386,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "982a94b6236c": {
@@ -5226,6 +5655,52 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "9ff80778f8c6": {
+      "charges": 28.0,
+      "code_postal": "33130",
+      "contact": "Foncia",
+      "description": "Situé au sein d'une résidence sécurisée, ce lumineux appartement bénéficie d'un emplacement privilégié, à proximité immédiate des commodités : supermarché à 300 m, bus à 230 m et tramway à 300 m.Vous apprécierez sa terrasse, idéale pour profiter des beaux jours.Stationnement sécurisé disponible en supplément.Un cadre de vie pratique et agréable, à découvrir sans tarder !Merci de déposer votre dossier sur le site Foncia.com pour organiser une visite  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-12",
+      "expiree": null,
+      "exterieur": "Vous apprécierez sa terrasse, idéale pour profiter des beaux jours",
+      "loyer_cc": 750.0,
+      "loyer_total": 750.0,
+      "meuble": false,
+      "parking": "Stationnement sécurisé disponible en supplément",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6afd56fa5b0eca8e3fdadd8c/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd56e298bb33253c6ccdcd/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd56ec5925f3475c3888c6/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd56f05925f3475c3888cf/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd5702b800c5cceca919f4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd570d12d096f225bb2780/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6afd576432b65109f1c0f19c/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b00211734e9c93f74f6c1e3/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "loyer 750.0 € légèrement au dessus de 700 €"
+      ],
+      "publie_le": "2026-11-19",
+      "quartier": "13 Rue Louis Denis Mallet Residence Terra Sylva",
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 45.63,
+      "titre": "Appartement T2 45.63 m² Bègles",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/begles-33130/appartement/331729850.htm",
+      "ville": "Bègles",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Bègles (proche tram C)"
     },
     "a04e4f94a2d5": {
       "code_postal": "33000",
@@ -6184,6 +6659,48 @@
       "vue_le": "2026-12-12T04:37",
       "zone": "Eysines (proche tram D)"
     },
+    "bbbc585544db": {
+      "charges": 50.0,
+      "code_postal": "33700",
+      "contact": "Foncia",
+      "description": "PROCHE CHU ET ECOLES D'INFIRMIERE DANS RESIDENCE AVEC GARDIEN SEJOUR OUVERT SUR BALCON PARKING pièce principale avec kitchenette, chambre, salle de bains et wc chambre avec s/de bains-wc attenants parking 123  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-09-11",
+      "expiree": null,
+      "exterieur": "PROCHE CHU ET ECOLES D'INFIRMIERE DANS RESIDENCE AVEC GARDIEN SEJOUR OUVERT SUR BALCON PARKING pièce principale avec kitchenette, chambre, salle de bains et wc chambre avec s/de bains-wc attenants par",
+      "loyer_cc": 690.0,
+      "loyer_total": 690.0,
+      "meuble": false,
+      "parking": "PROCHE CHU ET ECOLES D'INFIRMIERE DANS RESIDENCE AVEC GARDIEN SEJOUR OUVERT SUR BALCON PARKING pièce principale avec kitchenette, chambre, salle de bains et wc chambre avec s/de bains-wc attenants par",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/64850e802a405128b7423f1e/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80f05dd48418f9a25e/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b23eac893e811ad1e5aec9f/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b23eaf9aee22383cce8312e/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b23ed1a065fd86a3f51cc2a/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b23edae8cf04363513e8ca7/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-17",
+      "quartier": "Residence Les Conviviales Ii Et Iii 2/4 Allee Des Fontaniles",
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 37.48,
+      "titre": "Appartement T2 37.48 m² Mérignac",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/merignac-33700/appartement/331704960.htm",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
+    },
     "bc62e40bc209": {
       "charges": 223.0,
       "code_postal": "33300",
@@ -6820,7 +7337,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -7024,6 +7541,51 @@
       "vue_le": "2026-12-16T04:37",
       "zone": "Bordeaux Bassins à flot / Bacalan"
     },
+    "d4c1106e6f24": {
+      "charges": 165.0,
+      "code_postal": "33130",
+      "contact": "Foncia",
+      "description": "T3 à louer – Quartier Terres Neuves à BèglesDans une résidence récente et sécurisée, à proximité immédiate des commerces et d'un arrêt de tramway C et F, découvrez ce T3 lumineux et fonctionnel.EntréeSéjour avec cuisine équipéeDeux chambres dont une avec un grand placard de rangementSalle de bains avec WCBalconPlace de parking privativeEAU et CHAUFFAGE COLLECTIFS, donc inclus dans le loyer.Cet appartement vous intéresse ? Candidatez directement sur notre site FONCIA.COM. Vous serez ensuite contacté(e) pour organiser la visite.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-11-29",
+      "expiree": null,
+      "exterieur": null,
+      "loyer_cc": 832.0,
+      "loyer_total": 832.0,
+      "meuble": false,
+      "parking": "EntréeSéjour avec cuisine équipéeDeux chambres dont une avec un grand placard de rangementSalle de bains avec WCBalconPlace de parking privativeEAU et CHAUFFAGE COLLECTIFS, donc inclus dans le loyer",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/64850e80dea7c158013f85a2/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e8006a129953b02e08a/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e8073c7a585c29bb334/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e809e3fa61f7b22a3b8/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80b33938970b355f9d/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80be7d2439d6ab1016/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6710b9db592c2e5959eb774c/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6710ba3b6381745f1f50e0d9/1/1920/1024"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "publie_le": "2026-10-29",
+      "quartier": "8 Allee Des Terres Neuves",
+      "raisons_rejet": [
+        "loyer 832.0 € > 750 €",
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 57.1,
+      "titre": "Appartement T3 57.1 m² Bègles",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/begles-33130/appartement/331726431.htm",
+      "ville": "Bègles",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Bègles (proche tram C)"
+    },
     "d52ab065f63c": {
       "charges": 20.0,
       "code_postal": "33000",
@@ -7219,6 +7781,48 @@
       "vue_le": "2026-11-29T07:22",
       "zone": "Bordeaux Chartrons / Jardin Public"
     },
+    "dce52f228089": {
+      "charges": 38.0,
+      "code_postal": "33130",
+      "contact": "Foncia",
+      "description": "Secteur BRIENNE au rez-de chaussée d'une résidence récente appartement T2 donnant côté rue, comprenant une entrée, un séjour, une chambre avec placard, une salle d'eau, un wc et place de parking. Chauffage individuel au gaz. Bien soumis à des plafonds de ressources de type PINEL.Libre le 03/01/2027==&g; Pour obtenir une visite de ce logement, il sera indispensable de déposer votre dossier de candidature sur notre site FONCIA.COMDès qu’une visite sera possible, nous prendrons alors contact avec vous.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2027-01-04",
+      "expiree": null,
+      "exterieur": null,
+      "loyer_cc": 633.0,
+      "loyer_total": 633.0,
+      "meuble": false,
+      "parking": "Secteur BRIENNE au rez-de chaussée d'une résidence récente appartement T2 donnant côté rue, comprenant une entrée, un séjour, une chambre avec placard, une salle d'eau, un wc et place de parking",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/64850e80100fbfd00c798a7f/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80572cc78575bd0453/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80a5e388fc263b6ce5/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/64850e80d7ef46ec0d70a79c/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b214a04bc7409fa7c38b3d0/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b214b8a55d858f91b42cebe/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-10",
+      "quartier": "Rce Les Jardins De Zoe - Appt 1, 38 Rue Henri Wallon",
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 47.5,
+      "titre": "Appartement T2 47.5 m² Bègles",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-18T04:37",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/begles-33130/appartement/331735371.htm",
+      "ville": "Bègles",
+      "vue_le": "2026-12-18T04:37",
+      "zone": "Bègles (proche tram C)"
+    },
     "dee2489d3579": {
       "code_postal": "33130",
       "contact": "Directe Location (frais de dossier 220 €)",
@@ -7330,7 +7934,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116736963685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e2b311d176ab": {
@@ -7404,7 +8008,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/204360",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e3319bb12f62": {
@@ -7606,18 +8210,16 @@
         "https://img.locservice.fr/5BiCQqdG5zQkE_E_RqNVnN_g7teVtcUfKYDnRRCI4m8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjdlMTQtOTVm/MC03ZDk5LTk5YmEt/NjkzMzdmMjQwOTRh/LWU4MWYzMzgyZTc1/M2NjNDI0YTQ3YjBi/ZTFjNGNiZmM2YTU1/MzEzNTguanBn.jpg",
         "https://img.locservice.fr/od_DzO3HT5FDniV2Ww72zM7IzJq-jRCoSOmYBw5e7Gc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjdlMTQtOTVm/MC03ZDk5LTk5YmEt/NjkzMzdmMjQwOTRh/LTQwNmMwZjQ2MjAz/NjQxOWIyNjA3MjUx/MWQ1ZGMyZmE4Nzcy/ODI2MzMuanBn.jpg"
       ],
-      "pieces": 1,
+      "pieces": 2,
       "points_a_verifier": [
         "parking non précisé"
       ],
       "quartier": "Bacalan",
-      "raisons_rejet": [
-        "1 pièce(s)"
-      ],
+      "raisons_rejet": [],
       "site": "LocService",
-      "statut": "rejetee",
+      "statut": "a_verifier",
       "surface_m2": 27.0,
-      "titre": "T1 27 m² à Bacalan",
+      "titre": "Appartement T2 à louer",
       "trajet_estime_min": 25,
       "trajet_omnes_itineraire": "tram B direct",
       "trajet_omnes_min": 25,
@@ -7625,7 +8227,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117719009509",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e970227fa170": {
@@ -7877,7 +8479,7 @@
       "site": "LocService",
       "statut": "a_verifier",
       "surface_m2": 45.0,
-      "titre": "T2 45 m² près de la gare Saint-Jean",
+      "titre": "Appartement T2 à louer",
       "trajet_estime_min": 15,
       "trajet_omnes_itineraire": "tram D puis à pied",
       "trajet_omnes_min": 15,
@@ -7885,7 +8487,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118101361041",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-17T04:36",
+      "vue_le": "2026-12-18T04:35",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "f47aa97dfe88": {
