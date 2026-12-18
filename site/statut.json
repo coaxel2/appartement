@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-18T05:34:34+01:00",
  "fin": null,
- "etape": "Recherche web 6 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, Brazza et au Lac",
+ "etape": "Recherche web 11 / 25 : T2 et T3 parking à Saint-Louis, Ravezies, Caudéran et Bordeaux Nord",
  "etapes": [
   {
    "heure": "2026-12-18T05:34:34+01:00",
@@ -22,6 +22,11 @@
    "heure": "2026-12-18T05:38:09+01:00",
    "texte": "Recherche web 6 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, Brazza et au Lac",
    "detail": "Orpi, Laforêt, Square Habitat, agences locales"
+  },
+  {
+   "heure": "2026-12-18T05:38:35+01:00",
+   "texte": "Recherche web 11 / 25 : T2 et T3 parking à Saint-Louis, Ravezies, Caudéran et Bordeaux Nord",
+   "detail": "Zimo et ParuVendu protégés, non ouverts"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 2 à vérifier (parking non précisé)",
@@ -30,5 +35,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-18T05:38:09+01:00"
+ "maj": "2026-12-18T05:38:35+01:00"
 }
