@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-18T05:34:34+01:00",
  "fin": null,
- "etape": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan et Bassins à flot",
+ "etape": "Recherche web 6 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, Brazza et au Lac",
  "etapes": [
   {
    "heure": "2026-12-18T05:34:34+01:00",
@@ -17,6 +17,11 @@
    "heure": "2026-12-18T05:37:14+01:00",
    "texte": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan et Bassins à flot",
    "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger"
+  },
+  {
+   "heure": "2026-12-18T05:38:09+01:00",
+   "texte": "Recherche web 6 / 25 : T2 et T3 avec garage au Bouscat, à Bruges, Brazza et au Lac",
+   "detail": "Orpi, Laforêt, Square Habitat, agences locales"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond, 2 à vérifier (parking non précisé)",
@@ -25,5 +30,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-18T05:37:14+01:00"
+ "maj": "2026-12-18T05:38:09+01:00"
 }
