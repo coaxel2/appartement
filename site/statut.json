@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-19T05:34:45+01:00",
  "fin": null,
- "etape": "Collecte directe LocService puis pages Foncia",
+ "etape": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan, Bassins à flot et Bruges",
  "etapes": [
   {
    "heure": "2026-12-19T05:34:45+01:00",
@@ -12,6 +12,11 @@
    "heure": "2026-12-19T05:34:51+01:00",
    "texte": "Collecte directe LocService puis pages Foncia",
    "detail": "T2 et T3 de la métropole"
+  },
+  {
+   "heure": "2026-12-19T05:37:49+01:00",
+   "texte": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan, Bassins à flot et Bruges",
+   "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger, Orpi"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -20,5 +25,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-19T05:34:51+01:00"
+ "maj": "2026-12-19T05:37:49+01:00"
 }
