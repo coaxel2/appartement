@@ -1,8 +1,8 @@
 {
- "en_cours": true,
+ "en_cours": false,
  "debut": "2026-12-19T05:34:45+01:00",
- "fin": null,
- "etape": "Rapport et mise à jour du site",
+ "fin": "2026-12-19T05:42:42+01:00",
+ "etape": "Recherche terminée",
  "etapes": [
   {
    "heure": "2026-12-19T05:34:45+01:00",
@@ -42,6 +42,11 @@
    "heure": "2026-12-19T05:42:38+01:00",
    "texte": "Rapport et mise à jour du site",
    "detail": "annonces.py rapport"
+  },
+  {
+   "heure": "2026-12-19T05:42:42+01:00",
+   "texte": "Recherche terminée",
+   "detail": "0 nouvelle annonce qui correspond"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -50,5 +55,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-19T05:42:38+01:00"
+ "maj": "2026-12-19T05:42:42+01:00"
 }
