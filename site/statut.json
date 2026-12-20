@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-20T05:34:51+01:00",
  "fin": null,
- "etape": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan, Bassins à flot, Bruges et Le Bouscat",
+ "etape": "Recherche web 6 / 25 : T2 et T3 avec garage à Bastide, Saint-Louis, Grand Parc et Bruges",
  "etapes": [
   {
    "heure": "2026-12-20T05:34:51+01:00",
@@ -17,6 +17,11 @@
    "heure": "2026-12-20T05:36:33+01:00",
    "texte": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan, Bassins à flot, Bruges et Le Bouscat",
    "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger"
+  },
+  {
+   "heure": "2026-12-20T05:37:13+01:00",
+   "texte": "Recherche web 6 / 25 : T2 et T3 avec garage à Bastide, Saint-Louis, Grand Parc et Bruges",
+   "detail": "Orpi, Laforêt, Square Habitat, Century 21, particuliers"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -25,5 +30,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-20T05:36:33+01:00"
+ "maj": "2026-12-20T05:37:13+01:00"
 }
