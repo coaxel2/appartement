@@ -1,52 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-19T05:34:45+01:00",
- "fin": "2026-12-19T05:42:42+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-20T05:34:51+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-19T05:34:45+01:00",
+   "heure": "2026-12-20T05:34:51+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-19T05:34:51+01:00",
-   "texte": "Collecte directe LocService puis pages Foncia",
-   "detail": "T2 et T3 de la métropole"
-  },
-  {
-   "heure": "2026-12-19T05:37:49+01:00",
-   "texte": "Recherche web 1 / 25 : T2 avec parking aux Chartrons, Bacalan, Bassins à flot et Bruges",
-   "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger, Orpi"
-  },
-  {
-   "heure": "2026-12-19T05:38:38+01:00",
-   "texte": "Recherche web 7 / 25 : T2 et T3 avec parking au Lac, Ginko, Bacalan, Le Bouscat et Bruges",
-   "detail": "Square Habitat, Orpi, Laforêt, Century 21, agences locales"
-  },
-  {
-   "heure": "2026-12-19T05:39:01+01:00",
-   "texte": "Recherche web 13 / 25 : T2 avec parking près des trams B et C, sources hors grands portails",
-   "detail": "Agences locales, résidences, particuliers"
-  },
-  {
-   "heure": "2026-12-19T05:39:28+01:00",
-   "texte": "Recherche web 19 / 25 : dernières requêtes, T2 et T3 avec parking à moins de 30 min",
-   "detail": "Bruges, Le Bouscat, Bacalan, Bastide"
-  },
-  {
-   "heure": "2026-12-19T05:39:44+01:00",
-   "texte": "Vérification des annonces affichées : photos et annonces retirées",
-   "detail": "Foncia, LocService, 123loger, Square Habitat"
-  },
-  {
-   "heure": "2026-12-19T05:42:38+01:00",
-   "texte": "Rapport et mise à jour du site",
-   "detail": "annonces.py rapport"
-  },
-  {
-   "heure": "2026-12-19T05:42:42+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -55,5 +15,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-19T05:42:42+01:00"
+ "maj": "2026-12-20T05:34:51+01:00"
 }
