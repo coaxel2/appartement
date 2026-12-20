@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 231,
+   "total": 232,
    "par_statut": {
-    "rejetee": 168,
+    "rejetee": 169,
     "correspond": 14,
     "a_verifier": 28,
     "incomplete": 21
    }
   },
-  "mise_a_jour": "2026-12-19T04:42"
+  "mise_a_jour": "2026-12-20T04:39"
  },
  "annonces": [
   {
@@ -2793,7 +2793,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-15T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2842,7 +2842,7 @@
     "loyer 715.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-12T04:37",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3160,7 +3160,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3421,7 +3421,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3859,8 +3859,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-10T04:37",
-   "vue_le": "2026-12-12T04:37",
-   "expiree": null,
+   "vue_le": "2026-12-20T04:39",
+   "expiree": true,
    "contact": "Citya 4 Chemins (agence)",
    "signalee": null,
    "id": "4b98801a278c",
@@ -3944,17 +3944,17 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:42",
+   "vue_le": "2026-12-20T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "4d0809cda235",
    "photos_urls": [
-    "https://img.locservice.fr/PbnFLOe8xH-swt9rDWF9YkW6cY6ueOG4qdTuuyJ72_Y/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Yx/ZC03ODA5LTkzMjct/YzE0M2E2OTViZjlk/LWFjZjgyNWI3Yjhk/NGI1MjFlY2MwMzIz/MmNlNTZiYjA2NzBj/MmY3Y2MuanBn.jpg",
-    "https://img.locservice.fr/JoqK9FsvlhJZFYIgpWwzv1PLGlgE9-mcTuOLgYl5fiM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Yx/ZC03ODA5LTkzMjct/YzE0M2E2OTViZjlk/LTRmMjhkYjk3OTBh/ZDVmNzcyN2MzYTNl/ZTI0MTFjNjNkZGUy/Mzg4MmYuanBn.jpg",
-    "https://img.locservice.fr/tRiqK7vXFbCCSeF_8YrmgVTZRsP7Is6uTQ_7rI43plw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Yx/ZC03ODA5LTkzMjct/YzE0M2E2OTViZjlk/LTk1OTJmNWJmMzQ5/OTMyYTVlZjc1NWYx/ZTdhNjdiOTBhZWVj/NzI1YjguanBn.jpg"
+    "https://img.locservice.fr/hdIQCxakuURvoWJaLzJMxnHByRn9yZ6SCh9vO3L6AwE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTBk/Zi03MWU4LThhNjEt/YWU1NzhlNjdlNGFm/LWFjZjgyNWI3Yjhk/NGI1MjFlY2MwMzIz/MmNlNTZiYjA2NzBj/MmY3Y2MuanBn.jpg",
+    "https://img.locservice.fr/bZyzpC20YVgxmdDyHF1M_GB_LZc5Vz1WCiE-MFm5wc0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTBk/Zi03MWU4LThhNjEt/YWU1NzhlNjdlNGFm/LTRmMjhkYjk3OTBh/ZDVmNzcyN2MzYTNl/ZTI0MTFjNjNkZGUy/Mzg4MmYuanBn.jpg",
+    "https://img.locservice.fr/2OnB5WVWL3bDLp83qffOp8wOVRgOolx2AqjBy15IIh8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTBk/Zi03MWU4LThhNjEt/YWU1NzhlNjdlNGFm/LTk1OTJmNWJmMzQ5/OTMyYTVlZjc1NWYx/ZTdhNjdiOTBhZWVj/NzI1YjguanBn.jpg"
    ],
-   "description": "Résidence étudiante meublée (T2 26 m², à partir de 690 € CC). Aucune place de parking mentionnée : le mot 'box' de l'extrait désignait la box internet."
+   "description": "Location appartement étudiant Bordeaux - à partir de 690 € - 26 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Location résidence étudiante Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location résidence étudiante Bordeaux Location appartement 26 m² 690 € Location appartement T2 meublé pour étudiant à Bordea"
   },
   {
    "titre": "Appartement T1 79.78 m² Bordeaux",
@@ -4164,7 +4164,7 @@
     "loyer 710.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-04T18:20",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": "particulier via LocService",
    "signalee": null,
@@ -4377,7 +4377,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5459,15 +5459,15 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:42",
+   "vue_le": "2026-12-20T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "7b6a34d77d1c",
    "photos_urls": [
-    "https://img.locservice.fr/x3Bf40ADdpApOszDUShpZl-spgZ633y9wLsXOko5il8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Vk/OC03YjkxLWEyYjEt/NDVmYWNjNTBmNWIy/LWI4OWMyMzMzNDc4/NjkxZjEwMzBmMDc5/MzU1ZjUzN2VmYTU2/MzE0YzEuanBn.jpg",
-    "https://img.locservice.fr/mlvlx9Cz3p-bYWQm0d0jF-YG2tX7O8aX7jLxjKEMo7E/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Vk/OC03YjkxLWEyYjEt/NDVmYWNjNTBmNWIy/LWNmM2M5YzM0ZDg3/Yjk3NzYwNTYxM2Rm/Y2ViNzA0ODM0OGJl/ZTZlNmIuanBn.jpg",
-    "https://img.locservice.fr/LuQY2teZtF71ZTgDr0prUnsDZunbH2Q7GxuvkTeEfI0/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjNmNmMtN2Vk/OC03YjkxLWEyYjEt/NDVmYWNjNTBmNWIy/LTM1OGNhYTM3MWFm/MzEzNmY1MmE5MGFh/YzUzNTcwOGQ1MjQx/ODYyYWUuanBn.jpg"
+    "https://img.locservice.fr/CT8Y2X_49IzWdjw0fUEFK-dq2_XMDTM6RRCWolJ0Q4k/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTA2/NC03MjI2LThmOTEt/MGRlOTZhZmJkNTc3/LWI4OWMyMzMzNDc4/NjkxZjEwMzBmMDc5/MzU1ZjUzN2VmYTU2/MzE0YzEuanBn.jpg",
+    "https://img.locservice.fr/64w2v6qDzeMhsDeFNYP2s0fMQEdvGjxAu3rDP34NBUA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTA2/NC03MjI2LThmOTEt/MGRlOTZhZmJkNTc3/LWNmM2M5YzM0ZDg3/Yjk3NzYwNTYxM2Rm/Y2ViNzA0ODM0OGJl/ZTZlNmIuanBn.jpg",
+    "https://img.locservice.fr/ylXAOQ2h45goAdduQ3kDeQ9ccJx0EDTdslc2MBt3bss/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjhjYWItZTA2/NC03MjI2LThmOTEt/MGRlOTZhZmJkNTc3/LTM1OGNhYTM3MWFm/MzEzNmY1MmE5MGFh/YzUzNTcwOGQ1MjQx/ODYyYWUuanBn.jpg"
    ],
    "description": "Location appartement étudiant Bordeaux - à partir de 650 € - 25 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Location résidence étudiante Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location résidence étudiante Bordeaux Location appartement 25 m² 650 € Location appartement T2 meublé pour étudiant à Bordea"
   },
@@ -5804,7 +5804,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6490,7 +6490,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7821,6 +7821,48 @@
    "description": "Situé dans un immeuble de caractère en pierre, cet appartement entièrement  vous séduira par son cachet et son emplacement idéal. Bénéficiant d'une surface généreuse, il se compose d'une entrée, d'un vaste séjour lumineux, d'une cuisine neuve, d'un WC indépendant et d'une salle d'eau. Deux chambres spacieuses complètent ce bien.Parfaitement agencé, cet appartement offre un cadre de vie agréable et fonctionnel, à deux pas des commodités du centre-ville et de la gare Saint -Jean.  Eau chaude et chauffage individuel électrique.  Eau froide incluse dans les charges.  N'hésitez pas à déposer votre dossier sur notre site internet Foncia.com au plus vite afin de programmer une visite.  La location "
   },
   {
+   "titre": "Appartement T2 meublé à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209",
+   "autres_urls": null,
+   "loyer_total": 675.0,
+   "loyer_cc": 675.0,
+   "charges": null,
+   "surface_m2": 22.0,
+   "pieces": 1,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "Victoire",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 25,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "non",
+   "meuble": true,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "1 pièce(s)",
+    "sans parking"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-20T04:36",
+   "vue_le": "2026-12-20T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "b8b0a5d9ee08",
+   "photos_urls": [],
+   "description": "Location appartement meublé à Bordeaux - 675 € - 22 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 22 m² 675 "
+  },
+  {
    "titre": "T2 46 m² balcon près de la place Gambetta",
    "site": "Foncia",
    "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331728634.htm",
@@ -8686,7 +8728,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9412,7 +9454,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9670,7 +9712,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9973,7 +10015,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-19T04:37",
+   "vue_le": "2026-12-20T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,

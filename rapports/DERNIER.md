@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-19
+# Rapport de recherche du 2026-12-20
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Parking obligatoire, extérieur apprécié mais pas obligatoire
 - Max 30 min en transports jusqu'au 136 quai des Chartrons
 
-## Annonces qui cochent tous les critères (5)
+## Annonces qui cochent tous les critères (4)
 
 ### T2 neuf 54 m² avec terrasse couverte de 13 m² et parking à Brazza
 
@@ -39,20 +39,6 @@
 - Parking : Une place de parking en sous-sol et un cellier
 - Disponible : 2026-12-13, publiée le 2026-12-08
 - Source : [Foncia](https://fr.foncia.com/location/bruges-33520/appartement/331732847.htm)
-
-### T2 35,2 m² avec balcon de 6,9 m² et parking extérieur, près du tram Saint-Nicolas (Bordeaux, Citya)
-
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/42/e1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTMtLTE0ODQ1ODI5NDQ0NzQ5MDU1MDI1LmpwZz8yMDI2MTIwOTIwMTcxMg_rct?func=crop&w=1024&gravity=auto)
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/af/a1/L2NpdF9DSVRZQV9HRU5FU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLTEtLTc2NTYxMjE5MzQ1MDE2MTg1NzMuanBnPzIwMjYxMjA5MjAxNzEy_rct?func=crop&w=1024&gravity=auto)
-
-- Loyer total : **666 €** (CC, parking inclus si en supplément)
-- Surface : 35.21 m², 2 pièce(s)
-- Localisation : Bordeaux 33800 (Saint-Nicolas / Victoire (près du tram B Saint-Nicolas))
-- Trajet jusqu'au quai des Chartrons : 27 min, tram B direct de Saint-Nicolas à Chartrons, quelques minutes à pied de chaque côté (estimation)
-- Extérieur : balcon de 6,93 m²
-- Parking : place de parking extérieur
-- Disponible : ?, publiée le ?
-- Source : [paruvendu](https://www.paruvendu.fr/immobilier/location/appartement/1298444359A1KILHAP000)
 
 ### T2 55 m² avec balcon et garage, Chartrons
 
@@ -504,7 +490,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (146)
+## Annonces écartées (147)
 
 - [Appartement T1 17.57 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737881.htm) : 1 pièce(s), 17.57 m² < 20 m²
 - [Appartement T1 18.9 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735020.htm) : 1 pièce(s), 18.9 m² < 20 m²
@@ -551,6 +537,7 @@
 - [T2 50,84 m² au dernier étage avec balcon et parking privatif, Bègles rue Pauly](https://www.paruvendu.fr/immobilier/location/appartement/1297298858A1KILHAP000) : trajet estimé Omnes 35 min
 - [T2 41,81 m² avec terrasse de 7,69 m² et parking, Cenon (tram A Morlette)](https://www.paruvendu.fr/immobilier/location/appartement/1297372556A1KILHAP000) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-116828433710) : trajet estimé Omnes 35 min
+- [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209) : 1 pièce(s), sans parking
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-113073450803) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617) : trajet estimé Omnes 35 min
 - [T2 38,9 m² en rez-de-chaussée avec loggia (Floirac)](https://www.paruvendu.fr/immobilier/location/appartement/1296978039A1KILHAP000) : trajet estimé Omnes 35 min
