@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-20
+# Rapport de recherche du 2026-12-21
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Parking obligatoire, extérieur apprécié mais pas obligatoire
 - Max 30 min en transports jusqu'au 136 quai des Chartrons
 
-## Annonces qui cochent tous les critères (4)
+## Annonces qui cochent tous les critères (3)
 
 ### T2 neuf 54 m² avec terrasse couverte de 13 m² et parking à Brazza
 
@@ -39,19 +39,6 @@
 - Parking : Une place de parking en sous-sol et un cellier
 - Disponible : 2026-12-13, publiée le 2026-12-08
 - Source : [Foncia](https://fr.foncia.com/location/bruges-33520/appartement/331732847.htm)
-
-### T2 55 m² avec balcon et garage, Chartrons
-
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/3d/48/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLWFhYWEtNjM4NTI0NjUyMTYwMzI5ODQzMi5qcGc_MjAyNjExMjgyMDE4MDI_rct?func=crop&w=1000&gravity=auto)
-
-- Loyer total : **685 €** (CC, parking inclus si en supplément)
-- Surface : 55.4 m², 2 pièce(s)
-- Localisation : Bordeaux 33300 (Chartrons)
-- Trajet jusqu'au quai des Chartrons : 15 min, quartier Chartrons, à pied ou tram B, 15 min environ
-- Extérieur : balcon
-- Parking : garage
-- Disponible : ?, publiée le ?
-- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000)
 
 ### T2 neuf 43 m² balcon et parking aux Bassins à flot, résidence Dock Marine
 
@@ -328,7 +315,7 @@
 - A vérifier : loyer inconnu
 - Source : [Square Habitat](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux/83a1d182-0a2d-488d-88e0-23e237f72729)
 
-## Annonces incomplètes (plusieurs informations manquantes) (10)
+## Annonces incomplètes (plusieurs informations manquantes) (9)
 
 ### Appartement T2 à louer
 
@@ -364,23 +351,6 @@
 - Disponible : ?, publiée le ?
 - A vérifier : loyer 720.0 € légèrement au dessus de 700 €, parking non précisé
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792)
-
-### T2 meublé 42 m² avec terrasse, Nansouty
-
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/2f/da/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg3LTc2MTcyMzQ4NTA2NTMyOTU1MjMuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/45/e4/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTg2LTY2NTkxNjk0Nzk1MjU1MDk4MTEuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/4d/14/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTgzLTM4MDM3NzMwODUwNTkwMTA5NzAuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
-![photo](https://img.paruvendu.fr/media_ext/box.ics.fr/59/17/L2NpdF9DSVRZQV9BVExBTlRJU190aWMvbG9jYXRpb24vcGhvdG8vZmlsaWdyYW5lLUlNR185OTkxLTY3NzYyMTQ5MjE3Nzk3NDExOTkuanBnPzIwMjYxMTI4MjAxODAy_rct?func=crop&w=1000&gravity=auto)
-
-- Loyer total : **723 €** (CC, parking inclus si en supplément)
-- Surface : 42.39 m², 2 pièce(s)
-- Localisation : Bordeaux 33800 (Nansouty)
-- Trajet jusqu'au quai des Chartrons : 30 min, tram C direct (Cours du Médoc)
-- Extérieur : terrasse
-- Parking : ?
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 723 € légèrement au dessus de 700 €, parking non précisé, trajet estimé (Omnes ~30 min), à confirmer
-- Source : [ParuVendu](https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000)
 
 ### Appartement T3 à louer
 
@@ -537,7 +507,7 @@
 - [T2 50,84 m² au dernier étage avec balcon et parking privatif, Bègles rue Pauly](https://www.paruvendu.fr/immobilier/location/appartement/1297298858A1KILHAP000) : trajet estimé Omnes 35 min
 - [T2 41,81 m² avec terrasse de 7,69 m² et parking, Cenon (tram A Morlette)](https://www.paruvendu.fr/immobilier/location/appartement/1297372556A1KILHAP000) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-116828433710) : trajet estimé Omnes 35 min
-- [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209) : 1 pièce(s), sans parking
+- [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209) : sans parking
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-113073450803) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-114334083617) : trajet estimé Omnes 35 min
 - [T2 38,9 m² en rez-de-chaussée avec loggia (Floirac)](https://www.paruvendu.fr/immobilier/location/appartement/1296978039A1KILHAP000) : trajet estimé Omnes 35 min

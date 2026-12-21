@@ -2133,7 +2133,7 @@
       "trouvee_le": "2026-12-15T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117382563685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3030c837e250": {
@@ -2180,7 +2180,7 @@
       "trouvee_le": "2026-12-12T04:37",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116985213714",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Chartrons / Jardin Public"
     },
     "31591244ccf5": {
@@ -2455,7 +2455,7 @@
       "trouvee_le": "2026-12-08T07:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116639433703",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3a7fb74a2d8e": {
@@ -2700,7 +2700,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118214548334",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4190951dc430": {
@@ -3171,7 +3171,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-ij-3851196",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4e0e0e640a25": {
@@ -3382,7 +3382,7 @@
       "trouvee_le": "2026-12-04T18:20",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/166490",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "53d79384cab3": {
@@ -3579,7 +3579,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/190503",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "5a7e998bfa7f": {
@@ -4544,7 +4544,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-ij-2847135",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "7d1fd23ae113": {
@@ -4856,7 +4856,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -4989,6 +4989,7 @@
       "contact": "Citya Immobilier Atlantis (via ParuVendu)",
       "date_publication": "2026-11-28",
       "description": "T2 meublé de 42,39 m² à Nansouty avec terrasse et cuisine équipée. Aucun parking mentionné. Citya Immobilier Atlantis.",
+      "expiree": true,
       "exterieur": "terrasse",
       "loyer_cc": 723,
       "loyer_total": 723,
@@ -5024,7 +5025,7 @@
       "trouvee_le": "2026-11-29T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019081A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-29T07:22",
+      "vue_le": "2026-12-21T04:39",
       "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier"
     },
     "8f0e184a0859": {
@@ -5462,7 +5463,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "982a94b6236c": {
@@ -6669,11 +6670,10 @@
         "https://img.locservice.fr/L6IaOq4WgQ6CAHcR_VR7vbczqW1AAYR-E6du2uCZTgs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjY4MjA5LzAx/YTI5MDBhLThmNGMt/NzUxNS05Y2QyLWQw/OTA0MjM3MTc3ZA.jpg",
         "https://img.locservice.fr/B13wdi_Vl2oBN4FtrzNRLl6ARb2jQQYlsDGSlEuZBAs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjY4MjA5LzAx/YTI5MDBhLTkyZWQt/N2JjYS04ODQyLTY0/ZDNhOWRhYTU5OQ.jpg"
       ],
-      "pieces": 1,
+      "pieces": 2,
       "points_a_verifier": [],
       "quartier": "Victoire",
       "raisons_rejet": [
-        "1 pièce(s)",
         "sans parking"
       ],
       "site": "LocService",
@@ -6688,7 +6688,7 @@
       "trouvee_le": "2026-12-20T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "bb7fb4e11c14": {
@@ -7494,7 +7494,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -7905,6 +7905,7 @@
       "contact": "Citya Immobilier Atlantis (via ParuVendu)",
       "date_publication": "2026-11-28",
       "description": "T2 de 55,40 m² aux Chartrons : salon lumineux, cuisine équipée, chambre, balcon, cellier et garage. Proche commodités et transports. Loyer charges comprises. Citya Immobilier Atlantis.",
+      "expiree": true,
       "exterieur": "balcon",
       "loyer_cc": 685,
       "loyer_total": 685,
@@ -7935,7 +7936,7 @@
       "trouvee_le": "2026-11-29T07:22",
       "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298019082A1KILHAP000",
       "ville": "Bordeaux",
-      "vue_le": "2026-11-29T07:22",
+      "vue_le": "2026-12-21T04:39",
       "zone": "Bordeaux Chartrons / Jardin Public"
     },
     "dce52f228089": {
@@ -8165,7 +8166,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/204360",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e3319bb12f62": {
@@ -8384,7 +8385,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117719009509",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e970227fa170": {
@@ -8644,7 +8645,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118101361041",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-20T04:36",
+      "vue_le": "2026-12-21T04:35",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "f47aa97dfe88": {
