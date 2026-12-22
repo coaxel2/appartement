@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 232,
+   "total": 235,
    "par_statut": {
-    "rejetee": 169,
+    "rejetee": 172,
     "correspond": 14,
     "a_verifier": 28,
     "incomplete": 21
    }
   },
-  "mise_a_jour": "2026-12-21T04:39"
+  "mise_a_jour": "2026-12-22T04:39"
  },
  "annonces": [
   {
@@ -2793,7 +2793,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-15T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2805,7 +2805,7 @@
     "https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024",
     "https://storage.fonciamillenium.net/thumbnail/64850e80dc0051c86dd57f0b/1/1920/1024"
    ],
-   "description": "Location appartement à Bordeaux - 710 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 46 m² 710 € Location appartement T2 à Bordeaux 710 € / mois charges comprises 🔥 Moins de 7 jours Bordeaux (33000) 46 m² 2 pièces Non meublé Disponible immédiat"
+   "description": "Location appartement à Bordeaux - 710 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 46 m² 710 € Location appartement T2 à Bordeaux 710 € / mois charges comprises Récent Bordeaux (33000) 46 m² 2 pièces Non meublé Disponible immédiatement Logeme"
   },
   {
    "titre": "Appartement T2 à louer",
@@ -2842,7 +2842,7 @@
     "loyer 715.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-12T04:37",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3160,8 +3160,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-21T04:35",
-   "expiree": null,
+   "vue_le": "2026-12-22T04:39",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "376f420a1e95",
@@ -3421,7 +3421,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3944,7 +3944,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -4164,7 +4164,7 @@
     "loyer 710.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-04T18:20",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": "particulier via LocService",
    "signalee": null,
@@ -4377,7 +4377,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4423,8 +4423,8 @@
     "loyer 736.29 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-15T04:37",
-   "vue_le": "2026-12-15T04:37",
-   "expiree": null,
+   "vue_le": "2026-12-22T04:39",
+   "expiree": true,
    "contact": "Foncia",
    "signalee": null,
    "id": "5a7e998bfa7f",
@@ -5459,7 +5459,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -5804,7 +5804,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6490,7 +6490,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6999,8 +6999,8 @@
     "loyer 740.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-08T07:20",
-   "vue_le": "2026-12-16T04:36",
-   "expiree": null,
+   "vue_le": "2026-12-22T04:39",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "a283a6ef7476",
@@ -7853,13 +7853,56 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "b8b0a5d9ee08",
    "photos_urls": [],
    "description": "Location appartement meublé à Bordeaux - 675 € - 22 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 22 m² 675 "
+  },
+  {
+   "titre": "Appartement T2 35.73 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331722581.htm",
+   "autres_urls": null,
+   "loyer_total": 754.0,
+   "loyer_cc": 754.0,
+   "charges": 46.0,
+   "surface_m2": 35.73,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33300",
+   "quartier": "104 Cours De La Martinique",
+   "zone": "Bordeaux Grand Parc",
+   "trajet_estime_min": 15,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 15,
+   "trajet_omnes_itineraire": "tram C (Cours du Médoc)",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "inconnu",
+   "meuble": false,
+   "disponible": "2026-11-14",
+   "publie_le": "2026-12-21",
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "loyer 754.0 € > 750 €"
+   ],
+   "points_a_verifier": [
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-22T04:36",
+   "vue_le": "2026-12-22T04:36",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "ba290cb63389",
+   "photos_urls": [],
+   "description": "A Louer T2 dans résidence calme et proche toutes commodités.  La location pourra être déléguée à Foncia Développement et Location."
   },
   {
    "titre": "T2 46 m² balcon près de la place Gambetta",
@@ -8611,6 +8654,47 @@
    "description": "D'après le titre de l'annonce seulement (site de l'agence inaccessible depuis l'environnement de recherche) : T2 lumineux avec terrasse et parking dans une résidence récente à Eysines, en limite de Caudéran. Loyer et surface inconnus, possiblement une vente : à vérifier."
   },
   {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-120466059572",
+   "autres_urls": null,
+   "loyer_total": 636.0,
+   "loyer_cc": 636.0,
+   "charges": null,
+   "surface_m2": 43.0,
+   "pieces": 2,
+   "ville": "Villenave-d'Ornon",
+   "code_postal": "33140",
+   "quartier": null,
+   "zone": "Villenave-d'Ornon / Gradignan",
+   "trajet_estime_min": 50,
+   "trajet_verifie_min": null,
+   "exterieur": "'Ornon Location appartement 43 m² 636 € Location appartement T2 avec jardin à Villenave d'Ornon 636 € / mois charges comprises = 1400px) 85",
+   "trajet_omnes_min": 50,
+   "trajet_omnes_itineraire": "bus puis tram B ou C",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "d ornon dans résidence neuve appartement t2 avec jardin une place de parking + un cellier La location pourra être déléguée à Foncia Dévelop",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 50 min"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-22T04:36",
+   "vue_le": "2026-12-22T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "c7be9e89e30b",
+   "photos_urls": [],
+   "description": "Location appartement à Villenave-d'Ornon - 636 € - 43 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Villenave-d'Ornon Location Villenave-d'Ornon Location appartement Villenave-d'Ornon Location appartement 2 pièces Villenave-d'Ornon Location appartement 43 m² 636 € Location appartement T2 avec jardin à Villenave d'Ornon 636 € / mois charges comprises = 1400px) 856px"
+  },
+  {
    "titre": "T2 43,8 m² avec extérieur et parking, avenue de Tivoli au Bouscat",
    "site": "Square Habitat",
    "url": "https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/le-bouscat/e94ee5cb-190c-48e9-a8fe-7defbd9cbb01",
@@ -8727,7 +8811,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9289,6 +9373,47 @@
    "description": "T2 très bon état 40 m², terrasse 28 m², résidence avec interphone. Parking non mentionné."
   },
   {
+   "titre": "Appartement T3 63.65 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331739244.htm",
+   "autres_urls": null,
+   "loyer_total": 990.0,
+   "loyer_cc": 990.0,
+   "charges": 180.0,
+   "surface_m2": 63.65,
+   "pieces": 3,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "32 Rue Lajaunie Residence Brazz'Ile",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 25,
+   "trajet_verifie_min": null,
+   "exterieur": "Une terrasse et une place de parking",
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "Une terrasse et une place de parking",
+   "meuble": false,
+   "disponible": "2027-02-08",
+   "publie_le": "2026-12-21",
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "loyer 990.0 € > 750 €"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-22T04:36",
+   "vue_le": "2026-12-22T04:36",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "e0274028c0f7",
+   "photos_urls": [],
+   "description": "BORDEAUX QUEYRIES  DANS RESIDENCE NEUVE (Livré en Janvier 2027) venez découvrir ce charmant T3 au deuxième étage comprenant : une entrée avec placards, un séjour avec cuisine aménagée et équipée, deux chambres, une salle de bains et un wc. Une terrasse et une place de parking. Disponible Février 2027.  La location pourra être déléguée à Foncia Développement et Location."
+  },
+  {
    "titre": "T2 41,5 m² résidence neuve avec terrasse, Mérignac",
    "site": "Foncia",
    "url": "https://fr.foncia.com/location/merignac-33700/appartement/331728184.htm",
@@ -9453,7 +9578,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9711,7 +9836,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10014,7 +10139,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-21T04:35",
+   "vue_le": "2026-12-22T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
