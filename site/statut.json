@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-23T05:34:52+01:00",
  "fin": null,
- "etape": "Collecte directe LocService puis pages Foncia",
+ "etape": "Lecture des nouvelles annonces : T2 Bordeaux 560 € et T2 Le Bouscat 620 €",
  "etapes": [
   {
    "heure": "2026-12-23T05:34:52+01:00",
@@ -12,6 +12,11 @@
    "heure": "2026-12-23T05:35:01+01:00",
    "texte": "Collecte directe LocService puis pages Foncia",
    "detail": "T2 et T3 de la métropole"
+  },
+  {
+   "heure": "2026-12-23T05:36:42+01:00",
+   "texte": "Lecture des nouvelles annonces : T2 Bordeaux 560 € et T2 Le Bouscat 620 €",
+   "detail": "LocService p-cf-121373171036, Foncia 331737275"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -20,5 +25,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-23T05:35:01+01:00"
+ "maj": "2026-12-23T05:36:42+01:00"
 }
