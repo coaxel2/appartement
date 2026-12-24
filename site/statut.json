@@ -1,47 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-23T05:34:52+01:00",
- "fin": "2026-12-23T05:40:03+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-24T05:35:04+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-23T05:34:52+01:00",
+   "heure": "2026-12-24T05:35:04+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-23T05:35:01+01:00",
-   "texte": "Collecte directe LocService puis pages Foncia",
-   "detail": "T2 et T3 de la métropole"
-  },
-  {
-   "heure": "2026-12-23T05:36:42+01:00",
-   "texte": "Lecture des nouvelles annonces : T2 Bordeaux 560 € et T2 Le Bouscat 620 €",
-   "detail": "LocService p-cf-121373171036, Foncia 331737275"
-  },
-  {
-   "heure": "2026-12-23T05:37:57+01:00",
-   "texte": "Recherche web 1 / 25 : T2 et T3 avec parking aux Chartrons, Bacalan, Bassins à flot, Bruges, Le Bouscat, Bastide",
-   "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger, Orpi, Citya"
-  },
-  {
-   "heure": "2026-12-23T05:38:22+01:00",
-   "texte": "Recherche web 13 / 25 : communes proches, résidences et agences locales",
-   "detail": "Bruges, Blanquefort, Le Bouscat, Bastide, Saint-Louis, Ravezies"
-  },
-  {
-   "heure": "2026-12-23T05:38:37+01:00",
-   "texte": "Vérification des annonces affichées : photos et annonces retirées",
-   "detail": "Foncia, LocService, 123loger, Square Habitat"
-  },
-  {
-   "heure": "2026-12-23T05:39:59+01:00",
-   "texte": "Rapport et mise à jour du site",
-   "detail": "2 nouvelles annonces conformes"
-  },
-  {
-   "heure": "2026-12-23T05:40:03+01:00",
-   "texte": "Recherche terminée",
-   "detail": "2 nouvelles annonces qui correspondent"
   }
  ],
  "resume": "2 nouvelles annonces qui correspondent",
@@ -50,5 +15,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-23T05:40:03+01:00"
+ "maj": "2026-12-24T05:35:04+01:00"
 }
