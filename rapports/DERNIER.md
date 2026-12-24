@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-23
+# Rapport de recherche du 2026-12-24
 
 ## Critères
 
@@ -9,7 +9,7 @@
 
 ## Annonces qui cochent tous les critères (5)
 
-### T2 récent 32 m² avec balcon sud, parking et ascenseur (Citya) (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/0zoP27btNa2anowJ0TCNvPRgYUghfzie2qNjg5bVH1E/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmExMGUtNzhk/OC03NTg0LWFiNjUt/ZmUyYmVhZDlmMmFj/LTNlY2ZlMzQ3MjMz/YzBiYmQ2ODgzOGFm/MmY5YWE2N2U0NjA3/YTk4NTcuanBn.jpg)
 
@@ -17,8 +17,8 @@
 - Surface : 32 m², 2 pièce(s)
 - Localisation : Bordeaux 33000 (Bordeaux, adresse non précisée (« au cœur de la ville »))
 - Trajet jusqu'au quai des Chartrons : 25 min, tram B direct
-- Extérieur : balcon ensoleillé orienté sud
-- Parking : place de parking
+- Extérieur : En prime, vous pourrez profiter d'un balcon ensoleillé orienté au sud, parfait pour savourer votre café mat
+- Parking : Vous bénéficierez également d'un parking, un atout majeur dans une ville où se garer peut être un vrai
 - Disponible : ?, publiée le ?
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-121373171036)
 
@@ -37,10 +37,12 @@
 - Disponible : ?, publiée le ?
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/69e7d0b4338e/)
 
-### T2 43 m² avec terrasse et parking en sous-sol au Bouscat (nouvelle)
+### T2 43 m² avec terrasse et parking en sous-sol au Bouscat
 
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e80708d5926426bf36c/1/1920/1024)
 ![photo](https://storage.fonciamillenium.net/thumbnail/64850e807af5d3c533ddd1de/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e80708d5926426bf36c/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e80be404e684d77eb73/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6b2bf93e6054e01cad8f0063/1/1920/1024)
 
 - Loyer total : **620 €** (CC, parking inclus si en supplément)
 - Surface : 43.29 m², 2 pièce(s)
@@ -82,7 +84,7 @@
 - Disponible : immédiate, publiée le ?
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/6a225dff3424/)
 
-## Annonces à vérifier (un seul point incertain) (15)
+## Annonces à vérifier (un seul point incertain) (14)
 
 ### Appartement T2 à louer
 
@@ -118,7 +120,7 @@
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118214548334)
 - Aussi publiée ici : [fr.foncia.com](https://fr.foncia.com/location/bordeaux-33/appartement/331738319.htm)
 
-### Appartement T2 à louer (nouvelle)
+### Appartement T2 à louer
 
 ![photo](https://img.locservice.fr/S4Jzr4IYsZIFpszTB1quq4zDUuMu2L9efxBqgpqU4JM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmExMjktZjQx/Yy03M2MzLTg5ZDgt/NTRiYjhiM2ZjMTlj/LWFlMjUxYWEwY2Q3/ZmMwY2IwMTg1ZTkz/OWUwODVmY2YzNWEy/MmI4OTMuanBn.jpg)
 
@@ -182,23 +184,6 @@
 - Disponible : ?, publiée le ?
 - A vérifier : parking non précisé
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410)
-
-### Appartement T2 à louer
-
-![photo](https://img.locservice.fr/J2RXLtyTsV7iNEK9KhoGamjZYi7WikV379b1wdvXbRc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU5MTAtZTIy/ZS03NGRkLTkyYWYt/OWJlOGU3MjMxNGI0/LTU2NWNmZTE5NGE2/NDg3NTY0MjFjOGFm/YzUyMGNjOWM3ZDhl/ZTQ5ZjIuanBn.jpg)
-![photo](https://img.locservice.fr/BmhP3MUAWywnixLljGu3tPBhm0Qa-fadqIVltefnMpQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU5MTAtZTIy/ZS03NGRkLTkyYWYt/OWJlOGU3MjMxNGI0/LTk2MjAxZjI3NTc5/NDgyYTE1YWIxYTk3/Mzc0MzBjMjc5ZTg0/YTBjNmIuanBn.jpg)
-![photo](https://img.locservice.fr/-iu98aYUDSEPWWHXmzmMn6UxUlNzNEa9vysf9TwHEZA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU5MTAtZTIy/ZS03NGRkLTkyYWYt/OWJlOGU3MjMxNGI0/LTRiZWIxYTVjZDNk/OGIwOWNjMjdjZjhl/Yjc4MTc2YWNlZDg4/ODg0OTkuanBn.jpg)
-![photo](https://img.locservice.fr/3OOM6_fdyXvn40-e0I8vlpZYEw6nTz2rnngiSFv9tYk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjU5MTAtZTIy/ZS03NGRkLTkyYWYt/OWJlOGU3MjMxNGI0/LTJjZjIyNjE2MGNl/ZTc0MjA1NzgwZTMz/Y2RjOWNhNmRlOTQ3/ZTU2MDcuanBn.jpg)
-
-- Loyer total : **699 €** (CC, parking inclus si en supplément)
-- Surface : 34 m², 2 pièce(s)
-- Localisation : Bordeaux 33000
-- Trajet jusqu'au quai des Chartrons : 25 min, tram B direct
-- Extérieur : ?
-- Parking : ?
-- Disponible : ?, publiée le ?
-- A vérifier : parking non précisé
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116736963685)
 
 ### Appartement T2 à louer
 
@@ -453,7 +438,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (154)
+## Annonces écartées (156)
 
 - [Appartement T1 17.57 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737881.htm) : 1 pièce(s), 17.57 m² < 20 m²
 - [Appartement T1 18.9 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735020.htm) : 1 pièce(s), 18.9 m² < 20 m²
@@ -572,6 +557,7 @@
 - [Appartement T3 55.85 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331726227.htm) : loyer 861.0 € > 750 €
 - [Appartement T3 65.67 m² Bruges](https://fr.foncia.com/location/bruges-33520/appartement/331736381.htm) : loyer 867.0 € > 750 €
 - [Appartement T3 65.3 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737576.htm) : loyer 875.0 € > 750 €
+- [Appartement T3 62.5 m² Le Bouscat](https://fr.foncia.com/location/le-bouscat-33110/appartement/331739946.htm) : loyer 887.0 € > 750 €
 - [Appartement T3 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-113863563853) : loyer 900 € > 750 €, trajet estimé Omnes 35 min
 - [Appartement T3 68.82 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331723676.htm) : loyer 900.0 € > 750 €
 - [Appartement T2 52.5 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331729316.htm) : loyer 900.0 € > 750 €
@@ -593,6 +579,7 @@
 - [Appartement T3 65.36 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735581.htm) : loyer 1010.0 € > 750 €
 - [Appartement T3 64.45 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331734553.htm) : loyer 1010.52 € > 750 €
 - [Appartement T3 65.3 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331738057.htm) : loyer 1014.55 € > 750 €
+- [Appartement T3 73.2 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331739979.htm) : loyer 1040.1 € > 750 €
 - [Appartement T3 63.41 m² Talence](https://fr.foncia.com/location/talence-33400/appartement/331649305.htm) : loyer 1075.29 € > 750 €, trajet estimé Omnes 32 min
 - [T2 51 m² balcon 11 m² et place en sous-sol à Caudéran](https://www.123loger.com/location/bordeaux-33000/appartement/66cd780932b2/) : loyer 1110 € > 750 €
 - [Appartement T3 100.18 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331708232.htm) : loyer 1126.97 € > 750 €
