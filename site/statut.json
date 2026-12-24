@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-24T05:35:04+01:00",
  "fin": null,
- "etape": "Recherche web 25 / 25 : vérification des candidats Foncia et Square Habitat à Bruges, Bastide et Blanquefort",
+ "etape": "Vérification des annonces affichées : photos et annonces retirées",
  "etapes": [
   {
    "heure": "2026-12-24T05:35:04+01:00",
@@ -27,6 +27,11 @@
    "heure": "2026-12-24T05:39:29+01:00",
    "texte": "Recherche web 25 / 25 : vérification des candidats Foncia et Square Habitat à Bruges, Bastide et Blanquefort",
    "detail": "Foncia, Square Habitat, Orpi"
+  },
+  {
+   "heure": "2026-12-24T05:40:16+01:00",
+   "texte": "Vérification des annonces affichées : photos et annonces retirées",
+   "detail": "photos.py --toutes"
   }
  ],
  "resume": "2 nouvelles annonces qui correspondent",
@@ -35,5 +40,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-24T05:39:29+01:00"
+ "maj": "2026-12-24T05:40:16+01:00"
 }
