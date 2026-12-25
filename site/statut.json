@@ -1,47 +1,12 @@
 {
- "en_cours": false,
- "debut": "2026-12-24T05:35:04+01:00",
- "fin": "2026-12-24T05:41:46+01:00",
- "etape": "Recherche terminée",
+ "en_cours": true,
+ "debut": "2026-12-25T05:34:33+01:00",
+ "fin": null,
+ "etape": "Démarrage de la recherche",
  "etapes": [
   {
-   "heure": "2026-12-24T05:35:04+01:00",
+   "heure": "2026-12-25T05:34:33+01:00",
    "texte": "Démarrage de la recherche"
-  },
-  {
-   "heure": "2026-12-24T05:35:13+01:00",
-   "texte": "Collecte directe LocService puis pages Foncia",
-   "detail": "T2 et T3 de la métropole"
-  },
-  {
-   "heure": "2026-12-24T05:36:53+01:00",
-   "texte": "Recherche web 1 / 25 : T2 et T3 avec parking aux Chartrons, Bacalan, Bassins à flot, Bruges, Le Bouscat, Bastide",
-   "detail": "SeLoger, Leboncoin, PAP, Bien'ici, 123loger, Orpi, Citya"
-  },
-  {
-   "heure": "2026-12-24T05:37:59+01:00",
-   "texte": "Recherche web 12 / 25 : T2 avec balcon et parking à Ginko, Bassins à flot, Bruges et Le Bouscat",
-   "detail": "Square Habitat, Foncia, PAP, Orpi, Bien'ici"
-  },
-  {
-   "heure": "2026-12-24T05:39:29+01:00",
-   "texte": "Recherche web 25 / 25 : vérification des candidats Foncia et Square Habitat à Bruges, Bastide et Blanquefort",
-   "detail": "Foncia, Square Habitat, Orpi"
-  },
-  {
-   "heure": "2026-12-24T05:40:16+01:00",
-   "texte": "Vérification des annonces affichées : photos et annonces retirées",
-   "detail": "photos.py --toutes"
-  },
-  {
-   "heure": "2026-12-24T05:41:36+01:00",
-   "texte": "Rapport et publication des résultats",
-   "detail": "annonces.py rapport, commit, push"
-  },
-  {
-   "heure": "2026-12-24T05:41:46+01:00",
-   "texte": "Recherche terminée",
-   "detail": "0 nouvelle annonce qui correspond"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -50,5 +15,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-24T05:41:46+01:00"
+ "maj": "2026-12-25T05:34:33+01:00"
 }
