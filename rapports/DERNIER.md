@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-24
+# Rapport de recherche du 2026-12-25
 
 ## Critères
 
@@ -84,7 +84,7 @@
 - Disponible : immédiate, publiée le ?
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/6a225dff3424/)
 
-## Annonces à vérifier (un seul point incertain) (14)
+## Annonces à vérifier (un seul point incertain) (16)
 
 ### Appartement T2 à louer
 
@@ -101,6 +101,23 @@
 - Disponible : ?, publiée le ?
 - A vérifier : parking non précisé
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117719009509)
+
+### Appartement T2 50.14 m² Bordeaux (nouvelle)
+
+![photo](https://storage.fonciamillenium.net/thumbnail/65084be5388efff95714d8c1/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6501c9a9d8bc2c34d2692710/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/65084bee388efff95714db29/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/65084bf9388efff95714deb9/1/1920/1024)
+
+- Loyer total : **650 €** (CC, parking inclus si en supplément)
+- Surface : 50.14 m², 2 pièce(s)
+- Localisation : Bordeaux 33000 (Pellegrin / CHU, résidence Le Caducée, rue de Mahéla)
+- Trajet jusqu'au quai des Chartrons : 30 min, tram A Hôpital Pellegrin vers Hôtel de Ville puis tram B vers Chartrons (estimation, à la limite)
+- Extérieur : balcon
+- Parking : inconnu
+- Disponible : 2027-01-16, publiée le 2026-12-16
+- A vérifier : parking non précisé
+- Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331738319.htm)
 
 ### Appartement T2 à louer
 
@@ -153,10 +170,7 @@
 
 ### Appartement T2 meublé à louer
 
-![photo](https://img.locservice.fr/2YNSUCtbbOfDEP0ipP89gkkfqT1SaZaFGWRC3qWTNTo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg)
-![photo](https://img.locservice.fr/HWloEd2PB8CBlj7Cq-LO6ISn0i8yE-7v3wnwJW9FSvg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjUyNi03/MjEwLTlmZTctZWMw/YTc4ZGI2NThj.jpg)
-![photo](https://img.locservice.fr/xX5HsHNEfte2Xu9aJTdRaD-tOwUA05lsq7LCNvQ2__o/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjViNy03/MTU2LTk1N2QtOWM0/ZTY1MWFiNjU3.jpg)
-![photo](https://img.locservice.fr/UKh1HbGCKQiIRucZ1hbwnYIkdnihBmUh9OnSo8RJj5w/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjY1Zi03/YjYzLTk0ZDgtNTcx/Y2JlYTA3MGU1.jpg)
+![photo](https://img.locservice.fr/G9HT8mEOxM4272xuS7q0wynFdGzjPXLQNOySKAfCdX0/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg)
 
 - Loyer total : **680 €** (CC, parking inclus si en supplément)
 - Surface : 30 m², 2 pièce(s)
@@ -184,6 +198,23 @@
 - Disponible : ?, publiée le ?
 - A vérifier : parking non précisé
 - Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410)
+
+### Appartement T2 37.97 m² Bordeaux (nouvelle)
+
+![photo](https://storage.fonciamillenium.net/thumbnail/69679594e9139072c084fa3d/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/695e1b638c5513c1e9b9dc54/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/695e1b6cc4db5d9b6f757140/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6967959afa6c663af004bc25/1/1920/1024)
+
+- Loyer total : **715 €** (CC, parking inclus si en supplément)
+- Surface : 37.97 m², 2 pièce(s)
+- Localisation : Bordeaux 33300 (Chartrons / Saint-Louis, 108 bis cours Saint-Louis)
+- Trajet jusqu'au quai des Chartrons : 12 min, environ 12 min à pied, ou tram B Cours du Médoc vers Chartrons (estimation)
+- Extérieur : terrasse donnant sur un jardin privatif
+- Parking : place de parking privée
+- Disponible : 2026-08-25, publiée le 2026-12-11
+- A vérifier : loyer 715.0 € légèrement au dessus de 700 €
+- Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331699379.htm)
 
 ### Appartement T2 à louer
 
@@ -235,20 +266,6 @@
 - A vérifier : loyer 720 € légèrement au dessus de 700 €
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/679cbc1c4ef1/)
 
-### Appartement T2 à louer
-
-![photo](https://img.locservice.fr/NZRrNB0UjA-hPYvoZxw2Vje_Eo291sTiNYodTk9we9Q/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMjYyZDQtNDVl/MC03NThlLWI4MTQt/MTllOTVlZjVlMGNh/LTUyZWRkMmE1Nzc0/YWJiN2NjYmRmNDhk/ZDQyNWY4M2ZiZjFl/YjkxYTIuanBn.jpg)
-
-- Loyer total : **728 €** (CC, parking inclus si en supplément)
-- Surface : 39 m², 2 pièce(s)
-- Localisation : Bordeaux 33000
-- Trajet jusqu'au quai des Chartrons : 25 min, tram B direct
-- Extérieur : ?
-- Parking : Pour vos véhicules, ce bien est mis en location avec une place de parking, véritable atout pour le quartier
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 728.0 € légèrement au dessus de 700 €
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571)
-
 ### T2 39 m² grand balcon terrasse et garage en sous-sol, Barrière du Médoc
 
 ![photo](https://www.123loger.com/location/uploads/properties/images/6960e9582d79/0746babdb3cc7b957c9834a9163c73a9@1200x1050.webp)
@@ -295,6 +312,20 @@
 - A vérifier : loyer 740 € légèrement au dessus de 700 €
 - Source : [Echo Etienne immobilier](https://www.echoetienne.fr/immobilier/appartement-t2-bordeaux-location-fr_LA1994.htm)
 
+### Appartement T2 à louer (nouvelle)
+
+![photo](https://img.locservice.fr/fVNUKzjfNQgf7_QL0ogyditOUceonO8vh5LrwHyQHgI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmE2YmUtMmNh/MS03NmZkLTk2YTgt/ODBlMTcxNDFjZTFm/LWNiMGI2MDdiYzky/NWIyYmM3YWZhMTg4/ZTBkMjNmOWRiMjgx/NjEyNWUuanBn.jpg)
+
+- Loyer total : **746.85 €** (CC, parking inclus si en supplément)
+- Surface : 37.64 m², 2 pièce(s)
+- Localisation : Bordeaux 33300 (Ginko / Bordeaux Lac, résidence Ginko, vue sur le lac)
+- Trajet jusqu'au quai des Chartrons : 22 min, tram C direct de Berges du Lac à Cours du Médoc, environ 5 min à pied de chaque côté
+- Extérieur : terrasse de 13 m² sur le lac et balcon
+- Parking : parking en sous-sol, en supplément et indissociable à 52,14 € par mois
+- Disponible : immédiatement, publiée le ?
+- A vérifier : loyer 746.85 € légèrement au dessus de 700 €
+- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486)
+
 ### T2 42 m² avec parking couvert, vue sur le lac (Bordeaux Lac)
 
 - Loyer total : **?** (CC, parking inclus si en supplément)
@@ -307,7 +338,24 @@
 - A vérifier : loyer inconnu
 - Source : [Square Habitat](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux/83a1d182-0a2d-488d-88e0-23e237f72729)
 
-## Annonces incomplètes (plusieurs informations manquantes) (8)
+## Annonces incomplètes (plusieurs informations manquantes) (9)
+
+### Appartement T2 46.52 m² Bordeaux (nouvelle)
+
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e8001f36c3b3edf2ec7/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e802beda8c7ec699b1d/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e80887323a6c9c20528/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024)
+
+- Loyer total : **710 €** (CC, parking inclus si en supplément)
+- Surface : 46.52 m², 2 pièce(s)
+- Localisation : Bordeaux 33800 (Victoire / Nansouty, rue Montsarrat)
+- Trajet jusqu'au quai des Chartrons : 25 min, tram B direct
+- Extérieur : balcon
+- Parking : inconnu
+- Disponible : 2026-05-30, publiée le 2026-12-14
+- A vérifier : loyer 710.0 € légèrement au dessus de 700 €, parking non précisé
+- Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331673144.htm)
 
 ### Appartement T2 à louer
 
@@ -346,7 +394,9 @@
 
 ### T2 43 m² balcon aux Bassins à flot
 
+![photo](https://storage.fonciamillenium.net/thumbnail/6b22ad079394acc0bca0a8ee/1/1920/1024)
 ![photo](https://storage.fonciamillenium.net/thumbnail/6b1a8085fce4a8e1b24a4072/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6b1c1dbe6faca376ea574450/1/1920/1024)
 
 - Loyer total : **729 €** (CC, parking inclus si en supplément)
 - Surface : 42.85 m², 2 pièce(s)
@@ -438,7 +488,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (156)
+## Annonces écartées (158)
 
 - [Appartement T1 17.57 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737881.htm) : 1 pièce(s), 17.57 m² < 20 m²
 - [Appartement T1 18.9 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735020.htm) : 1 pièce(s), 18.9 m² < 20 m²
@@ -449,6 +499,7 @@
 - [T2 40 m² avec balcon et parking, Eysines](https://www.paruvendu.fr/immobilier/location/appartement/1298019072A1KILHAP000) : trajet estimé Omnes 35 min
 - [T2 40,5 m² au 4e étage avec balcon et parking intérieur, Lormont (tram A Gravières)](https://www.paruvendu.fr/immobilier/location/appartement/1297061000A1KILHAP000) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-ambares-et-lagrave/p-cf-118214548340) : trajet estimé Omnes 50 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293034) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-116969073917) : trajet estimé Omnes 32 min
 - [Appartement T1 16.77 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331676634.htm) : 1 pièce(s), 16.77 m² < 20 m²
@@ -501,6 +552,7 @@
 - [Appartement T2 37.48 m² Mérignac](https://fr.foncia.com/location/merignac-33700/appartement/331704960.htm) : trajet estimé Omnes 38 min
 - [T2 35 m² Pessac proche université, parking](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/pessac/37cff9b9-1421-4924-af1b-2bba10357930) : trajet estimé Omnes 40 min
 - [T2 45,5 m² avec loggia et parking en sous-sol, résidence sécurisée (Floirac)](https://www.paruvendu.fr/immobilier/location/appartement/1297052685A1KILHAP000) : trajet estimé Omnes 35 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293035) : trajet estimé Omnes 35 min
 - [T2 38 m² non meublé avec balcon et parking, Talence](https://www.123loger.com/location/talence-33400/appartement/6985a286eca3/) : trajet estimé Omnes 32 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-115446633618) : trajet estimé Omnes 50 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-castelnau-de-medoc/2624073) : commune hors zone de trajet

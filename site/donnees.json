@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 244,
+   "total": 250,
    "par_statut": {
-    "rejetee": 178,
+    "rejetee": 180,
     "correspond": 16,
-    "a_verifier": 29,
-    "incomplete": 21
+    "a_verifier": 32,
+    "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-24T04:41"
+  "mise_a_jour": "2026-12-25T04:41"
  },
  "annonces": [
   {
@@ -2490,8 +2490,8 @@
     "loyer 728.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-11T04:36",
-   "vue_le": "2026-12-19T04:37",
-   "expiree": null,
+   "vue_le": "2026-12-25T04:41",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "27eff22a2382",
@@ -2880,6 +2880,49 @@
    "id": "2ebcda8a88c4",
    "photos_urls": [],
    "description": "Location appartement meublé à Villenave-d'Ornon - 699 € - 37 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Villenave-d'Ornon Location Villenave-d'Ornon Location appartement Villenave-d'Ornon Location appartement 2 pièces Villenave-d'Ornon Location appartement 37 m² 699 € Appartement T2 meublé à louer à Villenave d'Ornon 699 € / mois charges comprises = 1400px) 856p"
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293034",
+   "autres_urls": null,
+   "loyer_total": 571.0,
+   "loyer_cc": 571.0,
+   "charges": null,
+   "surface_m2": 38.0,
+   "pieces": 2,
+   "ville": "Cenon",
+   "code_postal": "33150",
+   "quartier": null,
+   "zone": "Cenon / Lormont / Floirac (proche tram A)",
+   "trajet_estime_min": 35,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 35,
+   "trajet_omnes_itineraire": "tram A puis tram B",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": null,
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
+   "points_a_verifier": [
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-25T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "2f06bee9b606",
+   "photos_urls": [],
+   "description": ""
   },
   {
    "titre": "T2 47 m² 2e étage, balcon et parking",
@@ -4625,7 +4668,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:41",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5153,6 +5196,49 @@
    "id": "6373f880f4f5",
    "photos_urls": [],
    "description": "En plein coeur de Bordeaux, à deux pas de la PLACE DE LA BOURSE et du TRIANGLE D'OR, dans un immeuble en pierre sécurisé, un bel appartement avec prestations anciennes : beaux parquets et cheminées décoratives, il dispose de nombreux rangements. il comprend : une entrée, un séjour, une salle à manger, une cuisine avec son cellier, trois chambres avec de nombreux rangements, une salle de bains avec wc et une salle d'eau, un wc avec lave-mains.Vous êtes interessé : candidatez directement sur le site FONCIA.COM, vous serez ensuite recontacté pour effectuer la visite de ce bien  La location pourra être déléguée à Foncia Développement et Location."
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "locservice",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486",
+   "autres_urls": null,
+   "loyer_total": 746.85,
+   "loyer_cc": 694.71,
+   "charges": null,
+   "surface_m2": 37.64,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33300",
+   "quartier": "Ginko / Bordeaux Lac, résidence Ginko, vue sur le lac",
+   "zone": "Bordeaux Grand Parc",
+   "trajet_estime_min": 22,
+   "trajet_verifie_min": null,
+   "exterieur": "terrasse de 13 m² sur le lac et balcon",
+   "trajet_omnes_min": 22,
+   "trajet_omnes_itineraire": "tram C direct de Berges du Lac à Cours du Médoc, environ 5 min à pied de chaque côté",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "parking en sous-sol, en supplément et indissociable à 52,14 € par mois",
+   "meuble": false,
+   "disponible": "immédiatement",
+   "publie_le": null,
+   "statut": "a_verifier",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 746.85 € légèrement au dessus de 700 €"
+   ],
+   "trouvee_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-25T04:37",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "65acd9c4cc7b",
+   "photos_urls": [
+    "https://img.locservice.fr/fVNUKzjfNQgf7_QL0ogyditOUceonO8vh5LrwHyQHgI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmE2YmUtMmNh/MS03NmZkLTk2YTgt/ODBlMTcxNDFjZTFm/LWNiMGI2MDdiYzky/NWIyYmM3YWZhMTg4/ZTBkMjNmOWRiMjgx/NjEyNWUuanBn.jpg"
+   ],
+   "description": "Location appartement à Bordeaux - 694 € - 37 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bordeaux Location Bordeaux Location appartement Bordeaux Location appartement 2 pièces Bordeaux Location appartement 37 m² 694 € Appartement T2 à louer à Bordeaux 694 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px)"
   },
   {
    "titre": "Appartement T1 36.16 m² Bordeaux",
@@ -5891,6 +5977,54 @@
    "description": "MERIGNAC proche du Parc Bourran, Dans une résidence calme et bien entretenue, Appartement spacieux de deux pièces composé d'une entrée avec nombreux rangements, d'une vaste pièce principale donnant sur une belle terrasse et un balcon, d'une cuisine, une salle de bains, un W.C séparé., une chambre donnant sur un balcon - une place de parkingVous êtes interessé? déposez directement votre dossier de location sur l'annonce du site FONCIA.COM vous serez ensuite contacté afin d'effectuer la visite.  La location pourra être déléguée à Foncia Développement et Location."
   },
   {
+   "titre": "Appartement T2 50.14 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331738319.htm",
+   "autres_urls": null,
+   "loyer_total": 650,
+   "loyer_cc": null,
+   "charges": 46,
+   "surface_m2": 50.14,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "Pellegrin / CHU, résidence Le Caducée, rue de Mahéla",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 30,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon",
+   "trajet_omnes_min": 30,
+   "trajet_omnes_itineraire": "tram A Hôpital Pellegrin vers Hôtel de Ville puis tram B vers Chartrons (estimation, à la limite)",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "inconnu",
+   "meuble": false,
+   "disponible": "2027-01-16",
+   "publie_le": "2026-12-16",
+   "statut": "a_verifier",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-25T04:38",
+   "vue_le": "2026-12-25T04:38",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "80feaa73aa9b",
+   "photos_urls": [
+    "https://storage.fonciamillenium.net/thumbnail/65084be5388efff95714d8c1/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6501c9a9d8bc2c34d2692710/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/65084bee388efff95714db29/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/65084bf9388efff95714deb9/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/65084c03388efff95714e2d0/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/65084c0e7dc04aea192dc070/1/1920/1024"
+   ],
+   "description": "Proche CHU et FACULTÉ DE MÉDECINE, dans une résidence sécurisée, appartement spacieux et lumineux  comprenant une entrée, un séjour, une cuisine séparée, une chambre, une salle de bains, un wc, un BALCON et une CAVE.Eau froide comprise dans les charges Vous êtes intéressé? déposez directement votre dossier de location sur le site FONCIA.COM vous serez ensuite contacté afin d'effectuer la visite.  La location pourra être déléguée à Foncia Développement et Location."
+  },
+  {
    "titre": "Appartement T2 à louer",
    "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-121269599704",
@@ -6047,13 +6181,15 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:41",
-   "vue_le": "2026-12-13T04:41",
+   "vue_le": "2026-12-25T04:41",
    "expiree": null,
    "contact": "Foncia",
    "signalee": null,
    "id": "89738903dd75",
    "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/6b1a8085fce4a8e1b24a4072/1/1920/1024"
+    "https://storage.fonciamillenium.net/thumbnail/6b22ad079394acc0bca0a8ee/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b1a8085fce4a8e1b24a4072/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b1c1dbe6faca376ea574450/1/1920/1024"
    ],
    "description": "Bassins à flot dans une résidence récente et sécurisé, appartement 2 pièces au 3ème étage d'une résidence récente  comprenant un séjour avec son espace cuisine donnant sur un balcon, une chambre, une salle de bain avec wc.L'EAU FROIDE, l'EAU CHAUDE et le CHAUFFAGE sont provisionnés dans les charges et sont donc intégrés dans le loyer.Vous êtes interessé par l'appartement? candidatez directement en déposant votre dossier sur l'annonce du site FONCIA.COM vous serez ensuite contacté afin d'effectuer la visite.  La location pourra être déléguée à Foncia Développement et Location."
   },
@@ -6137,7 +6273,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6823,7 +6959,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8186,7 +8322,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8492,6 +8628,54 @@
    "id": "bde3183286b7",
    "photos_urls": [],
    "description": "Quartier Bacalan, dans un secteur résidentiel, résidence sécursiée. Logement de type 3 donnant sur l'arrière, composé d'un vaste séjour avec balcon, une cuisine équipée et amménagée ouverte, 2 chambres, une salle de bains, une buanderie avec branchement lave linge, wc séparés.Une place de stationnement privative complète l'ensemble.Pré-visite virtuelle disponible sur le site.Merci de déposer votre dossier en ligne sur le site FONCIA afin d'être contacté pour une visite.Emménagez en toute sérénité avec notre assurance multirisque Privilège habitation pour 16,69€/mois. Plus d'informations en agence.  La location pourra être déléguée à Foncia Développement et Location."
+  },
+  {
+   "titre": "Appartement T2 46.52 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331673144.htm",
+   "autres_urls": null,
+   "loyer_total": 710.0,
+   "loyer_cc": 710.0,
+   "charges": 33.0,
+   "surface_m2": 46.52,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33800",
+   "quartier": "Victoire / Nansouty, rue Montsarrat",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 25,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon",
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "inconnu",
+   "meuble": false,
+   "disponible": "2026-05-30",
+   "publie_le": "2026-12-14",
+   "statut": "incomplete",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 710.0 € légèrement au dessus de 700 €",
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-25T04:37",
+   "vue_le": "2026-12-25T04:37",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "be2b9b4dd33c",
+   "photos_urls": [
+    "https://storage.fonciamillenium.net/thumbnail/64850e8001f36c3b3edf2ec7/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/64850e802beda8c7ec699b1d/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/64850e80887323a6c9c20528/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/64850e80dc0051c86dd57f0b/1/1920/1024"
+   ],
+   "description": "ENTRE VICTOIRE ET NANSOUTY JOLIE RESIDENCE DANS SECTEUR CALME BEL APPARTEMENT AVEC BALCON composé d'une entrée, séjour, cuisine, salle de bains, wc, chambre  La location pourra être déléguée à Foncia Développement et Location."
   },
   {
    "titre": "Appartement T2 meublé à louer",
@@ -9185,7 +9369,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9952,16 +10136,13 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-25T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "e32a56b61d8b",
    "photos_urls": [
-    "https://img.locservice.fr/2YNSUCtbbOfDEP0ipP89gkkfqT1SaZaFGWRC3qWTNTo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg",
-    "https://img.locservice.fr/HWloEd2PB8CBlj7Cq-LO6ISn0i8yE-7v3wnwJW9FSvg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjUyNi03/MjEwLTlmZTctZWMw/YTc4ZGI2NThj.jpg",
-    "https://img.locservice.fr/xX5HsHNEfte2Xu9aJTdRaD-tOwUA05lsq7LCNvQ2__o/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjViNy03/MTU2LTk1N2QtOWM0/ZTY1MWFiNjU3.jpg",
-    "https://img.locservice.fr/UKh1HbGCKQiIRucZ1hbwnYIkdnihBmUh9OnSo8RJj5w/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjY1Zi03/YjYzLTk0ZDgtNTcx/Y2JlYTA3MGU1.jpg"
+    "https://img.locservice.fr/G9HT8mEOxM4272xuS7q0wynFdGzjPXLQNOySKAfCdX0/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg"
    ],
    "description": "Location appartement meublé à Bordeaux - 680 € - 30 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 30 m² 680 "
   },
@@ -10481,6 +10662,54 @@
    "description": "Petite résidence sécurisée de standing au milieu d'un parc calme. T2 39 m² plus cellier séparé 8 m² au 4e étage avec ascenseur, grand balcon terrasse, cuisine aménagée, séjour 22,5 m², 1 chambre, salle de bain. Garage privé et sécurisé en sous-sol. Tram et bus devant la porte. Loyer 635 € plus 95 € de charges (eau froide, eau chaude, provision chauffage), soit 730 € CC."
   },
   {
+   "titre": "Appartement T2 37.97 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331699379.htm",
+   "autres_urls": null,
+   "loyer_total": 715.0,
+   "loyer_cc": 715.0,
+   "charges": 40.0,
+   "surface_m2": 37.97,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33300",
+   "quartier": "Chartrons / Saint-Louis, 108 bis cours Saint-Louis",
+   "zone": "Bordeaux Chartrons / Jardin Public",
+   "trajet_estime_min": 12,
+   "trajet_verifie_min": null,
+   "exterieur": "terrasse donnant sur un jardin privatif",
+   "trajet_omnes_min": 12,
+   "trajet_omnes_itineraire": "environ 12 min à pied, ou tram B Cours du Médoc vers Chartrons (estimation)",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "place de parking privée",
+   "meuble": false,
+   "disponible": "2026-08-25",
+   "publie_le": "2026-12-11",
+   "statut": "a_verifier",
+   "raisons_rejet": [],
+   "points_a_verifier": [
+    "loyer 715.0 € légèrement au dessus de 700 €"
+   ],
+   "trouvee_le": "2026-12-25T04:37",
+   "vue_le": "2026-12-25T04:37",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "f342b3213a3a",
+   "photos_urls": [
+    "https://storage.fonciamillenium.net/thumbnail/69679594e9139072c084fa3d/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/695e1b638c5513c1e9b9dc54/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/695e1b6cc4db5d9b6f757140/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6967959afa6c663af004bc25/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/696795a3a58ae84e8d3e51a7/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/696795a8f8411dbd755e7c63/1/1920/1024"
+   ],
+   "description": "Niché dans une résidence paisible et verdoyante à proximité des Bassins à flots et du quartier des Chartrons, cet appartement de type 2 en rez-de-chaussée vous offre un cadre de vie idéal.Vous apprécierez son agencement fonctionnel comprenant un séjour convivial, une cuisine pratique et une chambre équipée de placards. La salle de bains avec WC complète ce bien. Le véritable atout de cet appartement réside dans son espace extérieur : profitez d'une terrasse donnant sur un jardin privatif, parfait pour vos moments de détente.Une place de parking privée vient parfaire ce bien, vous garantissant le stationnement dans ce secteur recherché de Bordeaux.Vous êtes intéressés par ce logement? Déposez"
+  },
+  {
    "titre": "Appartement T2 à louer",
    "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118101361041",
@@ -10567,6 +10796,47 @@
    "id": "f47aa97dfe88",
    "photos_urls": [],
    "description": "BORDEAUX LAC Quartier Ginko – T3 neuf de 68 m² avec balcon et place de parking.Situé à proximité du quartier Bordeaux Lac, ce T3 neuf de 68 m² offre un cadre de vie moderne et agréable. Le logement comprend deux chambres lumineuses, ainsi qu'un séjour ouvert sur une cuisine équipée fonctionnelle. Une salle d'eau moderne complète l'ensemble. Le bien bénéficie d'un balcon de 12,85 m² pour profiter des beaux jours, ainsi que d'une place de parking incluse.L'EAU FROIDE, l'EAU CHAUDE et le CHAUFFAGE sont compris dans les charges locatives (comprises dans le loyer).A proximité des transports en commun, du centre commercial AUCHAN-LAC et accés rocade.N'hésitez pas à déposer votre dossier sur notre "
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293035",
+   "autres_urls": null,
+   "loyer_total": 694.0,
+   "loyer_cc": 694.0,
+   "charges": null,
+   "surface_m2": 49.0,
+   "pieces": 2,
+   "ville": "Cenon",
+   "code_postal": "33150",
+   "quartier": null,
+   "zone": "Cenon / Lormont / Floirac (proche tram A)",
+   "trajet_estime_min": 35,
+   "trajet_verifie_min": null,
+   "exterieur": "ement comprend une entrée, un séjour avec une cuisine ouverte sur un balcon, une chambre, une salle de bains avec WC et un cellier",
+   "trajet_omnes_min": 35,
+   "trajet_omnes_itineraire": "tram A puis tram B",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "Stationnement non inclus",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-25T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "f51a59afc107",
+   "photos_urls": [],
+   "description": "Location appartement à Cenon - 694 € - 49 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Cenon Location Cenon Location appartement Cenon Location appartement 2 pièces Cenon Location appartement 49 m² 694 € Appartement T2 à louer à Cenon 694 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= "
   },
   {
    "titre": "Appartement à louer à Bruges (signalé à la main)",
