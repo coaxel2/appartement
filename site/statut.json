@@ -2,7 +2,7 @@
  "en_cours": true,
  "debut": "2026-12-25T05:34:33+01:00",
  "fin": null,
- "etape": "Recherche web 12 / 25 : T2 avec balcon et parking à la Bastide, Ginko, Bruges et Le Bouscat",
+ "etape": "Recherche web 25 / 25 : vérification des candidats Bacalan, Le Bouscat et Blanquefort",
  "etapes": [
   {
    "heure": "2026-12-25T05:34:33+01:00",
@@ -27,6 +27,11 @@
    "heure": "2026-12-25T05:38:40+01:00",
    "texte": "Recherche web 12 / 25 : T2 avec balcon et parking à la Bastide, Ginko, Bruges et Le Bouscat",
    "detail": "Location-etudiant, Orpi, Square Habitat, PAP"
+  },
+  {
+   "heure": "2026-12-25T05:39:11+01:00",
+   "texte": "Recherche web 25 / 25 : vérification des candidats Bacalan, Le Bouscat et Blanquefort",
+   "detail": "Foncia, Laforêt, Location-etudiant"
   }
  ],
  "resume": "0 nouvelle annonce qui correspond",
@@ -35,5 +40,5 @@
   "05:34"
  ],
  "fuseau": "Europe/Paris",
- "maj": "2026-12-25T05:38:40+01:00"
+ "maj": "2026-12-25T05:39:11+01:00"
 }
