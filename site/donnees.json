@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 250,
+   "total": 253,
    "par_statut": {
-    "rejetee": 180,
-    "correspond": 16,
+    "rejetee": 182,
+    "correspond": 17,
     "a_verifier": 32,
     "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-25T04:41"
+  "mise_a_jour": "2026-12-26T04:42"
  },
  "annonces": [
   {
@@ -2458,6 +2458,45 @@
    "description": "Publié par Directe Location, un service payant de mise en relation (frais de dossier 220 €) et non par le propriétaire ou une agence de gestion : prudence avant de payer quoi que ce soit. T2 rénové de 45 m², 680 € plus 70 € de charges, terrasse, cour privée, parking, séjour, kitchenette équipée, chambre, salle d'eau."
   },
   {
+   "titre": "2 pièces non meublé 28 rue Jean Hameau, Bordeaux, 5e étage, 45 m²",
+   "site": "manda",
+   "url": "https://www.manda.fr/location-immobiliere/location-cours-louis-fargue-33300-bordeaux-bordeaux-non-meublee-45",
+   "autres_urls": null,
+   "loyer_total": 643.35,
+   "loyer_cc": null,
+   "charges": 55,
+   "surface_m2": 45,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33300",
+   "quartier": "Bacalan, rue Jean Hameau / cours Louis Fargue (adresse à confirmer, l'annonce donne les deux)",
+   "zone": "Bordeaux Bassins à flot / Bacalan",
+   "trajet_estime_min": 15,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon",
+   "trajet_omnes_min": 15,
+   "trajet_omnes_itineraire": "tram B Achard ou Cité du Vin vers Chartrons, environ 5 min de tram et quelques minutes à pied (estimation)",
+   "trajet_omnes_verifie": true,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "une place de parking",
+   "meuble": false,
+   "disponible": "2026-11-30",
+   "publie_le": null,
+   "statut": "correspond",
+   "raisons_rejet": [],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-26T04:39",
+   "vue_le": "2026-12-26T04:39",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "26814882be9b",
+   "photos_urls": [],
+   "description": "Infos issues de l'extrait de recherche : page manda.fr inaccessible depuis cette session (site bloqué par le réseau). Proche tram et Halles de Bacalan, loyer 643,35 € par mois dont 55 € de charges, disponibilité 30/11/2026."
+  },
+  {
    "titre": "Appartement T2 à louer",
    "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116866323571",
@@ -2897,14 +2936,14 @@
    "zone": "Cenon / Lormont / Floirac (proche tram A)",
    "trajet_estime_min": 35,
    "trajet_verifie_min": null,
-   "exterieur": null,
+   "exterieur": "e d'une hotte aspirante, une chambre, une salle de bains avec WC, un balcon et une place de parking aérienne sécurisée.Eau incluse",
    "trajet_omnes_min": 35,
    "trajet_omnes_itineraire": "tram A puis tram B",
    "trajet_omnes_verifie": false,
    "trajet_link_min": null,
    "trajet_link_itineraire": null,
    "trajet_link_verifie": null,
-   "parking": null,
+   "parking": "une chambre, une salle de bains avec WC, un balcon et une place de parking aérienne sécurisée.Eau incluse",
    "meuble": false,
    "disponible": null,
    "publie_le": null,
@@ -2912,17 +2951,15 @@
    "raisons_rejet": [
     "trajet estimé Omnes 35 min"
    ],
-   "points_a_verifier": [
-    "parking non précisé"
-   ],
+   "points_a_verifier": [],
    "trouvee_le": "2026-12-25T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "2f06bee9b606",
    "photos_urls": [],
-   "description": ""
+   "description": "Location appartement à Cenon - 571 € - 38 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Cenon Location Cenon Location appartement Cenon Location appartement 2 pièces Cenon Location appartement 38 m² 571 € Appartement T2 à louer à Cenon 571 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= "
   },
   {
    "titre": "T2 47 m² 2e étage, balcon et parking",
@@ -4668,7 +4705,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-25T04:41",
+   "vue_le": "2026-12-26T04:41",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6273,18 +6310,13 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "8d005df09bcd",
    "photos_urls": [
-    "https://img.locservice.fr/3kCg-6GuIaf-6UeF8RagnOzTy-nYVYrjeHfWh7RF_Ko/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRiLWUyNjgt/N2Y3ZC05ZjVkLWEx/NDQxN2FlNjE5Zg.jpg",
-    "https://img.locservice.fr/7fFHNPSekixs3tmtVcG-OUAZ-pALtnRKSUUG3e9y-mg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLTBlYTEt/N2FjYy05NDhlLTM4/NjRjMjE5MmJmMw.jpg",
-    "https://img.locservice.fr/tOSNm_pOiPbnsAnt7LqZtk5Ss7-3CDIJjG5VJIqzreI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLTY2ZjMt/NzExZC04NzcxLTFm/OWU4MjJmZThhOQ.jpg",
-    "https://img.locservice.fr/ojLU5ywKMKYxoxk5kz_GRS16fOFO0eBC5nondG8zYPY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLWQ1YzAt/NzQ3YS04N2I0LThk/OTgyNGE4NjU0Ng.jpg",
-    "https://img.locservice.fr/uMK9qTUiHIAr7LQ2sd9G4tjGiQF2p3952rT_k3meBPg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRlLTViZGMt/Nzc0Zi05MWU2LWNl/YjIyNzU1NTBjMw.jpg",
-    "https://img.locservice.fr/XuJETdBVGCis5JQJdlXGH0Oe634aacjJ8Zi_Q24yxBc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRmLTJkNjgt/N2VkMC1iYjA1LWUx/OTgyNjRhYjhhYw.jpg"
+    "https://img.locservice.fr/nk_zEWnlOBfbBOgTQTiTPxQDj16VLsYBUCf_wmGJAL4/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRiLWUyNjgt/N2Y3ZC05ZjVkLWEx/NDQxN2FlNjE5Zg.jpg"
    ],
    "description": "Location appartement à Bordeaux - 690 € - 27 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 27 m² 690 € Appar"
   },
@@ -6758,6 +6790,49 @@
    "description": "Location appartement à Pessac - 750 € - 50 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 2 pièces Pessac Location appartement 50 m² 750 € Appartement T2 à louer à Pessac 750 € / mois charges comprises Récent Pessac (33600) 50 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire P"
   },
   {
+   "titre": "Appartement T3 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-122728094400",
+   "autres_urls": null,
+   "loyer_total": 733.0,
+   "loyer_cc": 733.0,
+   "charges": null,
+   "surface_m2": 62.0,
+   "pieces": 3,
+   "ville": "Mérignac",
+   "code_postal": "33700",
+   "quartier": null,
+   "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)",
+   "trajet_estime_min": 38,
+   "trajet_verifie_min": null,
+   "exterieur": "Pour profiter des journées ensoleillées, un balcon est à votre disposition, idéal pour prendre un café le matin ou",
+   "trajet_omnes_min": 38,
+   "trajet_omnes_itineraire": "tram A puis tram B",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "Un emplacement de parking est inclus, vous permettant de stationner votre véhicule en to",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 38 min"
+   ],
+   "points_a_verifier": [
+    "loyer 733.0 € légèrement au dessus de 700 €"
+   ],
+   "trouvee_le": "2026-12-26T04:37",
+   "vue_le": "2026-12-26T04:37",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "92b0b648b84c",
+   "photos_urls": [],
+   "description": "Location appartement à Mérignac - 733 € - 62 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Mérignac Location Mérignac Location appartement Mérignac Location appartement 3 pièces Mérignac Location appartement 62 m² 733 € Location appartement T3 à Mérignac 733 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px"
+  },
+  {
    "titre": "Appartement T2 à louer",
    "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-st-medard-en-jalles/p-cf-116470473607",
@@ -6959,16 +7034,13 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "96e195e13c7d",
    "photos_urls": [
-    "https://img.locservice.fr/VfB9uPU_tKhE7v7RBEtrUk4e_DyzuNiYCm8SjHSAS1c/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZDhmLTc2/MTYtYTkzMC1iOTA2/YmE3YjBlMDI.jpg",
-    "https://img.locservice.fr/SprCAMqEZ4H9QmgUfX-YFF2eC0QyNu8L11qmN2s66RM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZTMwLTcy/NjYtYjU1OC1iZjEx/NTk2NjRkNzg.jpg",
-    "https://img.locservice.fr/f50ULZ6Di8KA-y7M0jYPhcKj8UEpW7woemeswOCDCSc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZWQwLTdm/YzktODNhYi04ZDZh/MGFlNTU5NDc.jpg",
-    "https://img.locservice.fr/SlGuMecsBOkz74yZDRk1l0m3Fae0Z6272ybyqnn2trA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZjZkLTc1/N2ItOTNkMy04ZTIy/M2ZjOGQ1NzM.jpg"
+    "https://img.locservice.fr/veGLVbwen5lQsUeeaefR3pighE4_1c7L4UjZX0JUp6M/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZDhmLTc2/MTYtYTkzMC1iOTA2/YmE3YjBlMDI.jpg"
    ],
    "description": "Location appartement meublé à Bordeaux - 720 € - 32 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 32 m² 720 "
   },
@@ -8322,7 +8394,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9369,7 +9441,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10136,13 +10208,16 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:41",
    "expiree": null,
    "contact": null,
    "signalee": null,
    "id": "e32a56b61d8b",
    "photos_urls": [
-    "https://img.locservice.fr/G9HT8mEOxM4272xuS7q0wynFdGzjPXLQNOySKAfCdX0/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg"
+    "https://img.locservice.fr/2YNSUCtbbOfDEP0ipP89gkkfqT1SaZaFGWRC3qWTNTo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjQ5MC03/ZGIwLTkxOWMtMDkz/MGE5MDFkNzZm.jpg",
+    "https://img.locservice.fr/HWloEd2PB8CBlj7Cq-LO6ISn0i8yE-7v3wnwJW9FSvg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjUyNi03/MjEwLTlmZTctZWMw/YTc4ZGI2NThj.jpg",
+    "https://img.locservice.fr/xX5HsHNEfte2Xu9aJTdRaD-tOwUA05lsq7LCNvQ2__o/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjViNy03/MTU2LTk1N2QtOWM0/ZTY1MWFiNjU3.jpg",
+    "https://img.locservice.fr/UKh1HbGCKQiIRucZ1hbwnYIkdnihBmUh9OnSo8RJj5w/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yMDQzNjAvMDE4/ZjU0MTAtYjY1Zi03/YjYzLTk0ZDgtNTcx/Y2JlYTA3MGU1.jpg"
    ],
    "description": "Location appartement meublé à Bordeaux - 680 € - 30 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 30 m² 680 "
   },
@@ -10532,6 +10607,48 @@
    "description": "Résidence récente (2018), Loi Pinel : entrée, séjour avec cuisine, chambre, salle d'eau avec wc, balcon et parking. Chauffage au gaz. Quartier de Mérignac non précisé : trajet à confirmer."
   },
   {
+   "titre": "Appartement T2 meublé à louer",
+   "site": "locservice",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/372790",
+   "autres_urls": null,
+   "loyer_total": 575.0,
+   "loyer_cc": 575.0,
+   "charges": null,
+   "surface_m2": 32.0,
+   "pieces": 1,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "Victoire",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
+   "trajet_estime_min": 25,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "non",
+   "meuble": true,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "1 pièce(s)",
+    "sans parking"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2026-12-26T04:37",
+   "vue_le": "2026-12-26T04:37",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "ee1d9d36d928",
+   "photos_urls": [],
+   "description": "Location appartement meublé à Bordeaux - 575 € - 32 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 32 m² 575 "
+  },
+  {
    "titre": null,
    "site": "paruvendu",
    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297926470A1KILHAP000",
@@ -10830,7 +10947,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-25T04:36",
-   "vue_le": "2026-12-25T04:36",
+   "vue_le": "2026-12-26T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
