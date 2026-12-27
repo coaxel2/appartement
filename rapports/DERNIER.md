@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-26
+# Rapport de recherche du 2026-12-27
 
 ## Critères
 
@@ -53,7 +53,7 @@
 - Disponible : 2027-01-08, publiée le 2026-12-22
 - Source : [Foncia](https://fr.foncia.com/location/le-bouscat-33110/appartement/331737275.htm)
 
-### 2 pièces non meublé 28 rue Jean Hameau, Bordeaux, 5e étage, 45 m² (nouvelle)
+### 2 pièces non meublé 28 rue Jean Hameau, Bordeaux, 5e étage, 45 m²
 
 - Loyer total : **643.35 €** (CC, parking inclus si en supplément)
 - Surface : 45 m², 2 pièce(s)
@@ -95,7 +95,7 @@
 - Disponible : immédiate, publiée le ?
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/6a225dff3424/)
 
-## Annonces à vérifier (un seul point incertain) (16)
+## Annonces à vérifier (un seul point incertain) (15)
 
 ### Appartement T2 à louer
 
@@ -198,7 +198,10 @@
 
 ### Appartement T2 à louer
 
-![photo](https://img.locservice.fr/nk_zEWnlOBfbBOgTQTiTPxQDj16VLsYBUCf_wmGJAL4/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRiLWUyNjgt/N2Y3ZC05ZjVkLWEx/NDQxN2FlNjE5Zg.jpg)
+![photo](https://img.locservice.fr/3kCg-6GuIaf-6UeF8RagnOzTy-nYVYrjeHfWh7RF_Ko/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRiLWUyNjgt/N2Y3ZC05ZjVkLWEx/NDQxN2FlNjE5Zg.jpg)
+![photo](https://img.locservice.fr/7fFHNPSekixs3tmtVcG-OUAZ-pALtnRKSUUG3e9y-mg/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLTBlYTEt/N2FjYy05NDhlLTM4/NjRjMjE5MmJmMw.jpg)
+![photo](https://img.locservice.fr/tOSNm_pOiPbnsAnt7LqZtk5Ss7-3CDIJjG5VJIqzreI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLTY2ZjMt/NzExZC04NzcxLTFm/OWU4MjJmZThhOQ.jpg)
+![photo](https://img.locservice.fr/ojLU5ywKMKYxoxk5kz_GRS16fOFO0eBC5nondG8zYPY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNjUzNDEwLzAx/YTI0YzRkLWQ1YzAt/NzQ3YS04N2I0LThk/OTgyNGE4NjU0Ng.jpg)
 
 - Loyer total : **690 €** (CC, parking inclus si en supplément)
 - Surface : 27 m², 2 pièce(s)
@@ -226,24 +229,6 @@
 - Disponible : 2026-08-25, publiée le 2026-12-11
 - A vérifier : loyer 715.0 € légèrement au dessus de 700 €
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331699379.htm)
-
-### Appartement T2 à louer
-
-![photo](https://storage.fonciamillenium.net/thumbnail/69679594e9139072c084fa3d/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/695e1b638c5513c1e9b9dc54/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/695e1b6cc4db5d9b6f757140/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/6967959afa6c663af004bc25/1/1920/1024)
-
-- Loyer total : **715 €** (CC, parking inclus si en supplément)
-- Surface : 37 m², 2 pièce(s)
-- Localisation : Bordeaux 33000 (Chartrons / Bassins à flot, cours Saint-Louis)
-- Trajet jusqu'au quai des Chartrons : 15 min, tram B quelques arrêts jusqu'à Chartrons ou à pied le long des quais (estimation)
-- Extérieur : Les + de cette location Balcon ou terrasse Stationnement possible Découvrez votre quartier Bor
-- Parking : un jardin privatif, parfait pour vos moments de détente.Une place de parking privée vient parfaire ce bien, vous garantissant le stationnem
-- Disponible : ?, publiée le ?
-- A vérifier : loyer 715.0 € légèrement au dessus de 700 €
-- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-116985213714)
-- Aussi publiée ici : [fr.foncia.com](https://fr.foncia.com/location/bordeaux-33/appartement/331699379.htm)
 
 ### T2 neuf 37 m² balcon et parking sous-sol à Bordeaux Lac
 
@@ -388,7 +373,10 @@
 
 ### Appartement T2 meublé à louer
 
-![photo](https://img.locservice.fr/veGLVbwen5lQsUeeaefR3pighE4_1c7L4UjZX0JUp6M/resize:fill:167:94/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZDhmLTc2/MTYtYTkzMC1iOTA2/YmE3YjBlMDI.jpg)
+![photo](https://img.locservice.fr/VfB9uPU_tKhE7v7RBEtrUk4e_DyzuNiYCm8SjHSAS1c/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZDhmLTc2/MTYtYTkzMC1iOTA2/YmE3YjBlMDI.jpg)
+![photo](https://img.locservice.fr/SprCAMqEZ4H9QmgUfX-YFF2eC0QyNu8L11qmN2s66RM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZTMwLTcy/NjYtYjU1OC1iZjEx/NTk2NjRkNzg.jpg)
+![photo](https://img.locservice.fr/f50ULZ6Di8KA-y7M0jYPhcKj8UEpW7woemeswOCDCSc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZWQwLTdm/YzktODNhYi04ZDZh/MGFlNTU5NDc.jpg)
+![photo](https://img.locservice.fr/SlGuMecsBOkz74yZDRk1l0m3Fae0Z6272ybyqnn2trA/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi85MDc5Mi8wMThm/NTdlOS0yZjZkLTc1/N2ItOTNkMy04ZTIy/M2ZjOGQ1NzM.jpg)
 
 - Loyer total : **720 €** (CC, parking inclus si en supplément)
 - Surface : 32 m², 2 pièce(s)
@@ -509,7 +497,7 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-ambares-et-lagrave/p-cf-118214548340) : trajet estimé Omnes 50 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293034) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min
-- [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/372790) : 1 pièce(s), sans parking
+- [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/372790) : sans parking
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-talence/p-cf-116969073917) : trajet estimé Omnes 32 min
 - [Appartement T1 16.77 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331676634.htm) : 1 pièce(s), 16.77 m² < 20 m²
 - [Chambre en colocation 580 € CC, Le Bouscat](https://www.paruvendu.fr/immobilier/location/appartement/1296806741A1KILHAP000) : 1 pièce(s)
