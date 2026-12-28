@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-27
+# Rapport de recherche du 2026-12-28
 
 ## Critères
 
@@ -312,15 +312,15 @@
 
 ![photo](https://img.locservice.fr/fVNUKzjfNQgf7_QL0ogyditOUceonO8vh5LrwHyQHgI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmE2YmUtMmNh/MS03NmZkLTk2YTgt/ODBlMTcxNDFjZTFm/LWNiMGI2MDdiYzky/NWIyYmM3YWZhMTg4/ZTBkMjNmOWRiMjgx/NjEyNWUuanBn.jpg)
 
-- Loyer total : **746.85 €** (CC, parking inclus si en supplément)
-- Surface : 37.64 m², 2 pièce(s)
-- Localisation : Bordeaux 33300 (Ginko / Bordeaux Lac, résidence Ginko, vue sur le lac)
+- Loyer total : **746.14 €** (CC, parking inclus si en supplément)
+- Surface : 37 m², 2 pièce(s)
+- Localisation : Bordeaux 33000 (Ginko / Bordeaux Lac, résidence Ginko, vue sur le lac)
 - Trajet jusqu'au quai des Chartrons : 22 min, tram C direct de Berges du Lac à Cours du Médoc, environ 5 min à pied de chaque côté
-- Extérieur : terrasse de 13 m² sur le lac et balcon
-- Parking : parking en sous-sol, en supplément et indissociable à 52,14 € par mois
+- Extérieur : our profiter de l'air frais et des rayons de soleil, sans oublier le balcon qui est le parfait coin détente
+- Parking : savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE + TERRASSE + PARKING - BORDEAUX / GINKO - VUE SUR LAC CHAUFFAGE ET EAU CHAUDE INCLU
 - Disponible : immédiatement, publiée le ?
-- A vérifier : loyer 746.85 € légèrement au dessus de 700 €
-- Source : [locservice](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486)
+- A vérifier : loyer 746.14 € légèrement au dessus de 700 €
+- Source : [LocService](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486)
 
 ### T2 42 m² avec parking couvert, vue sur le lac (Bordeaux Lac)
 

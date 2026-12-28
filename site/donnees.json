@@ -488,7 +488,7 @@
     "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-27T04:40"
+  "mise_a_jour": "2026-12-28T04:40"
  },
  "annonces": [
   {
@@ -2656,7 +2656,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3039,7 +3039,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-15T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3667,7 +3667,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4190,7 +4190,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -4620,7 +4620,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4705,7 +4705,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-27T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5236,38 +5236,38 @@
   },
   {
    "titre": "Appartement T2 à louer",
-   "site": "locservice",
+   "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486",
    "autres_urls": null,
-   "loyer_total": 746.85,
-   "loyer_cc": 694.71,
+   "loyer_total": 746.14,
+   "loyer_cc": 694.0,
    "charges": null,
-   "surface_m2": 37.64,
+   "surface_m2": 37.0,
    "pieces": 2,
    "ville": "Bordeaux",
-   "code_postal": "33300",
+   "code_postal": "33000",
    "quartier": "Ginko / Bordeaux Lac, résidence Ginko, vue sur le lac",
-   "zone": "Bordeaux Grand Parc",
+   "zone": "Bordeaux Saint-Michel / Capucins / Victoire",
    "trajet_estime_min": 22,
    "trajet_verifie_min": null,
-   "exterieur": "terrasse de 13 m² sur le lac et balcon",
+   "exterieur": "our profiter de l'air frais et des rayons de soleil, sans oublier le balcon qui est le parfait coin détente",
    "trajet_omnes_min": 22,
    "trajet_omnes_itineraire": "tram C direct de Berges du Lac à Cours du Médoc, environ 5 min à pied de chaque côté",
    "trajet_omnes_verifie": true,
    "trajet_link_min": null,
    "trajet_link_itineraire": null,
    "trajet_link_verifie": null,
-   "parking": "parking en sous-sol, en supplément et indissociable à 52,14 € par mois",
+   "parking": "savoir sur ce bien À LOUER : APPARTEMENT T2 NON MEUBLE + TERRASSE + PARKING - BORDEAUX / GINKO - VUE SUR LAC CHAUFFAGE ET EAU CHAUDE INCLU",
    "meuble": false,
    "disponible": "immédiatement",
    "publie_le": null,
    "statut": "a_verifier",
    "raisons_rejet": [],
    "points_a_verifier": [
-    "loyer 746.85 € légèrement au dessus de 700 €"
+    "loyer 746.14 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-25T04:36",
-   "vue_le": "2026-12-25T04:37",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5876,7 +5876,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -6312,7 +6312,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-27T04:36",
+   "vue_le": "2026-12-28T04:40",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6831,7 +6831,7 @@
     "loyer 733.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-26T04:37",
-   "vue_le": "2026-12-27T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7041,7 +7041,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-27T04:39",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8404,7 +8404,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-27T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10218,7 +10218,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-27T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10476,7 +10476,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10868,7 +10868,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-24T04:36",
+   "vue_le": "2026-12-28T04:37",
    "expiree": null,
    "contact": null,
    "signalee": null,
