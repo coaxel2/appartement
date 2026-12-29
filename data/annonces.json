@@ -877,6 +877,39 @@
       "vue_le": "2026-12-12T04:37",
       "zone": "Bruges"
     },
+    "0da431697620": {
+      "charges": 40,
+      "code_postal": "33100",
+      "contact": "Square Habitat Cenon, 05 33 89 12 36",
+      "description": "Bordeaux Bastide, à proximité du tram, résidence de 2010, T2 : séjour avec ouverture sur balconnet, cuisine ouverte aménagée, chambre avec placard, salle de bains, place de parking en sous-sol. Tout électrique. Disponible le 09/01/2027. Honoraires locataire 585,14 €.",
+      "disponible": "2027-01-09",
+      "etage": "rez-de-chaussée",
+      "exterieur": "balconnet",
+      "loyer_hc": 597.84,
+      "loyer_total": 637.84,
+      "meuble": false,
+      "parking": "une place de parking en sous-sol",
+      "photos": [
+        "https://www.squarehabitat.fr/medias/biens/l/11f79b33-065e-466c-bd75-2c571f1ef812.webp"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "quartier": "Bastide, près du tram A (résidence de 2010)",
+      "raisons_rejet": [],
+      "site": "squarehabitat",
+      "statut": "correspond",
+      "surface_m2": 44.6,
+      "titre": "Location appartement 2 pièces 44,6 m² à Bordeaux Bastide",
+      "trajet_estime_min": 25,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 25,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-29T04:38",
+      "url": "https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-bastide/74c1a163-9ee9-436f-b3d9-06872bc59aaf",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-29T04:38",
+      "zone": "Bordeaux Bastide (rive droite)"
+    },
     "0e66079cf53b": {
       "adresse": "55 rue de l'Hermitage",
       "charges": 55,
@@ -1597,6 +1630,45 @@
       "vue_le": "2026-12-24T04:36",
       "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
+    "1b53a04a5a4e": {
+      "code_postal": "33290",
+      "description": "Location appartement à Ludon-Médoc - 740 € - 65 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Ludon-Médoc Location Ludon-Médoc Location particulier Ludon-Médoc Location appartement Ludon-Médoc Location appartement particulier Ludon-Médoc Location appartement 3 pièces Ludon-Médoc Location appartement 65 m² 740 € Location appartement T3 sans vis-à-vis à Ludon Médoc sans frais d'agence 740 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 5 photos 🔥 Moins de 7 jours Ludon-Médoc (33290) 65 m² 3 pièces Non meublé Disponible immédiatement Particulier Réf. 274836 Le mot du propriétaire Environ 65m2, sans vis à vis, premier et dernier étage, sans ascenseur, toute commodité à proximité, cuisine semi équipée (plaque induction + four) ouverte sur salon avec petit balcon, toute les fenêtres sont équipées de volet. 2 chambres avec placard, Une place de parking abritée. Voir la suite À propos du prix Loyer (charges comprises) 740 € / mois Charges locatives 60 € / mois Montant du dépôt de garantie 680 € Honoraires ? 715 € 0 € Frais d'agence estimés pour un appartement d’une surface moyenne (65 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 11 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Stationnement possible Balcon ou terrasse Dernier étage Baignoire Sans vis-à-vis Proximité commerce Découvrez votre quartier Ludon-Médoc (33290) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? D Émission de gaz à effet de serre (GES) ? D Diagnostic de Performance Énergétique : D Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes",
+      "exterieur": "semi équipée (plaque induction + four) ouverte sur salon avec petit balcon, toute les fenêtres sont équipées de volet",
+      "loyer_cc": 740.0,
+      "loyer_total": 740.0,
+      "meuble": false,
+      "parking": "2 chambres avec placard, Une place de parking abritée",
+      "photos": [
+        "https://img.locservice.fr/tjPhi4Bhn95Nrg5HFFmXRqG0x-VOcfAqQTZpClDs59s/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNzQ4MzYvMDE5/YjhjYzEtNDY2Ny03/MDE1LTg1ZjQtYWQ0/YTA4NmQyM2Nj.jpg",
+        "https://img.locservice.fr/Na9Zj52u-JMelyQV-Aj9-pa6meyOLABD7P7mUd79yFY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNzQ4MzYvMDE5/YjhjYzEtNGFmMC03/MDQ1LTllODEtYTBj/MWY4MTY5N2I1.jpg",
+        "https://img.locservice.fr/gNwaplxwhFj1mXbFyTBGsXOXVzLLnEZEFkZ15vX7_qw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNzQ4MzYvMDE5/YjhjYzEtNGYyOS03/NzY5LWJhYjUtZjE4/OTNiMjBmYjdk.jpg",
+        "https://img.locservice.fr/2fmhm8hz9FaXRFpLNS-gCMHqjndhpNc5BticZGyy3p4/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNzQ4MzYvMDE5/YjhjYzEtNTMyNC03/N2RjLWI4NDktMGYy/OWM3YTdhODVj.jpg",
+        "https://img.locservice.fr/yCpKhI49lhyfbosyqvVfH6xV2kZuMhzxlUAZqOZT4yY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/YWNjb21tb2RhdGlv/bi8yNzQ4MzYvMDE5/YjhjYzEtOWQxYS03/NDdjLTliODQtYWU5/NmQ4M2VhMWRi.jpg"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [
+        "loyer 740.0 € légèrement au dessus de 700 €"
+      ],
+      "quartier": "Ludon-Médoc",
+      "raisons_rejet": [
+        "trajet vérifié Omnes 45 min"
+      ],
+      "site": "locservice",
+      "statut": "rejetee",
+      "surface_m2": 65.0,
+      "titre": "Appartement T3 à louer",
+      "trajet_estime_min": 45,
+      "trajet_omnes_itineraire": "bus TBM jusqu'à Ravezies puis tram C vers Cours du Médoc, environ 45 min (estimation) ; en voiture environ 25 min hors bouchons",
+      "trajet_omnes_itineraire_verifie": "bus TBM jusqu'à Ravezies puis tram C vers Cours du Médoc, environ 45 min (estimation) ; en voiture environ 25 min hors bouchons",
+      "trajet_omnes_min": 45,
+      "trajet_omnes_verifie": true,
+      "trajet_omnes_verifie_min": 45,
+      "trouvee_le": "2026-12-29T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-ludon-medoc/274836",
+      "ville": "Ludon-Médoc",
+      "vue_le": "2026-12-29T04:36",
+      "zone": "Blanquefort (tram C)"
+    },
     "1bf6d2893167": {
       "charges": 60,
       "code_postal": "33700",
@@ -1987,7 +2059,7 @@
       "trouvee_le": "2026-12-23T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-121373171035",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "2a988ca9eb11": {
@@ -2337,7 +2409,7 @@
       "trouvee_le": "2026-12-15T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117382563685",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "3030c837e250": {
@@ -2906,7 +2978,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118214548334",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4190951dc430": {
@@ -3156,6 +3228,46 @@
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "46a982f276da": {
+      "charges": 95.0,
+      "code_postal": "33000",
+      "contact": "Foncia",
+      "description": "Idéalement situé dans le quartier Tivoli, à deux pas du parc Rivière, découvrez ce bel appartement T2 de 50,48 m² entièrement rénové, situé au 1er étage. Il se compose d’une entrée avec placard de rangement, d’un agréable séjour, d’une cuisine équipée, d’une chambre, d’une salle de bains et d’un WC séparé. Un emplacement de parking privatif en sous-sol vient compléter ce bien pour un confort supplémentaire au quotidien.Un appartement rénové, fonctionnel et idéalement situé, à découvrir sans tarder !  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-12-24",
+      "expiree": null,
+      "exterieur": null,
+      "loyer_cc": 830.0,
+      "loyer_total": 830.0,
+      "meuble": false,
+      "parking": "Un emplacement de parking privatif en sous-sol vient compléter ce bien pour un confort supplémentaire au quotidien",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b322833fd08f4ad5906fbb4/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b322842e47588c36a7ad1c6/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b3229490aeb242ccb4fde80/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b3229599c8d4cebfbd4c360/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "publie_le": "2026-12-28",
+      "quartier": "Saint-Seurin / Tivoli, 3 rue de Tivoli",
+      "raisons_rejet": [
+        "loyer 830.0 € > 750 €"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 50.48,
+      "titre": "Appartement T2 50.48 m² Bordeaux",
+      "trajet_estime_min": 15,
+      "trajet_omnes_itineraire": "tram D puis à pied",
+      "trajet_omnes_min": 15,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-29T04:36",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331740340.htm",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-29T04:36",
+      "zone": "Bordeaux Saint-Seurin / Fondaudège"
+    },
     "476e228fa842": {
       "code_postal": "33520",
       "contact": "Citya Lanaverre",
@@ -3377,7 +3489,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-ij-3851196",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "4e0e0e640a25": {
@@ -3785,7 +3897,7 @@
       "trouvee_le": "2026-12-23T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-121373171036",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "58d00cf314fd": {
@@ -3859,7 +3971,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/190503",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "5a7e998bfa7f": {
@@ -4357,7 +4469,7 @@
       "trouvee_le": "2026-12-25T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-122081257486",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "662ffbbc4cfc": {
@@ -4904,7 +5016,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-ij-2847135",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "7d1fd23ae113": {
@@ -5080,6 +5192,37 @@
       "vue_le": "2026-12-25T04:38",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "816205283c0d": {
+      "code_postal": "33450",
+      "description": "Location appartement à Montussan - 671 € - 58 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Montussan Location Montussan Location appartement Montussan Location appartement 3 pièces Montussan Location appartement 58 m² 671 € Appartement T3 à louer à Montussan 671 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 2 photos 🔥 Moins de 7 jours Montussan (33450) 58 m² 3 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-125955064760 Description de l'appartement Dans un bel immeuble appartement de type 3, composé d'une entrée avec placard, un séjour avec une cuisine aménagée et équipée donnant sur le balcon, deux chambres avec placards, d'une salle de bain, un wc séparé.deux places de parking.Chauffage et eau chaude électrique individuel. Eau froide comprise dans les charges. La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 671 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (58 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Stationnement possible Découvrez votre quartier Montussan (33450) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement énergivore G ≥ 421 Logement t",
+      "exterieur": "acard, un séjour avec une cuisine aménagée et équipée donnant sur le balcon, deux chambres avec placards, d'une salle de bain, un wc séparé",
+      "loyer_cc": 671.0,
+      "loyer_total": 671.0,
+      "meuble": false,
+      "parking": "bres avec placards, d'une salle de bain, un wc séparé.deux places de parking.Chauffage et eau chaude électrique individuel",
+      "photos": [
+        "https://img.locservice.fr/7Ry1ghjvbI5T1GT9Tj_W4xup5Ob5ViIFBgiYjYkgBZI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM0/Mi03ZjkyLTkzNzQt/YmMyYTQ1NjZjZTVm/LTdhZTdjYTJkMzVm/ODk4MzVkODEyY2I3/ODVkNWE2NTg4MDU2/MTNiYTAuanBn.jpg",
+        "https://img.locservice.fr/1su_ko46EdGh384GvHvKMjeMVxQ2_TNddIV1Ep4IiTU/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM0/Mi03ZjkyLTkzNzQt/YmMyYTQ1NjZjZTVm/LTg0OTU4ODgxYTM5/ZThlNzRmOGEzMWFh/MzQ1ZTllYmFhYTc5/MDA5MDYuanBn.jpg"
+      ],
+      "pieces": 3,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "commune hors zone de trajet"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 58.0,
+      "titre": "Appartement T3 à louer",
+      "trajet_estime_min": null,
+      "trajet_omnes_itineraire": null,
+      "trajet_omnes_min": null,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-29T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-montussan/p-cf-125955064760",
+      "ville": "Montussan",
+      "vue_le": "2026-12-29T04:35",
+      "zone": null
+    },
     "836218951e27": {
       "code_postal": "33700",
       "description": "Location appartement à Mérignac - 636 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Mérignac Location Mérignac Location appartement Mérignac Location appartement 2 pièces Mérignac Location appartement 46 m² 636 € Location appartement T2 à Mérignac 636 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 3 photos 🔥 Moins de 7 jours Mérignac (33700) 46 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-121269599704 Description de l'appartement Un appartement de type t2 comprenant : un séjour avec cuisine équipée, un dégagement, une salle de bains, wc séparé, 1 chambre avec placard, une terrasse et un parking La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges comprises) 636 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (46 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Stationnement possible Découvrez votre quartier Mérignac (33700) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DPE) indique la consommation d'énergie d'un logement et son impact en termes d'émissions de gaz à effet de serre. La note va de A (logement très économe) à G (logement très énergivore). Cette information vous aide à estimer vos futures dépenses d'énergie et l'impact environnemental du logement. Échelle DPE à partir de 2024 Logement économe A ≤ 70 kWh/m²/an B 71 à 110 kWh/m²/an C 111 à 180 kWh/m²/an D 181 à 250 kWh/m²/an E 251 à 330 kWh/m²/an F 331 à 420 kWh/m²/an G ≥ 421 kWh/m²/an Logement énergivore Note Consommation (kWh/m²/an) Description A ≤ 70 Logement très économe B 71 à 110 Logement économe C 111 à 180 Logement assez économe D 181 à 250 Logement moyen E 251 à 330 Logement peu économe F 331 à 420 Logement éner",
@@ -5153,6 +5296,41 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "87e37733b74d": {
+      "code_postal": "33310",
+      "description": "Location appartement à Lormont - 631 € - 46 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Lormont Location Lormont Location appartement Lormont Location appartement 2 pièces Lormont Location appartement 46 m² 631 € Appartement T2 à louer à Lormont 631 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 6 photos 🔥 Moins de 7 jours Lormont (33310) 46 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-125870681467 Description de l'appartement A 10 minutes à pieds du tram A, venez visiter ce T2 traversant, avec un balcon de 5,79 m² exposé Sud. Il offre, une pièce de vie lumineuse de 22 m² avec cuisine aménagée et équipée ouverte, une chambre et une sdb avec wc. Une place de stationnement Chauffage électrique EAU COMPRISE DANS LES CHARGES Appelez nous au 05.56.47.34.82 L'Etat des Risques et Pollution peut être consulté sur https://www.georisques.gouv.fr Voir la suite À propos du prix Loyer (charges comprises) 631 € / mois Des honoraires d'agence peuvent être appliqués. Frais d'agence estimés pour un appartement d’une surface moyenne (46 m²) dans votre zone de recherche. Ces honoraires correspondent à maximum 13 € du mètre carré (état des lieux inclus) tel que défini dans la loi Alur. Les + de cette location Balcon ou terrasse Stationnement possible Découvrez votre quartier Lormont (33310) Diagnostic de Performance Énergétique Consommation énergétique (DPE) ? C Émission de gaz à effet de serre (GES) ? NA Le GES n’a pas été renseigné. Diagnostic de Performance Énergétique : C Le Diagnostic de Performance Énergétique (DP",
+      "exterieur": "0 minutes à pieds du tram A, venez visiter ce T2 traversant, avec un balcon de 5,79 m² exposé Sud",
+      "loyer_cc": 631.0,
+      "loyer_total": 631.0,
+      "meuble": false,
+      "parking": "Une place de stationnement Chauffage électrique EAU COMPRISE DANS LES CHARGES Appel",
+      "photos": [
+        "https://img.locservice.fr/iV1mUVUOt4wNhQRBMnVHU8vwiU8Yi0Mv6BcDwV4F7Uk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LTkwODIzYzRkMjE3/NTc0MmEzM2NlZTIz/YzliNWQ2OTAzNmFk/ZmM1ZjQuanBn.jpg",
+        "https://img.locservice.fr/f7Mxio_GnxA21_QHDsWKq_aIHCf1T3ilneoDP6R-Ruw/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LWU0MGQ4ZGQ1NzNl/YmQxNzg3ZjZlZjM1/M2FkNzYzM2EwYjAz/YWZhOTguanBn.jpg",
+        "https://img.locservice.fr/kMDuhp8nVl2LzUSnvFKh3_z5qViGL26vXjQl6m3an30/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LWM2N2U5NTI2NGEw/MzMxYzNhOWZjMmVl/NmRjMDk3MDY2NDY5/ODA1NzIuanBn.jpg",
+        "https://img.locservice.fr/uHKYBEbXTK9XucAHD5sjlffzDUHBuR65_i88-x_Xxno/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LTg2YTFjNjE0NDZj/ZjQ0MzJlZDI4YzMy/ZmQ5NGZlM2I0MjVm/ZGExODYuanBn.jpg",
+        "https://img.locservice.fr/svNXH-Lp8gQCabPvW5rYyG4YOGLVf9aVwvBZQ-78duk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LTI5N2JmYWJjY2Vh/NGQ2NzI2MDNiZjgy/OTc2Yjk1ZGE1NDUy/MDhhNWQuanBn.jpg",
+        "https://img.locservice.fr/GH2PCnK7lyZ5YJPA5059vMqUnUZtT-IzxnnnMoz2lKs/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmMzQtOGU0/NS03YzliLWEzNDEt/ZTY1NWI4OGRiMDNm/LWE5ZjE0MjM4ODQ1/NjgzNTE5N2RkODli/N2I3YTFmODE4NmUw/YjNkNTkuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 46.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-29T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-125870681467",
+      "ville": "Lormont",
+      "vue_le": "2026-12-29T04:35",
+      "zone": "Cenon / Lormont / Floirac (proche tram A)"
     },
     "89407583fe63": {
       "code_postal": "33140",
@@ -5295,7 +5473,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:40",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -5934,8 +6112,45 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
+    },
+    "96ee1f64ea73": {
+      "code_postal": "33700",
+      "description": "Location appartement à Mérignac - 699 € - 33 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Mérignac Location Mérignac Location appartement Mérignac Location appartement 2 pièces Mérignac Location appartement 33 m² 699 € Location appartement T2 à Mérignac 699 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 10 photos 🔥 Moins de 7 jours Mérignac (33700) 33 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-125955064767 Description de l'appartement dans résidence calme, cadre verdoyant, à proximité du tram, bel appartement rénové composé d'un d'une cuisine équipée ouverte sur le séjour avec balcon, une chambre et une salle de bains. Une place de parking est également comprise. La location pourra être déléguée à Foncia Développement et Location. Voir la suite À propos du prix Loyer (charges ",
+      "exterieur": "rénové composé d'un d'une cuisine équipée ouverte sur le séjour avec balcon, une chambre et une salle de bains",
+      "loyer_cc": 699.0,
+      "loyer_total": 699.0,
+      "meuble": false,
+      "parking": "Une place de parking est également comprise",
+      "photos": [
+        "https://img.locservice.fr/bRaX_DutQ2e56Axc9tdqvoDLW7IQ7j68CQl1NyjZl88/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LTM0MGQ1MzZmYjlj/ZDIyN2Q0OGRhODg4/YTkxZjkyNzZmNTIw/M2I4NWIuanBn.jpg",
+        "https://img.locservice.fr/sOKt_b8IwFllLBevyJE6aDs6m8Gv3-ELgbeQEy0S9Uo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LWNhNjUzZGJjNjM4/ZmMxYmIxOGJhN2I3/ZjU2OTgzMWQzNDRm/ZjZiZDkuanBn.jpg",
+        "https://img.locservice.fr/3EkEy1m-LRdSChkxz57x7R3yjdMvIvzJrx4rMBovB1s/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LWQxNzY0YjA5Y2My/ZGQ4OTM5ZmIxYjQ1/MjljOGJiYTk1ZmVl/NTdiOTUuanBn.jpg",
+        "https://img.locservice.fr/FsG7LutvNupQ-3YLKsfeBuGvhs8UZE3N8HarZva16GY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LTg4MDExZmJiY2Ex/N2E5YjI3ZjM5YThh/NTM3ZmJjOWM2ZTBj/OThhNzIuanBn.jpg",
+        "https://img.locservice.fr/sZooBd7vfJoQMPNkiUOMTVA4McqKJio1_hAaHyJoctE/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LTI5ZWRhNzY3NGQ1/MTRkMzk2MTAxMWIz/NWYwM2ZjMDIwNzI5/MjZhODUuanBn.jpg",
+        "https://img.locservice.fr/eHIB-DVH5y9yTP1sHOnCYVLn3BQwy3MUaPMV0Q7FbJk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LTg3NTc4YmMwZTJl/YjdmNDYyYTIxMzdl/MThjY2MwY2RkYTQ4/ZGQ0MDcuanBn.jpg",
+        "https://img.locservice.fr/jXeZCW2_KxRKDHjkLDWV9zBd4sAC01r1wDwWBjrcNDY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LWU2NWIyNmQwYjJl/OThiODkxYWZjZmRi/MDE5MDk3YTc5NDIy/ZGVjNWIuanBn.jpg",
+        "https://img.locservice.fr/H5-_eEJfKiRvFNBZ2d6QPf0S1xR9lRb5xPl5wjiOHQo/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmJmYmQtYjM3/OC03MDUzLTg5YTAt/NGQ3NjdiYTQzYTM0/LTU2YTZiYTg0M2Mw/ODE5ZmYwNzIzYzg3/YzkyMDJiYTgyMTA1/NzU5MjYuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [],
+      "raisons_rejet": [
+        "trajet estimé Omnes 38 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 33.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 38,
+      "trajet_omnes_itineraire": "tram A puis tram B",
+      "trajet_omnes_min": 38,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-29T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-125955064767",
+      "ville": "Mérignac",
+      "vue_le": "2026-12-29T04:35",
+      "zone": "Mérignac centre / Arlac / Capeyron (proche tram A)"
     },
     "982a94b6236c": {
       "code_postal": "33320",
@@ -7160,7 +7375,7 @@
       "trouvee_le": "2026-12-20T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "ba290cb63389": {
@@ -7208,6 +7423,7 @@
       "contact": "Foncia",
       "description": "Bordeaux proche Place GAMBETTA .Appartement de deux pièces principales comprenant :une entrée, un séjour, une cuisine, une chambre, une salle de bains avec toilettes, et un balconProche toutes commodités dans immeuble ancien.  La location pourra être déléguée à Foncia Développement et Location.",
       "disponible": "2026-12-06",
+      "expiree": true,
       "exterieur": "balcon",
       "loyer_cc": 736.0,
       "loyer_total": 736.0,
@@ -7240,7 +7456,7 @@
       "trouvee_le": "2026-12-13T04:41",
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331728634.htm",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-13T04:41",
+      "vue_le": "2026-12-29T04:39",
       "zone": "Bordeaux Triangle / Hypercentre / Saint-Pierre"
     },
     "bb8ac95bdffe": {
@@ -8122,7 +8338,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-27T04:36",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -8833,7 +9049,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/204360",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e3319bb12f62": {
@@ -9052,7 +9268,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-117719009509",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e970227fa170": {
@@ -9389,7 +9605,7 @@
       "trouvee_le": "2026-12-17T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/p-cf-118101361041",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-28T04:37",
+      "vue_le": "2026-12-29T04:35",
       "zone": "Bordeaux Saint-Seurin / Fondaudège"
     },
     "f47aa97dfe88": {

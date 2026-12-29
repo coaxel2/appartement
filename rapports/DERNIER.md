@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-28
+# Rapport de recherche du 2026-12-29
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Parking obligatoire, extérieur apprécié mais pas obligatoire
 - Max 30 min en transports jusqu'au 136 quai des Chartrons
 
-## Annonces qui cochent tous les critères (6)
+## Annonces qui cochent tous les critères (7)
 
 ### Appartement T2 à louer
 
@@ -52,6 +52,19 @@
 - Parking : place de parking privée en sous-sol
 - Disponible : 2027-01-08, publiée le 2026-12-22
 - Source : [Foncia](https://fr.foncia.com/location/le-bouscat-33110/appartement/331737275.htm)
+
+### Location appartement 2 pièces 44,6 m² à Bordeaux Bastide (nouvelle)
+
+![photo](https://www.squarehabitat.fr/medias/biens/l/11f79b33-065e-466c-bd75-2c571f1ef812.webp)
+
+- Loyer total : **637.84 €** (CC, parking inclus si en supplément)
+- Surface : 44.6 m², 2 pièce(s)
+- Localisation : Bordeaux 33100 (Bastide, près du tram A (résidence de 2010))
+- Trajet jusqu'au quai des Chartrons : 25 min, tram A puis tram B
+- Extérieur : balconnet
+- Parking : une place de parking en sous-sol
+- Disponible : 2027-01-09, publiée le ?
+- Source : [squarehabitat](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux-bastide/74c1a163-9ee9-436f-b3d9-06872bc59aaf)
 
 ### 2 pièces non meublé 28 rue Jean Hameau, Bordeaux, 5e étage, 45 m²
 
@@ -334,7 +347,7 @@
 - A vérifier : loyer inconnu
 - Source : [Square Habitat](https://www.squarehabitat.fr/square-habitat-aquitaine/annonces/biens/location/appartement/bordeaux/83a1d182-0a2d-488d-88e0-23e237f72729)
 
-## Annonces incomplètes (plusieurs informations manquantes) (9)
+## Annonces incomplètes (plusieurs informations manquantes) (8)
 
 ### Appartement T2 46.52 m² Bordeaux
 
@@ -404,23 +417,6 @@
 - A vérifier : loyer 729.0 € légèrement au dessus de 700 €, parking non précisé
 - Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331731679.htm)
 
-### T2 46 m² balcon près de la place Gambetta
-
-![photo](https://storage.fonciamillenium.net/thumbnail/66276ea553b540fa7f107a49/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/66276e9a6e603bf1352ac604/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/66276eb653b540fa7f107d10/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/66276eba9adad7f4db09897e/1/1920/1024)
-
-- Loyer total : **736 €** (CC, parking inclus si en supplément)
-- Surface : 45.53 m², 2 pièce(s)
-- Localisation : Bordeaux 33000 (Gambetta / Hypercentre, rue Castéja)
-- Trajet jusqu'au quai des Chartrons : 15 min, tram B direct
-- Extérieur : balcon
-- Parking : inconnu
-- Disponible : 2026-12-06, publiée le 2026-11-17
-- A vérifier : loyer 736.0 € légèrement au dessus de 700 €, parking non précisé
-- Source : [Foncia](https://fr.foncia.com/location/bordeaux-33/appartement/331728634.htm)
-
 ### Appartement T3 48.03 m² Bordeaux
 
 ![photo](https://storage.fonciamillenium.net/thumbnail/64850e80f4c7d0dce3c2acdb/1/1920/1024)
@@ -484,7 +480,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (160)
+## Annonces écartées (165)
 
 - [Appartement T1 17.57 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737881.htm) : 1 pièce(s), 17.57 m² < 20 m²
 - [Appartement T1 18.9 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735020.htm) : 1 pièce(s), 18.9 m² < 20 m²
@@ -516,6 +512,7 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-begles/2646852) : trajet vérifié Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-116160993644) : trajet estimé Omnes 35 min
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297596311A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297596311A1KILHAP000) : trajet estimé Omnes 35 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-lormont/p-cf-125870681467) : trajet estimé Omnes 35 min
 - [T2 avec parking, Mérignac](https://www.rib-immo.com/fiches/0-1-35_37040874/t2-pkg-merignac-2-piece-s.html) : trajet estimé Omnes 38 min
 - [Appartement T2 47.5 m² Bègles](https://fr.foncia.com/location/begles-33130/appartement/331735371.htm) : trajet estimé Omnes 35 min
 - [T2 41,23 m² avec balcon et parking, résidence avec piscine, Cenon](https://fr.foncia.com/location/cenon-33150/appartement/331694919.htm) : trajet vérifié Omnes 40 min
@@ -534,6 +531,7 @@
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297816683A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297816683A1KILHAP000) : trajet estimé Omnes 38 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-119386633127) : trajet estimé Omnes 50 min
 - [T2 50,84 m² au dernier étage avec balcon et parking privatif, Bègles rue Pauly](https://www.paruvendu.fr/immobilier/location/appartement/1297298858A1KILHAP000) : trajet estimé Omnes 35 min
+- [Appartement T3 à louer](https://www.locservice.fr/gironde-33/location-appartement-montussan/p-cf-125955064760) : commune hors zone de trajet
 - [T2 41,81 m² avec terrasse de 7,69 m² et parking, Cenon (tram A Morlette)](https://www.paruvendu.fr/immobilier/location/appartement/1297372556A1KILHAP000) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-floirac/p-cf-116828433710) : trajet estimé Omnes 35 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209) : sans parking
@@ -552,6 +550,7 @@
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293035) : trajet estimé Omnes 35 min
 - [T2 38 m² non meublé avec balcon et parking, Talence](https://www.123loger.com/location/talence-33400/appartement/6985a286eca3/) : trajet estimé Omnes 32 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-villenave-d-ornon/p-cf-115446633618) : trajet estimé Omnes 50 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-125955064767) : trajet estimé Omnes 38 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-castelnau-de-medoc/2624073) : commune hors zone de trajet
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-begles/2540157) : trajet estimé Omnes 35 min
 - [T2 avec balcon et parking, résidence sécurisée, Mérignac Capeyron](https://www.capifrance.fr/en/realestate/rental/apartment/merignac//595326) : trajet estimé Omnes 38 min
@@ -563,6 +562,7 @@
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-113592213659) : trajet estimé Omnes 38 min
 - [T2 avec balcon et place de parking, résidence sécurisée (Talence)](https://talence.guy-hoquet.com/biens/print/1614665) : trajet estimé Omnes 32 min
 - [Appartement T3 à louer](https://www.locservice.fr/gironde-33/location-appartement-merignac/p-cf-122728094400) : trajet estimé Omnes 38 min
+- [Appartement T3 à louer](https://www.locservice.fr/gironde-33/location-appartement-ludon-medoc/274836) : trajet vérifié Omnes 45 min
 - [Appartement T2 55.0 m² Mérignac](https://fr.foncia.com/location/merignac-33700/appartement/331723621.htm) : trajet estimé Omnes 38 min
 - [https://www.paruvendu.fr/immobilier/location/appartement/1297867731A1KILHAP000](https://www.paruvendu.fr/immobilier/location/appartement/1297867731A1KILHAP000) : trajet estimé Omnes 35 min
 - [T2 56 m² rez-de-jardin, terrasse, jardin et parking](https://www.bienici.com/annonce/apimo-87444603) : trajet vérifié Omnes 47 min
@@ -598,6 +598,7 @@
 - [Appartement T2 51.36 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737140.htm) : loyer 819.0 € > 750 €
 - [T2 46 m² loggia et parking privé aux Bassins à flot](https://www.123loger.com/location/bordeaux-33000/appartement/6973f28e4a03/) : loyer 820 € > 750 €
 - [Appartement T3 60.38 m² Bègles](https://fr.foncia.com/location/begles-33130/appartement/331726159.htm) : loyer 830.0 € > 750 €, trajet estimé Omnes 35 min
+- [Appartement T2 50.48 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331740340.htm) : loyer 830.0 € > 750 €
 - [Appartement T3 57.1 m² Bègles](https://fr.foncia.com/location/begles-33130/appartement/331726431.htm) : loyer 832.0 € > 750 €, trajet estimé Omnes 35 min
 - [Appartement T2 48.4 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331738285.htm) : loyer 835.0 € > 750 €
 - [Appartement T2 48.6 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331636839.htm) : loyer 841.31 € > 750 €
