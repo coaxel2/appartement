@@ -1653,7 +1653,7 @@
       "raisons_rejet": [
         "trajet vérifié Omnes 45 min"
       ],
-      "site": "locservice",
+      "site": "LocService",
       "statut": "rejetee",
       "surface_m2": 65.0,
       "titre": "Appartement T3 à louer",
@@ -1666,7 +1666,7 @@
       "trouvee_le": "2026-12-29T04:35",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-ludon-medoc/274836",
       "ville": "Ludon-Médoc",
-      "vue_le": "2026-12-29T04:36",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Blanquefort (tram C)"
     },
     "1bf6d2893167": {
@@ -2466,6 +2466,7 @@
       "contact": "Foncia",
       "description": "LOCATION 100% EN LIGNE ! A LOUER T2 DE 43 m2 - BRUGES | FONCIA vous propose à la location cet appartement de type 2 au 2ème étage d'une résidence calme et sécurisée. Cet appartement comprend un séjour avec une cuisine ouverte, une entrée avec placard, une salle d'eau, un WC séparé et une chambre avec placard. Une place de parking en sous-sol et un cellier.L'eau froide est comprise dans les charges.Chauffage et production eau chaude individuelle électrique, contrat à prendre à part.Cette location se fera uniquement par le biais de notre nouveau service MA LOCATION FACILE 100% en ligne (dépôt du dossier / visite en | ligne / signature du bail à distance).Ce logement est loué non meublé.",
       "disponible": "2026-12-13",
+      "expiree": true,
       "exterieur": null,
       "loyer_cc": 661.0,
       "loyer_total": 661.0,
@@ -2495,7 +2496,7 @@
       "trouvee_le": "2026-12-13T04:41",
       "url": "https://fr.foncia.com/location/bruges-33520/appartement/331732847.htm",
       "ville": "Bruges",
-      "vue_le": "2026-12-13T04:41",
+      "vue_le": "2026-12-30T04:39",
       "zone": "Bruges"
     },
     "32e9bd3ba40f": {
@@ -3971,7 +3972,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/190503",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "5a7e998bfa7f": {
@@ -4557,7 +4558,7 @@
       "contact": "Foncia",
       "description": "proche commerces et transports, dans charmante résidence, bel appartement comprenant : une entrée, un séjour avec cuisine, une chambre, une salle d'eau, un wc, une terrasse, une place de parking privée en sous sol. EAU comprise dans les charges==&g; Pour obtenir une visite de ce logement, il sera indispensable de déposer votre dossier de candidature sur notre site FONCIA.COMDès qu’une visite sera possible, nous prendrons alors contact avec vous.  La location pourra être déléguée à Foncia Développement et Location.",
       "disponible": "2027-01-08",
-      "expiree": null,
+      "expiree": true,
       "exterieur": "terrasse",
       "loyer_cc": 620.0,
       "loyer_total": 620.0,
@@ -4592,7 +4593,7 @@
       "typeBien": "appartement",
       "url": "https://fr.foncia.com/location/le-bouscat-33110/appartement/331737275.htm",
       "ville": "Le Bouscat",
-      "vue_le": "2026-12-27T04:39",
+      "vue_le": "2026-12-30T04:39",
       "zone": "Le Bouscat"
     },
     "6b9bd06b1f25": {
@@ -4825,6 +4826,45 @@
       "ville": "Bordeaux",
       "vue_le": "2026-12-13T04:43",
       "zone": "Bordeaux Chartrons / Jardin Public"
+    },
+    "721d7fe38e8f": {
+      "code_postal": "33130",
+      "description": "Location appartement à Bègles - 568 € - 33 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bègles Location Bègles Location appartement Bègles Location appartement 2 pièces Bègles Location appartement 33 m² 568 € Appartement T2 à louer à Bègles 568 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°11\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°12\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 12 photos 🔥 Moins de 7 jours Bègles (33130) 33 m² 2 pièces Non meublé Disponible immédiatement Logement partenaire Professionnel Réf. p-cf-126032754087 Description de l'appar",
+      "exterieur": null,
+      "loyer_cc": 568.0,
+      "loyer_total": 568.0,
+      "meuble": false,
+      "parking": null,
+      "photos": [
+        "https://img.locservice.fr/QNUkUQdTB1BwXMH9lWwrLMcYSECcWy8DFiLqe2Jn-gY/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LTJkNjEwZTdkYTcz/Y2ZhMjM5MzczNmFj/ZmQ2M2ZhZDFiZDJl/N2FmNjkuanBn.jpg",
+        "https://img.locservice.fr/4A50x5Bsp-Y1jd5lXfbSi0GERNHzo6YEIV0bjwjBAeI/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LTExZmNhN2Y2OTNl/NGJiOTU2YzExNDM2/ZjFkYzM4OWRjZjEx/MjcwOWUuanBn.jpg",
+        "https://img.locservice.fr/fzUKlJKgtZrTWHVnxxM5PCPxvHv63ftGufmnT0pakU8/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LThlOWIyMTllNWE2/YjQ0ZmMyNTA4ZGY5/Y2I0ZDIxNTZjNTcy/ODcyNmYuanBn.jpg",
+        "https://img.locservice.fr/EcCh0hSAkXjyN6udi2XKh4PReMImea3pG-ft9ik0TZM/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LTBiZmVkN2JmYzA4/NzdiODlkOGYxNmI3/MjJmYzE4ZTQzMjJl/NmQzYTguanBn.jpg",
+        "https://img.locservice.fr/pqFyYmbXrxk5Fa2Muww5X1eHBw0gicgg6sLcKlhRMLQ/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LWRiNWVlMGJiYTQ0/ZTgzZDcwYjIxNTIy/NzJlY2ZiZGVjZDk2/MTE0YjkuanBn.jpg",
+        "https://img.locservice.fr/FlsfVECD7WK-jv4_-bd-BaSZrunk9gQQ1C6ZyG07wlc/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LTlmZDgyNTgyNmE4/NGZmOWY2MmNlYTdl/OGU2ZWQyNzQ3YjMy/ZjI3YTguanBn.jpg",
+        "https://img.locservice.fr/Gi3BonPf2Tdv-vNMMiB8rbzXlAb6ulErcMc2MEP68gk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LTNmMTM2NzZiNTFi/MzM2NjA2NGZjMGY1/ZmUxMDVjYTg2NDc1/NTk5ZTYuanBn.jpg",
+        "https://img.locservice.fr/xmtg98YTYMEmk5zH7pNGkFxrnlp5NRDpYyPAgE42nwk/resize:fit:1280:720/aHR0cHM6Ly9sb2Nz/ZXJ2aWNldjIuczMu/ZXUtd2VzdC0zLmFt/YXpvbmF3cy5jb20v/ZXh0ZXJuYWwtYWNj/b21tb2RhdGlvbnMv/MDFhMmMwNjItNmFj/Yy03ZTM2LTgzNjct/MGUxMjM5MDEzNDU3/LWVmZDBjYzI2NzM1/OTdjNTRmOTk1ZTMx/OWY2ZGQwMTBjOTZh/YzNhY2UuanBn.jpg"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "raisons_rejet": [
+        "trajet estimé Omnes 35 min"
+      ],
+      "site": "LocService",
+      "statut": "rejetee",
+      "surface_m2": 33.0,
+      "titre": "Appartement T2 à louer",
+      "trajet_estime_min": 35,
+      "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+      "trajet_omnes_min": 35,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-30T04:35",
+      "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-126032754087",
+      "ville": "Bègles",
+      "vue_le": "2026-12-30T04:35",
+      "zone": "Bègles (proche tram C)"
     },
     "74c7cc7c481c": {
       "autres_urls": [
@@ -5220,7 +5260,7 @@
       "trouvee_le": "2026-12-29T04:35",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-montussan/p-cf-125955064760",
       "ville": "Montussan",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": null
     },
     "836218951e27": {
@@ -5473,7 +5513,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2653410",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "8d7bad8b8bd9": {
@@ -6112,7 +6152,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/90792",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "96ee1f64ea73": {
@@ -7338,6 +7378,49 @@
       "vue_le": "2026-12-14T04:37",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
+    "b892a2975b56": {
+      "charges": 40.0,
+      "code_postal": "33000",
+      "contact": "Foncia",
+      "description": "T2 MEUBLÉ SECTEUR JARDIN PUBLIC - Comprenant un sejour, une chambre, sdb et wc.  La location pourra être déléguée à Foncia Développement et Location.",
+      "disponible": "2026-07-01",
+      "expiree": null,
+      "exterieur": null,
+      "loyer_cc": 990.0,
+      "loyer_total": 990.0,
+      "meuble": true,
+      "parking": "inconnu",
+      "photos": [
+        "https://storage.fonciamillenium.net/thumbnail/6b33e5dcdabce5409985ff2b/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e5ca095e32a4112f4170/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e5dcd271658c8b8fcda9/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e5df095e32a4112f4186/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e5e0dabce5409985ff33/1/1920/1024"
+      ],
+      "pieces": 2,
+      "points_a_verifier": [
+        "parking non précisé"
+      ],
+      "publie_le": "2026-12-29",
+      "quartier": "Jardin Public, rue Cassignol",
+      "raisons_rejet": [
+        "loyer 990.0 € > 750 €"
+      ],
+      "site": "Foncia",
+      "statut": "rejetee",
+      "surface_m2": 45.36,
+      "titre": "Appartement T2 45.36 m² Bordeaux",
+      "trajet_estime_min": 10,
+      "trajet_omnes_itineraire": "à pied ou tram B",
+      "trajet_omnes_min": 10,
+      "trajet_omnes_verifie": false,
+      "trouvee_le": "2026-12-30T04:36",
+      "typeBien": "appartement",
+      "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331685132.htm",
+      "ville": "Bordeaux",
+      "vue_le": "2026-12-30T04:36",
+      "zone": "Bordeaux Chartrons / Jardin Public"
+    },
     "b8b0a5d9ee08": {
       "code_postal": "33000",
       "description": "Location appartement meublé à Bordeaux - 675 € - 22 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location particulier Gironde Location appartement Gironde Location appartement particulier Gironde Bordeaux Location Bordeaux Location particulier Bordeaux Location appartement Bordeaux Location appartement particulier Bordeaux Location appartement 2 pièces Bordeaux Location appartement 22 m² 675 € Location appartement T2 meublé avec cuisine équipée à Bordeaux sans frais d'agence 675 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°1\" fetchpriority=\"high\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°2\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°3\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°4\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°5\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°6\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°7\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°8\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°9\" loading=\"lazy\" decoding=\"async\" > = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (width >= 576px) 516px, calc(100vw - 24px)\" alt=\"Photo n°10\" loading=\"lazy\" decoding=\"async\" > Précédente Suivante 10 photos Récent Bordeaux (33000) 22 m² 2 pièces Meublé Disponible immédiatement Particulier Réf. 2668209 Le mot du propriétaire Je propose en location ce charmant T1bis meublé de 22 m² situé au 1er étage d'un immeuble de 2 étages, dans le quartier Victoire à Bordeaux. Cet appartement offre un espace de vie fonctionnel et lumineux. ",
@@ -7375,7 +7458,7 @@
       "trouvee_le": "2026-12-20T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "ba290cb63389": {
@@ -7677,11 +7760,12 @@
       "meuble": false,
       "parking": "inconnu",
       "photos": [
-        "https://storage.fonciamillenium.net/thumbnail/64850e8001f36c3b3edf2ec7/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/64850e802beda8c7ec699b1d/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e4f61801170bfb2fb8d0/1/1920/1024",
         "https://storage.fonciamillenium.net/thumbnail/64850e80887323a6c9c20528/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024",
-        "https://storage.fonciamillenium.net/thumbnail/64850e80dc0051c86dd57f0b/1/1920/1024"
+        "https://storage.fonciamillenium.net/thumbnail/6b33e4f2878f3ddfe4115650/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e4f3095e32a4112f4094/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e4f3dabce5409985fe42/1/1920/1024",
+        "https://storage.fonciamillenium.net/thumbnail/6b33e4f65ebdd6d20564f63d/1/1920/1024"
       ],
       "pieces": 2,
       "points_a_verifier": [
@@ -7703,7 +7787,7 @@
       "typeBien": "appartement",
       "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331673144.htm",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-25T04:37",
+      "vue_le": "2026-12-30T04:39",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "be8f8b3e5cd0": {
@@ -8338,7 +8422,7 @@
       "trouvee_le": "2026-11-13T14:52",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/2540157",
       "ville": "Bègles",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bègles (proche tram C)"
     },
     "ce5abd9ade5b": {
@@ -9049,7 +9133,7 @@
       "trouvee_le": "2026-12-13T04:36",
       "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/204360",
       "ville": "Bordeaux",
-      "vue_le": "2026-12-29T04:35",
+      "vue_le": "2026-12-30T04:35",
       "zone": "Bordeaux Saint-Michel / Capucins / Victoire"
     },
     "e3319bb12f62": {

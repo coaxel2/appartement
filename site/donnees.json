@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 259,
+   "total": 261,
    "par_statut": {
-    "rejetee": 187,
+    "rejetee": 189,
     "correspond": 18,
     "a_verifier": 32,
     "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-29T04:39"
+  "mise_a_jour": "2026-12-30T04:39"
  },
  "annonces": [
   {
@@ -2245,7 +2245,7 @@
   },
   {
    "titre": "Appartement T3 à louer",
-   "site": "locservice",
+   "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-ludon-medoc/274836",
    "autres_urls": null,
    "loyer_total": 740.0,
@@ -2278,7 +2278,7 @@
     "loyer 740.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-29T04:35",
-   "vue_le": "2026-12-29T04:36",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3218,8 +3218,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-13T04:41",
-   "vue_le": "2026-12-13T04:41",
-   "expiree": null,
+   "vue_le": "2026-12-30T04:39",
+   "expiree": true,
    "contact": "Foncia",
    "signalee": null,
    "id": "31591244ccf5",
@@ -4830,7 +4830,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5518,8 +5518,8 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-23T04:37",
-   "vue_le": "2026-12-27T04:39",
-   "expiree": null,
+   "vue_le": "2026-12-30T04:39",
+   "expiree": true,
    "contact": "Foncia",
    "signalee": null,
    "id": "68ad0be1bc21",
@@ -5783,6 +5783,49 @@
    "id": "70d81c65da97",
    "photos_urls": [],
    "description": ""
+  },
+  {
+   "titre": "Appartement T2 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-126032754087",
+   "autres_urls": null,
+   "loyer_total": 568.0,
+   "loyer_cc": 568.0,
+   "charges": null,
+   "surface_m2": 33.0,
+   "pieces": 2,
+   "ville": "Bègles",
+   "code_postal": "33130",
+   "quartier": null,
+   "zone": "Bègles (proche tram C)",
+   "trajet_estime_min": 35,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 35,
+   "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": null,
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 35 min"
+   ],
+   "points_a_verifier": [
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-30T04:35",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "721d7fe38e8f",
+   "photos_urls": [],
+   "description": "Location appartement à Bègles - 568 € - 33 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Bègles Location Bègles Location appartement Bègles Location appartement 2 pièces Bègles Location appartement 33 m² 568 € Appartement T2 à louer à Bègles 568 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (wid"
   },
   {
    "titre": "Appartement T2 à louer",
@@ -6221,7 +6264,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-29T04:35",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6519,7 +6562,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7248,7 +7291,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8620,6 +8663,49 @@
    "description": "Situé dans un immeuble de caractère en pierre, cet appartement entièrement  vous séduira par son cachet et son emplacement idéal. Bénéficiant d'une surface généreuse, il se compose d'une entrée, d'un vaste séjour lumineux, d'une cuisine neuve, d'un WC indépendant et d'une salle d'eau. Deux chambres spacieuses complètent ce bien.Parfaitement agencé, cet appartement offre un cadre de vie agréable et fonctionnel, à deux pas des commodités du centre-ville et de la gare Saint -Jean.  Eau chaude et chauffage individuel électrique.  Eau froide incluse dans les charges.  N'hésitez pas à déposer votre dossier sur notre site internet Foncia.com au plus vite afin de programmer une visite.  La location "
   },
   {
+   "titre": "Appartement T2 45.36 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331685132.htm",
+   "autres_urls": null,
+   "loyer_total": 990.0,
+   "loyer_cc": 990.0,
+   "charges": 40.0,
+   "surface_m2": 45.36,
+   "pieces": 2,
+   "ville": "Bordeaux",
+   "code_postal": "33000",
+   "quartier": "Jardin Public, rue Cassignol",
+   "zone": "Bordeaux Chartrons / Jardin Public",
+   "trajet_estime_min": 10,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 10,
+   "trajet_omnes_itineraire": "à pied ou tram B",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "inconnu",
+   "meuble": true,
+   "disponible": "2026-07-01",
+   "publie_le": "2026-12-29",
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "loyer 990.0 € > 750 €"
+   ],
+   "points_a_verifier": [
+    "parking non précisé"
+   ],
+   "trouvee_le": "2026-12-30T04:36",
+   "vue_le": "2026-12-30T04:36",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "b892a2975b56",
+   "photos_urls": [],
+   "description": "T2 MEUBLÉ SECTEUR JARDIN PUBLIC - Comprenant un sejour, une chambre, sdb et wc.  La location pourra être déléguée à Foncia Développement et Location."
+  },
+  {
    "titre": "Appartement T2 meublé à louer",
    "site": "LocService",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-bordeaux/2668209",
@@ -8652,7 +8738,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8993,17 +9079,18 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-25T04:37",
-   "vue_le": "2026-12-25T04:37",
+   "vue_le": "2026-12-30T04:39",
    "expiree": null,
    "contact": "Foncia",
    "signalee": null,
    "id": "be2b9b4dd33c",
    "photos_urls": [
-    "https://storage.fonciamillenium.net/thumbnail/64850e8001f36c3b3edf2ec7/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e802beda8c7ec699b1d/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b33e4f61801170bfb2fb8d0/1/1920/1024",
     "https://storage.fonciamillenium.net/thumbnail/64850e80887323a6c9c20528/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024",
-    "https://storage.fonciamillenium.net/thumbnail/64850e80dc0051c86dd57f0b/1/1920/1024"
+    "https://storage.fonciamillenium.net/thumbnail/6b33e4f2878f3ddfe4115650/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b33e4f3095e32a4112f4094/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b33e4f3dabce5409985fe42/1/1920/1024",
+    "https://storage.fonciamillenium.net/thumbnail/6b33e4f65ebdd6d20564f63d/1/1920/1024"
    ],
    "description": "ENTRE VICTOIRE ET NANSOUTY JOLIE RESIDENCE DANS SECTEUR CALME BEL APPARTEMENT AVEC BALCON composé d'une entrée, séjour, cuisine, salle de bains, wc, chambre  La location pourra être déléguée à Foncia Développement et Location."
   },
@@ -9699,7 +9786,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10466,7 +10553,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-30T04:35",
    "expiree": null,
    "contact": null,
    "signalee": null,

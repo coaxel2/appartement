@@ -1,4 +1,4 @@
-# Rapport de recherche du 2026-12-29
+# Rapport de recherche du 2026-12-30
 
 ## Critères
 
@@ -7,7 +7,7 @@
 - Parking obligatoire, extérieur apprécié mais pas obligatoire
 - Max 30 min en transports jusqu'au 136 quai des Chartrons
 
-## Annonces qui cochent tous les critères (7)
+## Annonces qui cochent tous les critères (5)
 
 ### Appartement T2 à louer
 
@@ -37,23 +37,7 @@
 - Disponible : ?, publiée le ?
 - Source : [123loger](https://www.123loger.com/location/bordeaux-33000/appartement/69e7d0b4338e/)
 
-### T2 43 m² avec terrasse et parking en sous-sol au Bouscat
-
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e807af5d3c533ddd1de/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e80708d5926426bf36c/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e80be404e684d77eb73/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/6b2bf93e6054e01cad8f0063/1/1920/1024)
-
-- Loyer total : **620 €** (CC, parking inclus si en supplément)
-- Surface : 43.29 m², 2 pièce(s)
-- Localisation : Le Bouscat 33110 (Le Bouscat, rue Caboy (près de la rue des Camps))
-- Trajet jusqu'au quai des Chartrons : 30 min, tram D à Courbet (9 min à pied) puis tram B à Quinconces, ou bus depuis Pressensé, environ 30 min (estimation, à confirmer sur TBM)
-- Extérieur : terrasse
-- Parking : place de parking privée en sous-sol
-- Disponible : 2027-01-08, publiée le 2026-12-22
-- Source : [Foncia](https://fr.foncia.com/location/le-bouscat-33110/appartement/331737275.htm)
-
-### Location appartement 2 pièces 44,6 m² à Bordeaux Bastide (nouvelle)
+### Location appartement 2 pièces 44,6 m² à Bordeaux Bastide
 
 ![photo](https://www.squarehabitat.fr/medias/biens/l/11f79b33-065e-466c-bd75-2c571f1ef812.webp)
 
@@ -76,22 +60,6 @@
 - Parking : une place de parking
 - Disponible : 2026-11-30, publiée le ?
 - Source : [manda](https://www.manda.fr/location-immobiliere/location-cours-louis-fargue-33300-bordeaux-bordeaux-non-meublee-45)
-
-### T2 43 m² parking sous-sol et cellier à Bruges
-
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e801a024d34d251aca5/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e802d80af14f73e5de1/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e8067013951e282a384/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e80b3034f1c7830fb7f/1/1920/1024)
-
-- Loyer total : **661 €** (CC, parking inclus si en supplément)
-- Surface : 42.79 m², 2 pièce(s)
-- Localisation : Bruges 33520 (Bruges, rue Pascal Triat)
-- Trajet jusqu'au quai des Chartrons : 22 min, tram C direct (Cours du Médoc)
-- Extérieur : ?
-- Parking : Une place de parking en sous-sol et un cellier
-- Disponible : 2026-12-13, publiée le 2026-12-08
-- Source : [Foncia](https://fr.foncia.com/location/bruges-33520/appartement/331732847.htm)
 
 ### T2 neuf 43 m² balcon et parking aux Bassins à flot, résidence Dock Marine
 
@@ -351,10 +319,10 @@
 
 ### Appartement T2 46.52 m² Bordeaux
 
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e8001f36c3b3edf2ec7/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e802beda8c7ec699b1d/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6b33e4f61801170bfb2fb8d0/1/1920/1024)
 ![photo](https://storage.fonciamillenium.net/thumbnail/64850e80887323a6c9c20528/1/1920/1024)
-![photo](https://storage.fonciamillenium.net/thumbnail/64850e80c48ba9d4fb3fec30/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6b33e4f2878f3ddfe4115650/1/1920/1024)
+![photo](https://storage.fonciamillenium.net/thumbnail/6b33e4f3095e32a4112f4094/1/1920/1024)
 
 - Loyer total : **710 €** (CC, parking inclus si en supplément)
 - Surface : 46.52 m², 2 pièce(s)
@@ -480,7 +448,7 @@
 - A vérifier : loyer inconnu, nombre de pièces inconnu, surface inconnue, parking non précisé
 - Source : [SeLoger](https://www.seloger.com/annonce/location/nouvelle-aquitaine/gironde-33/bruges-33520/265H172VRXGT)
 
-## Annonces écartées (165)
+## Annonces écartées (167)
 
 - [Appartement T1 17.57 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331737881.htm) : 1 pièce(s), 17.57 m² < 20 m²
 - [Appartement T1 18.9 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735020.htm) : 1 pièce(s), 18.9 m² < 20 m²
@@ -491,6 +459,7 @@
 - [T2 40 m² avec balcon et parking, Eysines](https://www.paruvendu.fr/immobilier/location/appartement/1298019072A1KILHAP000) : trajet estimé Omnes 35 min
 - [T2 40,5 m² au 4e étage avec balcon et parking intérieur, Lormont (tram A Gravières)](https://www.paruvendu.fr/immobilier/location/appartement/1297061000A1KILHAP000) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-ambares-et-lagrave/p-cf-118214548340) : trajet estimé Omnes 50 min
+- [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-begles/p-cf-126032754087) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-cenon/p-cf-122775293034) : trajet estimé Omnes 35 min
 - [Appartement T2 à louer](https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633) : trajet vérifié Omnes 50 min
 - [Appartement T2 meublé à louer](https://www.locservice.fr/gironde-33/location-appartement-bordeaux/372790) : sans parking
@@ -625,6 +594,7 @@
 - [T2 meublé 48 m² balcon et parking sécurisé, Chartrons nord allées Haussmann](https://www.123loger.com/location/bordeaux-33000/appartement/690f18ad9ec4/) : loyer 980 € > 750 €
 - [Appartement T3 62.55 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331729395.htm) : loyer 984.62 € > 750 €
 - [Appartement T3 63.65 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331739244.htm) : loyer 990.0 € > 750 €
+- [Appartement T2 45.36 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331685132.htm) : loyer 990.0 € > 750 €
 - [Appartement T2 52.16 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331732397.htm) : loyer 995.0 € > 750 €
 - [Appartement T3 56.39 m² Mérignac](https://fr.foncia.com/location/merignac-33700/appartement/331724679.htm) : loyer 1000.0 € > 750 €, trajet estimé Omnes 38 min
 - [Appartement T3 65.36 m² Bordeaux](https://fr.foncia.com/location/bordeaux-33/appartement/331735581.htm) : loyer 1010.0 € > 750 €
