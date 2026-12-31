@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 261,
+   "total": 263,
    "par_statut": {
-    "rejetee": 189,
+    "rejetee": 191,
     "correspond": 18,
     "a_verifier": 32,
     "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-30T04:39"
+  "mise_a_jour": "2026-12-31T04:39"
  },
  "annonces": [
   {
@@ -2278,7 +2278,7 @@
     "loyer 740.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-29T04:35",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2740,7 +2740,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3751,7 +3751,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4159,6 +4159,50 @@
    "description": "T2 non meublé de 54 m² loué neuf, 1er étage, rue de la Plaine dans le nouveau quartier de Brazza. Séjour de 34 m², chambre de 14 m² avec dressing, tous deux ouverts sur un balcon terrasse couvert de 13 m². Cuisine ouverte équipée (induction, hotte), salle d'eau. Place de parking attitrée dans la résidence et local vélo sécurisé. Chauffage collectif. 588 € CC dont 82 € de charges. Bus à 5 min, tram A Jean Jaurès à 10 min à pied."
   },
   {
+   "titre": "Appartement T3 73.21 m² Bordeaux",
+   "site": "Foncia",
+   "url": "https://fr.foncia.com/location/bordeaux-33/appartement/331740740.htm",
+   "autres_urls": null,
+   "loyer_total": 940.0,
+   "loyer_cc": 940.0,
+   "charges": 15.0,
+   "surface_m2": 73.21,
+   "pieces": 3,
+   "ville": "Bordeaux",
+   "code_postal": "33800",
+   "quartier": "Bordeaux Sud / Nansouty, rue Jules Steeg",
+   "zone": "Bordeaux Nansouty / Saint-Genès / Gare Saint-Jean / Belcier",
+   "trajet_estime_min": 30,
+   "trajet_verifie_min": null,
+   "exterieur": null,
+   "trajet_omnes_min": 30,
+   "trajet_omnes_itineraire": "tram C direct (Cours du Médoc)",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "inconnu",
+   "meuble": false,
+   "disponible": "2027-01-12",
+   "publie_le": "2026-12-30",
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "loyer 940.0 € > 750 €"
+   ],
+   "points_a_verifier": [
+    "parking non précisé",
+    "trajet estimé (Omnes ~30 min), à confirmer"
+   ],
+   "trouvee_le": "2026-12-31T04:37",
+   "vue_le": "2026-12-31T04:37",
+   "expiree": null,
+   "contact": "Foncia",
+   "signalee": null,
+   "id": "491216f99043",
+   "photos_urls": [],
+   "description": "Entre la gare Saint Jean et la place de la victoire, au 1er et dernier étage d'un immeuble pierre, logement en duplex comprenant, au 1er niveau, une entrée desservant un séjour de 24m2 avec parquet ancien, une chambre séparée accompagnée de son dressing, une salle de bains avec wc séparés, à l'étage, une 2eme chambre avec rangements. Disponible immédiatement.Dépot de candidature disponible sur le site FONCIA.Eau et chauffage au GAZ INDIVIDUELS.Emménagez en toute sérénité avec notre assurance multirisque Privilège habitation pour 16,69€/mois. Plus d'informations en agence.*** DEPOSEZ VOTRE DOSSIER EN LIGNE SUR FONCI@.COM AFIN D'ETRE RECONTACTÉ POUR UNE VISITE ***  La location pourra être délé"
+  },
+  {
    "titre": "Appartement T2 à louer",
    "site": "locservice",
    "url": "https://www.locservice.fr/gironde-33/location-appartement-parempuyre/p-cf-115917813633",
@@ -4315,7 +4359,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -4745,7 +4789,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4830,7 +4874,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5392,7 +5436,7 @@
     "loyer 746.14 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-25T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5819,7 +5863,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-30T04:35",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6044,7 +6088,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -6562,7 +6606,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:39",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7291,7 +7335,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8151,6 +8195,49 @@
    "description": "T2 de 36,96 m² au 1er étage d'une résidence sécurisée avec piscine, près du Parc Sourreil : séjour avec coin cuisine ouvrant sur un balcon, chambre avec placard, salle de bains, wc séparé, place de parking privative. Square Habitat Villenave-d'Ornon, réf. C2C.11256, honoraires 484,90 €."
   },
   {
+   "titre": "Appartement T3 à louer",
+   "site": "LocService",
+   "url": "https://www.locservice.fr/gironde-33/location-appartement-pessac/p-cf-127295867807",
+   "autres_urls": null,
+   "loyer_total": 709.0,
+   "loyer_cc": 709.0,
+   "charges": null,
+   "surface_m2": 57.0,
+   "pieces": 3,
+   "ville": "Pessac",
+   "code_postal": "33600",
+   "quartier": null,
+   "zone": "Pessac centre (tram B)",
+   "trajet_estime_min": 40,
+   "trajet_verifie_min": null,
+   "exterieur": "Les + de cette location Balcon ou terrasse Stationnement possible Découvrez votre quartier Pes",
+   "trajet_omnes_min": 40,
+   "trajet_omnes_itineraire": "tram B direct",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "Stationnement libre au sein de la résidence",
+   "meuble": false,
+   "disponible": null,
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "trajet estimé Omnes 40 min"
+   ],
+   "points_a_verifier": [
+    "loyer 709.0 € légèrement au dessus de 700 €"
+   ],
+   "trouvee_le": "2026-12-31T04:36",
+   "vue_le": "2026-12-31T04:36",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "abf45284c424",
+   "photos_urls": [],
+   "description": "Location appartement à Pessac - 709 € - 57 m² = 992px)\" srcset=\"/build/shared/logo/logo-locservice-256.77f6b4a6.png\"> Location Colocation Étudiants Logement Étudiant de particulier Résidences Etudiantes Coup de Pouce Logement Étudiant Simulateurs Guides Guide Locataire Guide Propriétaire Guide Colocataire Guide Logement Etudiant Mon espace Accéder à mon Espace Gironde (33) Location Gironde Location appartement Gironde Pessac Location Pessac Location appartement Pessac Location appartement 3 pièces Pessac Location appartement 57 m² 709 € Location appartement T3 à Pessac 709 € / mois charges comprises = 1400px) 856px, (width >= 1200px) 676px, (width >= 992px) 552px, (width >= 768px) 696px, (wi"
+  },
+  {
    "titre": "T2 meublé 47 m² Caudéran, balcon, parking, cave",
    "site": "123Loger",
    "url": "https://www.123loger.com/location/bordeaux-33000/appartement/6a44d1a79573/",
@@ -8738,7 +8825,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9786,7 +9873,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10553,7 +10640,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-30T04:35",
+   "vue_le": "2026-12-31T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10811,8 +10898,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-29T04:35",
-   "expiree": null,
+   "vue_le": "2026-12-31T04:39",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "e8cbf8ec7489",
@@ -11203,8 +11290,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-29T04:35",
-   "expiree": null,
+   "vue_le": "2026-12-31T04:39",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "f3564e2149c2",
