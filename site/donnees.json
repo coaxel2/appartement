@@ -480,15 +480,15 @@
    "Blanquefort"
   ],
   "stats": {
-   "total": 263,
+   "total": 264,
    "par_statut": {
-    "rejetee": 191,
+    "rejetee": 192,
     "correspond": 18,
     "a_verifier": 32,
     "incomplete": 22
    }
   },
-  "mise_a_jour": "2026-12-31T04:39"
+  "mise_a_jour": "2027-01-01T04:38"
  },
  "annonces": [
   {
@@ -2278,7 +2278,7 @@
     "loyer 740.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-29T04:35",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -2740,7 +2740,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -3123,8 +3123,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-15T04:36",
-   "vue_le": "2026-12-29T04:35",
-   "expiree": null,
+   "vue_le": "2027-01-01T04:38",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "2fde1586e9b6",
@@ -3751,8 +3751,8 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-17T04:36",
-   "vue_le": "2026-12-31T04:36",
-   "expiree": null,
+   "vue_le": "2027-01-01T04:38",
+   "expiree": true,
    "contact": null,
    "signalee": null,
    "id": "40f748245969",
@@ -4359,7 +4359,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -4789,7 +4789,7 @@
    "raisons_rejet": [],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-23T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -4874,7 +4874,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5436,7 +5436,7 @@
     "loyer 746.14 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-25T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -5863,7 +5863,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-30T04:35",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -6088,7 +6088,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": true,
    "contact": null,
    "signalee": null,
@@ -6606,7 +6606,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:39",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7335,7 +7335,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -7381,7 +7381,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-29T04:35",
-   "vue_le": "2026-12-29T04:35",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8229,7 +8229,7 @@
     "loyer 709.0 € légèrement au dessus de 700 €"
    ],
    "trouvee_le": "2026-12-31T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -8825,7 +8825,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-12-20T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -9873,7 +9873,7 @@
    ],
    "points_a_verifier": [],
    "trouvee_le": "2026-11-13T14:52",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -10640,7 +10640,7 @@
     "parking non précisé"
    ],
    "trouvee_le": "2026-12-13T04:36",
-   "vue_le": "2026-12-31T04:36",
+   "vue_le": "2027-01-01T04:36",
    "expiree": null,
    "contact": null,
    "signalee": null,
@@ -11429,6 +11429,47 @@
    "id": "f6b6c2e0bd0f",
    "photos_urls": [],
    "description": "Annonce signalée par l'utilisateur. Page SeLoger protégée contre les robots, référence introuvable par recherche web : infos à compléter sur l'annonce."
+  },
+  {
+   "titre": "T2 de 40 m² avec balcon et parking, tram D Mairie du Bouscat",
+   "site": "studapart",
+   "url": "https://www.studapart.com/fr/logement-Le-Bouscat/Logement-entier-pour-2-personnes-de-40m2/property/3a84eb27-1012-48b5-b13a-2eafa732101d",
+   "autres_urls": null,
+   "loyer_total": 770,
+   "loyer_cc": null,
+   "charges": 50,
+   "surface_m2": 40,
+   "pieces": 2,
+   "ville": "Le Bouscat",
+   "code_postal": "33110",
+   "quartier": "Mairie du Bouscat, tram D",
+   "zone": "Le Bouscat",
+   "trajet_estime_min": 25,
+   "trajet_verifie_min": null,
+   "exterieur": "balcon",
+   "trajet_omnes_min": 25,
+   "trajet_omnes_itineraire": "tram D puis bus ou tram C",
+   "trajet_omnes_verifie": false,
+   "trajet_link_min": null,
+   "trajet_link_itineraire": null,
+   "trajet_link_verifie": null,
+   "parking": "parking",
+   "meuble": false,
+   "disponible": "2027-01-04",
+   "publie_le": null,
+   "statut": "rejetee",
+   "raisons_rejet": [
+    "loyer 770 € > 750 €"
+   ],
+   "points_a_verifier": [],
+   "trouvee_le": "2027-01-01T04:37",
+   "vue_le": "2027-01-01T04:37",
+   "expiree": null,
+   "contact": null,
+   "signalee": null,
+   "id": "f7b5b7f8523e",
+   "photos_urls": [],
+   "description": "Infos issues de l'extrait de recherche : 720 € hors charges plus 50 € de provision, soit 770 € charges comprises, non meublé, à 100 m du tram D."
   },
   {
    "titre": null,
